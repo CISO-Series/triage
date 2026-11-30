@@ -1,0 +1,214 @@
+{
+ "1": {
+  "date": "2026-11-20",
+  "pairs": [
+   [
+    "CVE-2026-59267",
+    "CVE-2026-118557"
+   ],
+   [
+    "CVE-2026-87944",
+    "CVE-2026-114976"
+   ],
+   [
+    "CVE-2026-76537",
+    "CVE-2026-125239"
+   ],
+   [
+    "CVE-2026-118410",
+    "CVE-2026-129019"
+   ],
+   [
+    "CVE-2026-131234",
+    "CVE-2026-116153"
+   ],
+   [
+    "CVE-2026-125264",
+    "CVE-2026-107098"
+   ],
+   [
+    "CVE-2026-74755",
+    "CVE-2026-123158"
+   ],
+   [
+    "CVE-2026-105711",
+    "CVE-2026-112907"
+   ],
+   [
+    "CVE-2026-113733",
+    "CVE-2026-125188"
+   ],
+   [
+    "CVE-2026-106004",
+    "CVE-2026-18196"
+   ]
+  ],
+  "legacy": true,
+  "notes": [
+   "chosen in the browser by the old weekly algorithm"
+  ]
+ },
+ "2": {
+  "date": "2026-11-27",
+  "pairs": [
+   [
+    "CVE-2026-131289",
+    "CVE-2026-17331"
+   ],
+   [
+    "CVE-2026-129353",
+    "CVE-2026-123668"
+   ],
+   [
+    "CVE-2026-125341",
+    "CVE-2026-118527"
+   ],
+   [
+    "CVE-2026-121169",
+    "CVE-2026-103785"
+   ],
+   [
+    "CVE-2026-119184",
+    "CVE-2026-125100"
+   ],
+   [
+    "CVE-2026-128088",
+    "CVE-2026-130656"
+   ],
+   [
+    "CVE-2026-135740",
+    "CVE-2026-76418"
+   ],
+   [
+    "CVE-2026-121364",
+    "CVE-2026-131011"
+   ],
+   [
+    "CVE-2026-119557",
+    "CVE-2026-123181"
+   ],
+   [
+    "CVE-2026-126257",
+    "CVE-2026-12507"
+   ]
+  ],
+  "legacy": true,
+  "notes": [
+   "chosen in the browser by the old weekly algorithm"
+  ]
+ },
+ "3": {
+  "date": "2026-12-01",
+  "pairs": [
+   [
+    "CVE-2026-131274",
+    "CVE-2026-65094"
+   ],
+   [
+    "CVE-2026-110072",
+    "CVE-2026-113580"
+   ],
+   [
+    "CVE-2026-114609",
+    "CVE-2026-114813"
+   ],
+   [
+    "CVE-2026-86391",
+    "CVE-2026-131035"
+   ],
+   [
+    "CVE-2026-20349",
+    "CVE-2026-126178"
+   ],
+   [
+    "CVE-2026-106137",
+    "CVE-2026-101663"
+   ],
+   [
+    "CVE-2026-125350",
+    "CVE-2026-131287"
+   ],
+   [
+    "CVE-2026-110936",
+    "CVE-2026-114939"
+   ],
+   [
+    "CVE-2026-123905",
+    "CVE-2026-111357"
+   ],
+   [
+    "CVE-2026-114958",
+    "CVE-2026-109619"
+   ]
+  ],
+  "notes": [
+   "auto: gap 6.3",
+   "auto: gap 3.1",
+   "auto: gap 2.3",
+   "auto: gap 2.1",
+   "auto: gap 1.4",
+   "auto: gap 1.2",
+   "A KEV browser use-after-free that runs code vs a SOAR playbook hijack; SOAR wins because it needs no user action and reaches beyond the product.",
+   "A KEV DLL hijack that runs code vs a dry-sounding Java JGSS bug; Java wins because it is remote with no login, while the Siemens bug needs local admin.",
+   "A KEV Ivanti root takeover vs a vCenter outage; the outage wins because it is remote with no login, while Ivanti is local and hard to exploit.",
+   "A KEV PHP code-execution bug vs an unspecified Oracle Hyperion flaw; both remote with no login, and Hyperion edges it because PHP is hard to exploit."
+  ]
+ },
+ "4": {
+  "date": "2026-12-04",
+  "pairs": [
+   [
+    "CVE-2026-120246",
+    "CVE-2026-88771"
+   ],
+   [
+    "CVE-2026-116306",
+    "CVE-2026-127345"
+   ],
+   [
+    "CVE-2025-71476",
+    "CVE-2026-119977"
+   ],
+   [
+    "CVE-2026-114850",
+    "CVE-2026-118039"
+   ],
+   [
+    "CVE-2026-119900",
+    "CVE-2026-90627"
+   ],
+   [
+    "CVE-2026-107517",
+    "CVE-2026-119403"
+   ],
+   [
+    "CVE-2026-124194",
+    "CVE-2026-131278"
+   ],
+   [
+    "CVE-2026-102339",
+    "CVE-2026-114145"
+   ],
+   [
+    "CVE-2026-97187",
+    "CVE-2026-107522"
+   ],
+   [
+    "CVE-2026-105588",
+    "CVE-2026-118214"
+   ]
+  ],
+  "notes": [
+   "auto: gap 4.3",
+   "auto: gap 5.7",
+   "auto: gap 2.6",
+   "auto: gap 2.3",
+   "auto: gap 1.8",
+   "auto: gap 1.6",
+   "A remote, KEV Outlook spoofing bug vs a local SOAR debug-token leak; SOAR wins on full takeover of what the user can reach, despite needing local access.",
+   "A GitPython bug that runs code vs a Telepresence tunnel hijack; Telepresence wins because it needs no user action and reaches beyond the tool into the cluster.",
+   "Two admin-only authorization bugs with the same access; a PowerStore admin takeover sounds worse, but GitLab wins because it reaches beyond GitLab into the cluster.",
+   "Two Windows bugs a tenth apart; a DHCP Server takeover sounds worse, but it needs a high-privilege account and is hard to exploit, while the memory leak needs only low privilege and reaches beyond its component."
+  ]
+ }
+}
