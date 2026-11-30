@@ -196,7 +196,7 @@
     <div class="vs" aria-hidden="true">VS</div>
     <button class="card" id="card1"></button>
   </div>
-  <div class="row" id="impRow" hidden><button class="ghost" id="btnImpact">Reveal Impact for both cards</button></div>
+  <div class="row" id="impRow" hidden><button class="ghost" id="btnImpact">Reveal Impact for both cards (1 per run)</button></div>
   <div class="verdict" id="verdict" role="status"></div>
   <div class="row"><button class="primary" id="next" hidden>Next question →</button></div>
 
@@ -236,7 +236,7 @@
   <p>The pairs get <b>progressively harder</b> as you advance: the two scores get closer together, so the call gets tougher.</p>
   <table class="levels" id="levelTable"></table>
   <p>Everyone gets the same pairs. A new run starts every <b>Tuesday and Friday at 12:00 AM PT</b>, with CVEs that haven't been used before. Your first try at each run counts; after that, practice as much as you like on CVEs from past runs.</p>
-  <p>From <b>P2</b> on, the <b>Impact</b> line is hidden. You can reveal it once per question, for both cards together, or pick without it.</p>
+  <p>From <b>P2</b> on, the <b>Impact</b> line is hidden. You get <b>one reveal per run</b>: use it on any one of those questions to show both cards' Impact, or pick without it.</p>
   <p>Keys: <b>←</b> left card, <b>→</b> right card. After you pick, 🔥 marks a CVE that's on CISA's Known Exploited list.</p>
   <div class="dlgbtns"><button class="primary" onclick="dlgHelp.close()">Start triage</button></div>
 </dialog>
@@ -321,9 +321,10 @@ function makeRounds(seed, POOL){
 const run = runNumber(), RUN = DATA.runs[run];   // RUN is missing if this run wasn't published in time: practice only
 const PRACTICE = [...new Set(DATA.practice.concat(RUN ? RUN.pairs.flat() : []))].map(id=>CARDS[id]);
 let practice, runLabel, rounds, picks, q, busy = false;
+let impUsed = null;                                // question index where this run's one Impact reveal was used
 const storeKey = "triage3:w:" + run + ":" + (RUN ? RUN.date : "");   // same key shape as the weekly runs, so saved runs carry over
 function loadOfficial(){ try{ return JSON.parse(localStorage.getItem(storeKey)||"null"); }catch(e){ return null; } }
-function saveOfficial(){ if (practice) return; try{ localStorage.setItem(storeKey, JSON.stringify({picks})); }catch(e){} }
+function saveOfficial(){ if (practice) return; try{ localStorage.setItem(storeKey, JSON.stringify({picks, imp: impUsed})); }catch(e){} }
 const isRight = k => { const p = rounds[k]; return p[picks[k]].t > p[1-picks[k]].t; };
 const correct = () => picks.reduce((n,_,k)=>n + (isRight(k)?1:0), 0);
 const done = () => picks.length >= N;
@@ -333,7 +334,8 @@ function start(isPractice){
   runLabel = practice ? "Practice" : "#" + run;
   rounds = practice ? makeRounds((Math.random()*2**32)>>>0, PRACTICE) : RUN.pairs.map(p=>p.map(id=>CARDS[id]));
   picks = []; busy = false;
-  if (!practice){ const s = loadOfficial(); if (s && Array.isArray(s.picks)) picks = s.picks.slice(0,N); }
+  impUsed = null;
+  if (!practice){ const s = loadOfficial(); if (s && Array.isArray(s.picks)){ picks = s.picks.slice(0,N); if (Number.isInteger(s.imp)) impUsed = s.imp; } }
   $("over").hidden = true; $("next").hidden = true; setVerdict("", "");
   if (done()){ q = N-1; render(); revealPair(q, false); showOver(false); }
   else { q = picks.length; render(); }
@@ -352,7 +354,7 @@ function cardHTML(c, side, hideImp){
       '<dt>Affects</dt><dd>'+esc(c.affects)+'</dd>' +
       '<dt>Flaw</dt><dd>'+esc(c.flaw)+'</dd>' +
       '<dt>Access</dt><dd>'+esc(c.access)+'</dd>' +
-      '<dt>Impact</dt>'+(hideImp ? '<dd class="hid" data-imp>Hidden. Use “Reveal Impact” below the cards.</dd>' : '<dd data-imp>'+esc(c.impact)+'</dd>') +
+      '<dt>Impact</dt>'+(hideImp ? '<dd class="hid" data-imp>'+(impUsed === null ? 'Hidden. Use “Reveal Impact” below the cards.' : 'Hidden. You’ve used this run’s one reveal.')+'</dd>' : '<dd data-imp>'+esc(c.impact)+'</dd>') +
     '</dl>' +
     '<div class="meta">'+(c.cwe?'<span class="cwe">'+esc(c.cwe)+'</span>':'')+'<span>Published '+fmtDate(c.pub)+'</span>'+(c.kev?'<span class="kev" data-kev hidden>🔥 Exploited in the wild</span>':'')+'</div>' +
     '<div class="score"><span class="n">?.?</span><span class="s">HIDDEN</span><span class="tap">'+(narrow() ? 'Tap to pick' : side ? 'Pick right →' : '← Pick left')+'</span></div>';
@@ -368,8 +370,8 @@ function renderStrip(){
   $("gaphint").textContent = "This pair's scores: " + L.hint;
 }
 function render(){
-  const hideImp = PLAN[q] >= HIDE_IMPACT_FROM && picks.length <= q;
-  $("impRow").hidden = !hideImp; $("btnImpact").disabled = false;
+  const hideImp = PLAN[q] >= HIDE_IMPACT_FROM && picks.length <= q && impUsed !== q;
+  $("impRow").hidden = !hideImp || impUsed !== null;
   rounds[q].forEach((c,i)=>{
     const el = $("card"+i);
     el.innerHTML = cardHTML(c, i, hideImp); el.className = "card"; el.disabled = picks.length > q;
@@ -385,7 +387,10 @@ function showImpact(k){
   rounds[k].forEach((c,i)=>{ const dd = $("card"+i).querySelector("[data-imp]"); dd.textContent = c.impact; dd.className = ""; });
   $("impRow").hidden = true;
 }
-$("btnImpact").onclick = ()=>{ if (!busy && picks.length <= q) showImpact(q); };
+$("btnImpact").onclick = ()=>{
+  if (busy || picks.length > q || impUsed !== null || PLAN[q] < HIDE_IMPACT_FROM) return;
+  impUsed = q; saveOfficial(); showImpact(q);
+};
 
 // Reveal both scores of question k, marking the player's pick, and its KEV flags.
 function revealPair(k, animate, cb){

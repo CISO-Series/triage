@@ -105,3 +105,7 @@ All notable changes to the CISO Series Triage repo are logged here.
 - The 🔥 "Exploited in the wild" flag now appears only after the player picks, so being on CISA's KEV list can't be used as a hint.
 - From P2 on (questions 7–10), each card's Impact line starts hidden. A "Reveal Impact for both cards" button under the cards shows both Impact lines at once, one time per question; the player can also pick without it. Both are shown once a pick is made. How to Play explains both changes.
 - The run planner no longer counts KEV as a misleading cue for questions 7–10, since players can't see it before picking, and the refresh task now judges late pairs both with and without the Impact line. Runs #3 and #4 keep their pairs. — Rich
+
+## 2026-11-30 (4)
+- The Impact reveal on P2+ questions is now once per run instead of once per question. One click still shows both cards' Impact, on the question where it's used; on the other late questions the line says the run's reveal is used. The button reads "Reveal Impact for both cards (1 per run)", and How to Play says so.
+- On an official run the reveal is saved with the picks, so a reload doesn't give it back. Each practice run gets its own reveal. The refresh task now plans questions 7–10 to be fair without Impact, since most of them will be played that way. — Rich
