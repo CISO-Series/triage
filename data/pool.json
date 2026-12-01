@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "cves": [
   {
    "id": "CVE-2023-37366",
@@ -24,6 +24,18 @@
    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
    "description": "FFmpeg 7.1 before 8.1 contains a NULL pointer dereference vulnerability in decode_slice() in libavcodec/hevc/hevcdec.c that leaves a stale slice_initialized flag after early returns. Attackers can supply a crafted HEVC stream whose dependent slice segment decodes against inconsistent state, crashing hls_prediction_unit() and causing denial of service.",
    "added": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-100971",
+   "score": 8.4,
+   "sev": "HIGH",
+   "vendor": "NVIDIA",
+   "cwe": "CWE-22",
+   "pub": "2026-11-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+   "description": "NVIDIA OpenShell for Linux contains a vulnerability in the L7 path allowlist enforcement component where a local attacker with low privileges could cause path traversal by using semicolon-dot path sequences to bypass allowlist restrictions. A successful exploit of this vulnerability might lead to information disclosure, data tampering, and denial of service.",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-100974",
@@ -180,6 +192,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
    "description": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 15.0 before 19.3.6, 19.4 before 19.4.3, and 19.5 before 19.5.1 that, when a merge request in a public project referenced a confidential issue from a private project, an authenticated user with no project membership could have read the confidential issue's title, due to a viewer-independent fragment cache key that incorrectly shared per-user-redacted rendered content across all users.",
    "added": "2026-11-20"
+  },
+  {
+   "id": "CVE-2026-105968",
+   "score": 5.9,
+   "sev": "MEDIUM",
+   "vendor": "Apache",
+   "cwe": "CWE-285",
+   "pub": "2026-11-30",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+   "description": "Improper Authorization vulnerability in Apache Camel Netty HTTP component. This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.2. In camel-netty-http, the roles declared in a security constraint were compared to the authenticated roles using substring matching rather than exact comparison. A role whose name merely contained a required role as a substring could therefore satisfy a constraint it should not, so a caller could reach a route whose authorization it was not entitled to pass. The fixed releases match security-constraint roles by exact value. Users are recommended to upgrade to 4.18.6 for the 4.18.x LTS releases stream, to 4.22.2 for the 4.22.x LTS releases stream, or to 4.23.0.",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-106004",
@@ -386,6 +410,18 @@
    "added": "2026-11-30"
   },
   {
+   "id": "CVE-2026-111507",
+   "score": 8.1,
+   "sev": "HIGH",
+   "vendor": "Dell",
+   "cwe": "CWE-639",
+   "pub": "2026-11-18",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "description": "Dell PowerStore contains an authorization bypass vulnerability. A remote attacker could exploit this vulnerability to act under another user's session, potentially leading to denial of service.",
+   "added": "2026-12-01"
+  },
+  {
    "id": "CVE-2026-112907",
    "score": 2.5,
    "sev": "LOW",
@@ -554,6 +590,18 @@
    "added": "2026-11-27"
   },
   {
+   "id": "CVE-2026-114843",
+   "score": 5.4,
+   "sev": "MEDIUM",
+   "vendor": "Oracle",
+   "cwe": "CWE-284",
+   "pub": "2026-11-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+   "description": "Vulnerability in the Oracle Financial Services Enterprise Case Management product of Oracle Financial Services Applications (component: Web UI). The supported version that is affected is 8.1.2.10. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Financial Services Enterprise Case Management. Successful attacks of this vulnerability can result in unauthorized update, insert or delete access to some of Oracle Financial Services Enterprise Case Management accessible data as well as unauthorized read access to a subset of Oracle Financial Services Enterprise Case Management accessible data. CVSS 3.1 Base Score 5.4 (Confidentiality and Integrity impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N).",
+   "added": "2026-12-01"
+  },
+  {
    "id": "CVE-2026-114850",
    "score": 9.8,
    "sev": "CRITICAL",
@@ -564,6 +612,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
    "description": "Vulnerability in Oracle APEX (component: General). Supported versions that are affected are 24.1.22, 24.2.21, 26.1.5 and 26.2.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise Oracle APEX. Successful attacks of this vulnerability can result in takeover of Oracle APEX. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-114879",
+   "score": 6.5,
+   "sev": "MEDIUM",
+   "vendor": "Oracle",
+   "cwe": "CWE-284",
+   "pub": "2026-11-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+   "description": "Vulnerability in the Oracle iStore product of Oracle E-Business Suite (component: Shopping Cart). Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle iStore. Successful attacks of this vulnerability can result in unauthorized access to critical data or complete access to all Oracle iStore accessible data. CVSS 3.1 Base Score 6.5 (Confidentiality impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N).",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-114939",
@@ -626,6 +686,78 @@
    "added": "2026-11-20"
   },
   {
+   "id": "CVE-2026-114993",
+   "score": 5.3,
+   "sev": "MEDIUM",
+   "vendor": "Oracle",
+   "cwe": "CWE-200",
+   "pub": "2026-11-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+   "description": "Vulnerability in the Oracle Hyperion Data Relationship Management product of Oracle Hyperion (component: Access and security). The supported version that is affected is 11.2.26.0.000. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle Hyperion Data Relationship Management. Successful attacks of this vulnerability can result in unauthorized read access to a subset of Oracle Hyperion Data Relationship Management accessible data. CVSS 3.1 Base Score 5.3 (Confidentiality impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N).",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "CVE-2026-115117",
+   "score": 7.6,
+   "sev": "HIGH",
+   "vendor": "Oracle",
+   "cwe": "CWE-284",
+   "pub": "2026-11-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:L",
+   "description": "Vulnerability in the Oracle Hyperion Financial Management product of Oracle Hyperion (component: Security). The supported version that is affected is 11.2.26.0.000. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Financial Management. Successful attacks of this vulnerability can result in unauthorized creation, deletion or modification access to critical data or all Oracle Hyperion Financial Management accessible data as well as unauthorized read access to a subset of Oracle Hyperion Financial Management accessible data and unauthorized ability to cause a partial denial of service (partial DOS) of Oracle Hyperion Financial Management. CVSS 3.1 Base Score 7.6 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:L).",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "CVE-2026-115140",
+   "score": 7.4,
+   "sev": "HIGH",
+   "vendor": "Oracle",
+   "cwe": "CWE-284",
+   "pub": "2026-11-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+   "description": "Vulnerability in the Oracle Hyperion Planning product of Oracle Hyperion (component: Security). The supported version that is affected is 11.2.26.0.000. Difficult to exploit vulnerability allows unauthenticated attacker with network access via HTTPS to compromise Oracle Hyperion Planning. Successful attacks of this vulnerability can result in unauthorized creation, deletion or modification access to critical data or all Oracle Hyperion Planning accessible data as well as unauthorized access to critical data or complete access to all Oracle Hyperion Planning accessible data. CVSS 3.1 Base Score 7.4 (Confidentiality and Integrity impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N).",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "CVE-2026-116001",
+   "score": 7.5,
+   "sev": "HIGH",
+   "vendor": "Apache",
+   "cwe": "CWE-476",
+   "pub": "2026-11-23",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "description": "NULL pointer dereference vulnerability in Apache Perl. This issue affects Apache Perl: from 1.99_04 through 2.0.13. Users are recommended to upgrade to version 2.0.14, which fixes the issue.",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "CVE-2026-116005",
+   "score": 7.5,
+   "sev": "HIGH",
+   "vendor": "Apache",
+   "cwe": "CWE-121",
+   "pub": "2026-11-23",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "description": "Fixed-size stack buffer overflow vulnerability in Apache Perl. This issue affects Apache Perl: from 1.99_01 through 2.0.13. Users are recommended to upgrade to version 2.0.14, which fixes the issue.",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "CVE-2026-116043",
+   "score": 7.5,
+   "sev": "HIGH",
+   "vendor": "Apache",
+   "cwe": "CWE-125",
+   "pub": "2026-11-23",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "description": "NULL pointer dereference, Out-of-bounds read vulnerability in Apache Perl. This issue affects Apache Perl: from 1.99_01 through 2.0.13. Also fixes an out-of-bounds read in per-request $/ save/restore for which CVE-2026-116021 (now rejected) had previously been assigned. Users are recommended to upgrade to version 2.0.14, which fixes the issue.",
+   "added": "2026-12-01"
+  },
+  {
    "id": "CVE-2026-116153",
    "score": 2.5,
    "sev": "LOW",
@@ -672,6 +804,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
    "description": "Dell PowerStore contains a Server-Side Request Forgery (SSRF) vulnerability. An authenticated user with limited privileges could potentially exploit this vulnerability, potentially leading to information disclosure via requests to internal services.",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-116443",
+   "score": 9.8,
+   "sev": "CRITICAL",
+   "vendor": "Dell",
+   "cwe": "CWE-121",
+   "pub": "2026-11-18",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "description": "Dell PowerStore SDNAS contains a stack-based buffer overflow in the NAS TFTP service that could allow an unauthenticated remote attacker to cause a denial of service or potential code execution.",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-116448",
@@ -938,6 +1082,18 @@
    "added": "2026-11-20"
   },
   {
+   "id": "CVE-2026-120570",
+   "score": 6.4,
+   "sev": "MEDIUM",
+   "vendor": "WordPress",
+   "cwe": "CWE-79",
+   "pub": "2026-11-26",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+   "description": "The Enfold theme for WordPress is vulnerable to Stored Cross-Site Scripting via the 'templateName' parameter in all versions up to, and including, 8.3.1 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The AJAX save handler validates a nonce and requires only the edit_posts capability, meaning a Contributor can legitimately obtain the nonce from their own post-edit screen and store a malicious template name that subsequently fires in every privileged user's session.",
+   "added": "2026-12-01"
+  },
+  {
    "id": "CVE-2026-120718",
    "score": 8.1,
    "sev": "HIGH",
@@ -1082,6 +1238,18 @@
    "added": "2026-11-20"
   },
   {
+   "id": "CVE-2026-122121",
+   "score": 6.1,
+   "sev": "MEDIUM",
+   "vendor": "Apache",
+   "cwe": "CWE-79",
+   "pub": "2026-11-25",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+   "description": "Cross Site Scripting (XSS) in 2.10 Legacy Theming in Apache JSPWIKI version 2.10.0 through 3.0.0 on all platforms allows specially crafted filenames of uploaded attachments to potentially render unescaped html or javascript to the browser. Users are recommended to upgrade to version 3.0.1, which fixes this issue.",
+   "added": "2026-12-01"
+  },
+  {
    "id": "CVE-2026-122226",
    "score": 2.2,
    "sev": "LOW",
@@ -1104,6 +1272,18 @@
    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
    "description": "sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is Alpine Linux.",
    "added": "2026-11-20"
+  },
+  {
+   "id": "CVE-2026-123169",
+   "score": 5.4,
+   "sev": "MEDIUM",
+   "vendor": "SolarWinds",
+   "cwe": "CWE-307",
+   "pub": "2026-11-24",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+   "description": "SolarWinds Serv-U was found to be affected by an authentication vulnerability in its TOTP-based multi-factor authentication mechanism due to insufficient brute-force protection.",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-123181",
@@ -1188,6 +1368,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
    "description": "VMware vCenter contains multiple denial-of-service vulnerabilities in the VMware Directory Service. Broadcom has evaluated the severity of these issues to be in the Important severity range with a maximum CVSSv3 base score of 7.5. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco Cloud Platform 5.1.x: fixed in KB463501 VMware Telco Cloud Platform 5.2: fixed in KB463501 VMware Telco Cloud Infrastructure 3.0: fixed in KB463501",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-123913",
+   "score": 8.2,
+   "sev": "HIGH",
+   "vendor": "VMware",
+   "cwe": "CWE-121",
+   "pub": "2026-11-26",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+   "description": "VMware ESX contains a stack-based buffer-overflow vulnerability in the VMkernel. Broadcom has evaluated the severity of this issue to be in the Important severity range with a maximum CVSSv3 base score of 8.2. Affected versions: VMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735 VMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133 VMware ESX 8.0: fixed in ESXi80U3m-25926933 VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco Cloud Platform 5.1.x: fixed in KB463501",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-123925",
@@ -1404,6 +1596,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
    "description": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-125718",
+   "score": 9.1,
+   "sev": "CRITICAL",
+   "vendor": "Adobe",
+   "cwe": "CWE-89",
+   "pub": "2026-11-24",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:L",
+   "description": "Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in a Security feature bypass. A low-privileged attacker could leverage this vulnerability to bypass security measures and gain unauthorized read and limited write access. Exploitation of this issue does not require user interaction. Scope is changed.",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-126163",
@@ -1670,6 +1874,18 @@
    "added": "2026-11-27"
   },
   {
+   "id": "CVE-2026-130151",
+   "score": 8.5,
+   "sev": "HIGH",
+   "vendor": "Okta",
+   "cwe": "CWE-125",
+   "pub": "2026-11-19",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+   "description": "Okta Privileged Access (OPA) Gateway includes a version of the FreeRDP library affected by memory management issues in its smartcard redirection handling. When an RDP session is established meeting specific session criteria, command execution within the context of the local Gateway service account may be allowed.",
+   "added": "2026-12-01"
+  },
+  {
    "id": "CVE-2026-130590",
    "score": 4.3,
    "sev": "MEDIUM",
@@ -1680,6 +1896,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
    "description": "react-native-webview 11.25.1 through 17.1.0 on Android contains a denial of service vulnerability that allows web content to crash the host application via malformed Content-Disposition headers. Attackers can serve a download whose filename* parameter has invalid percent-encoding, triggering an uncaught IllegalArgumentException in URLUtil.parseContentDisposition on the main thread to terminate the app.",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-130622",
+   "score": 7.1,
+   "sev": "HIGH",
+   "vendor": "AWS",
+   "cwe": "CWE-441",
+   "pub": "2026-11-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:L/I:H/A:N",
+   "description": "Incorrect authorization in the credential loading logic in AWS Private CA Connector for Kubernetes (aws-privateca-issuer) before 1.12.0 might allow an authenticated remote user with permission to create namespace-scoped issuers to obtain certificates, including subordinate CA certificates, signed by another namespace's AWS Private CA with that namespace's stored AWS credentials, via a namespace-scoped issuer that references a credentials Secret in that namespace. To remediate this issue, users should first copy any credentials Secret they intend a namespace-scoped issuer to use into that issuer's namespace and update the issuer's secretRef.namespace to match. Then, upgrade aws-privateca-issuer to version 1.12.0 or the AWS Private CA Connector for Kubernetes EKS add-on to version v1.12.0-eksbuild.1.",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-130651",
@@ -1742,6 +1970,18 @@
    "added": "2026-11-20"
   },
   {
+   "id": "CVE-2026-130669",
+   "score": 3.3,
+   "sev": "LOW",
+   "vendor": "ImageMagick",
+   "cwe": "CWE-617",
+   "pub": "2026-11-18",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
+   "description": "ImageMagick before 7.1.2-35 contains a null pointer dereference vulnerability that allows attackers to crash the process by using the -subimage option on a single-image list. Attackers can supply input producing an image list with only one image while -subimage is applied, causing a denial of service.",
+   "added": "2026-12-01"
+  },
+  {
    "id": "CVE-2026-130670",
    "score": 3.3,
    "sev": "LOW",
@@ -1752,6 +1992,18 @@
    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
    "description": "ImageMagick before 7.1.2-35 contains a heap buffer over-read vulnerability that allows attackers to read beyond allocated memory when BGRO image data is imported. Attackers can supply crafted BGRO data for processing to crash the application or leak adjacent heap memory contents.",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-130756",
+   "score": 9.8,
+   "sev": "CRITICAL",
+   "vendor": "Node.js",
+   "cwe": "CWE-295",
+   "pub": "2026-11-18",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "description": "pnpm exe before 10.34.8 embeds an outdated Node.js runtime that still trusts compromised eMudhra intermediate CA certificates during registry TLS connections. Network attackers holding a recovered intermediate key can intercept standalone pnpm registry fetches and serve forged package metadata or tarballs.",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-130920",
@@ -1776,6 +2028,30 @@
    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N",
    "description": "Improper state validation in GPU in Google Chrome prior to 158.0.8127.36 allowed a remote attacker who had compromised the renderer process to bypass site isolation via a crafted HTML page. (Chromium security severity: High)",
    "added": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-130972",
+   "score": 3.1,
+   "sev": "LOW",
+   "vendor": "Google",
+   "cwe": "CWE-203",
+   "pub": "2026-11-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N",
+   "description": "Observable discrepancy in PictureInPicture in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to leak cross-origin data via a crafted HTML page. (Chromium security severity: Low)",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "CVE-2026-130976",
+   "score": 8.8,
+   "sev": "HIGH",
+   "vendor": "Google",
+   "cwe": "CWE-416",
+   "pub": "2026-11-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "description": "Use after free in PDFium in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted PDF file. (Chromium security severity: Medium)",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-131011",
@@ -1812,6 +2088,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
    "description": "Information leak in DOM in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to obtain sensitive information via a crafted HTML page. (Chromium security severity: Medium)",
    "added": "2026-11-20"
+  },
+  {
+   "id": "CVE-2026-131190",
+   "score": 7.5,
+   "sev": "HIGH",
+   "vendor": "Splunk",
+   "cwe": "CWE-798",
+   "pub": "2026-11-19",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+   "description": "In Splunk Enterprise versions below 10.4.5, 10.2.9, 10.0.12, and 9.4.17, an unauthenticated user could access RapidDiag process metadata and log file inventory information through the Representational State Transfer (REST) API. The vulnerability is possible because certain RapidDiag REST API endpoints accept a factory-default shared key for node authentication, which lets requests bypass Splunk user authentication. For more information see Using RapidDiag (https://help.splunk.com/en/splunk-enterprise/administer/troubleshoot/9.0/contact-splunk-support/using-rapiddiag) and Secure Splunk Enterprise services with pass4SymmKey (https://help.splunk.com/en/splunk-enterprise/administer/manage-users-and-security/10.0/secure-distributed-and-clustered-splunk-environments/secure-splunk-enterprise-services-with-pass4symmkey) in the Splunk documentation.",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-131205",
@@ -1874,6 +2162,18 @@
    "added": "2026-11-27"
   },
   {
+   "id": "CVE-2026-131260",
+   "score": 8.7,
+   "sev": "HIGH",
+   "vendor": "Splunk",
+   "cwe": "CWE-79",
+   "pub": "2026-11-19",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+   "description": "In Splunk SOAR versions below 8.8.0, a user with the containers:edit permission could import a container that includes a malicious Hypertext Markup Language (HTML) note. When another user views the imported note, Splunk SOAR could run unauthorized JavaScript in the browser of that user, exposing data and allowing actions available to that user. The vulnerability is possible because Splunk SOAR does not sanitize HTML note content during container import before it renders the content in Mission Control.",
+   "added": "2026-12-01"
+  },
+  {
    "id": "CVE-2026-131274",
    "score": 2.7,
    "sev": "LOW",
@@ -1896,6 +2196,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L",
    "description": "In Splunk SOAR versions below 8.8.0, a user with container edit permission could supply timestamps when creating containers and artifacts through the Representational State Transfer (REST) API. This could alter the timeline shown to analysts and cause configured data retention strategies to delete affected records earlier than intended. The vulnerability is possible because the REST API accepts client-supplied values for timestamps that Splunk SOAR uses to order records and apply data retention. The early deletion impact requires an applicable data retention strategy; the timeline impact does not. For more information see Manage your PostgreSQL database with data retention strategies (https://help.splunk.com/en/splunk-soar/soar-on-premises/administer-soar-on-premises/6.4.0/manage-your-splunk-soar-on-premises-system-health-and-performance/manage-your-postgresql-database-with-data-retention-strategies) in the Splunk documentation.",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-131276",
+   "score": 4.3,
+   "sev": "MEDIUM",
+   "vendor": "Splunk",
+   "cwe": "CWE-863",
+   "pub": "2026-11-19",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+   "description": "In Splunk SOAR versions below 8.8.0, an authenticated user that holds a role with the System Settings view permission but not the Assets view permission could view asset and tenant metadata in the ingestion history view. The ingestion history view does not restrict summary results to assets and tenants that the user can view.",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-131278",
@@ -1946,6 +2258,18 @@
    "added": "2026-11-27"
   },
   {
+   "id": "CVE-2026-131299",
+   "score": 7.5,
+   "sev": "HIGH",
+   "vendor": "Splunk",
+   "cwe": "CWE-611",
+   "pub": "2026-11-19",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+   "description": "In Splunk App for Stream versions below 8.1.7, an unauthenticated user who can reach the Splunk App for Stream Representational State Transfer (REST) API on the management port (8089) could upload an Extensible Markup Language (XML) vocabulary file, which lets the vocabulary upload endpoint read local files accessible to the Splunk process or send outbound requests. The vulnerability is possible because the vocabulary upload endpoint parses uploaded XML without an application-level policy that blocks external entity resolution. For more information see About Splunk Stream (https://help.splunk.com/en/splunk-enterprise/collect-stream-data/install-and-configure-splunk-stream/8.1/introduction/about-splunk-stream) and restmap.conf (https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/9.4/configuration-file-reference/9.4.3-configuration-file-reference/restmap.conf) in the Splunk documentation.",
+   "added": "2026-12-01"
+  },
+  {
    "id": "CVE-2026-132165",
    "score": 9.8,
    "sev": "CRITICAL",
@@ -1980,6 +2304,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:H",
    "description": "In JetBrains TeamCity before 2026.2.1 stored XSS in Git VCS root settings was possible",
    "added": "2026-11-20"
+  },
+  {
+   "id": "CVE-2026-133071",
+   "score": 5.4,
+   "sev": "MEDIUM",
+   "vendor": "Moodle",
+   "cwe": "CWE-639",
+   "pub": "2026-11-19",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+   "description": "A flaw was found in Moodle. Due to a missing authorization check when editing Lesson activity pages, authenticated users with teacher privileges can view and move lesson pages from courses they are not permitted to access into their own lessons. This issue can lead to unauthorized access and modification of restricted course content.",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-133072",
@@ -2042,6 +2378,30 @@
    "added": "2026-11-27"
   },
   {
+   "id": "CVE-2026-134844",
+   "score": 7.5,
+   "sev": "HIGH",
+   "vendor": "PostgreSQL",
+   "cwe": "CWE-427",
+   "pub": "2026-11-23",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "description": "pgjdbc, the PostgreSQL JDBC Driver, uses unqualified operators and functions in the catalog queries of DatabaseMetaData, ResultSetMetaData and TypeInfoCache. A role with CREATE on a schema of the application's search_path can add an operator with an exact type match, and the server runs it with the privileges of the application's role. TypeInfoCache also resolves an unqualified type name such as interval by its own ranking. A domain with that name in another schema, even the temporary schema of another session, can be used instead, and its CHECK runs in the application's session. All versions before 42.7.15 are affected, and 42.7.15 fixes the problem.",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "CVE-2026-135390",
+   "score": 7.4,
+   "sev": "HIGH",
+   "vendor": "Go",
+   "cwe": "CWE-287",
+   "pub": "2026-11-24",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+   "description": "Pion DTLS is a Go implementation of Datagram Transport Layer Security. From 2.1.0 until 3.1.14, a listener performing DTLS 1.2 resumption accepted a session created by an outbound client connection without checking which role created it. A malicious server previously contacted by the application can retain the outbound session secret, select the client-side cached session through its session key, and present it to the application's reachable listener when both connections share a SessionStore. The attacker must first complete an outbound connection. WebRTC users are not affected. The listener can accept application data without running its normal PSK callback or client-certificate authentication checks, allowing a peer trusted only for an outbound connection to gain unauthorized listener access. The issue is fixed in version 3.1.14.",
+   "added": "2026-12-01"
+  },
+  {
    "id": "CVE-2026-135707",
    "score": 3.3,
    "sev": "LOW",
@@ -2090,6 +2450,18 @@
    "added": "2026-11-27"
   },
   {
+   "id": "CVE-2026-135735",
+   "score": 6.1,
+   "sev": "MEDIUM",
+   "vendor": "FFmpeg",
+   "cwe": "CWE-125",
+   "pub": "2026-11-24",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H",
+   "description": "FFmpeg before 9.1 contains a heap out-of-bounds read vulnerability in filter_slice_rgba_planar() that allows attackers to read beyond lookup tables using unmasked high bit depth planar samples. Attackers can supply crafted video with samples exceeding the nominal depth, passed unchanged by rawvideo, to crash the application or leak heap contents into output video.",
+   "added": "2026-12-01"
+  },
+  {
    "id": "CVE-2026-135740",
    "score": 7.8,
    "sev": "HIGH",
@@ -2102,6 +2474,18 @@
    "added": "2026-11-27"
   },
   {
+   "id": "CVE-2026-135746",
+   "score": 6.8,
+   "sev": "MEDIUM",
+   "vendor": "Samsung",
+   "cwe": "CWE-787",
+   "pub": "2026-11-24",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:L",
+   "description": "An off-by-one error in String::WriteOneByte() in Samsung lwnode can cause a one-byte out-of-bounds write when copying a UTF-16 string",
+   "added": "2026-12-01"
+  },
+  {
    "id": "CVE-2026-13594",
    "score": 9.1,
    "sev": "CRITICAL",
@@ -2112,6 +2496,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
    "description": "Zoho Corporation's ManageEngine Log360 and EventLog Analyzer versions 13062 and below are vulnerable to an issue that could allow an adversary to gain unauthorized access to the product.",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-136822",
+   "score": 9.9,
+   "sev": "CRITICAL",
+   "vendor": "D-Link",
+   "cwe": "CWE-77",
+   "pub": "2026-11-25",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+   "description": "A vulnerability has been found in D-Link R32 1.10B02. The impacted element is the function SetDeviceSettings of the file /usr/bin/httpd of the component DHMAPI Action Handler. Such manipulation of the argument TZLocation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used.",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-137072",
@@ -2136,6 +2532,30 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
    "description": "A user with edit access to one folder could modify, move or delete Git Sync provisioned resources in folders where they only had view access, through the provisioning files API (incorrect authorization).",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-138346",
+   "score": 8.7,
+   "sev": "HIGH",
+   "vendor": "Microsoft",
+   "cwe": "CWE-639",
+   "pub": "2026-11-29",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
+   "description": "In Y Soft SAFEQ Cloud PC Client for Windows and macOS before 2026.09.03.4, under specific conditions, an attacker who already has access to a workstation running the PC Client, and who has specific knowledge of the customer's environment and the targeted workstation, could access files on another workstation running the PC Client within the same organization, including locally stored print jobs (local storage or hybrid mode). Access from outside the customer's organization is not possible.",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "CVE-2026-138391",
+   "score": 10.0,
+   "sev": "CRITICAL",
+   "vendor": "D-Link",
+   "cwe": "CWE-119",
+   "pub": "2026-11-30",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+   "description": "A vulnerability has been found in D-Link DI-8100 16.07.26A1. Affected by this issue is the function httpd_do_recv of the file /usr/sbin/jhttpd. The manipulation leads to heap-based buffer overflow. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used.",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-16682",
@@ -2462,6 +2882,18 @@
    "added": "2026-11-20"
   },
   {
+   "id": "CVE-2026-71481",
+   "score": 7.5,
+   "sev": "HIGH",
+   "vendor": "PHP",
+   "cwe": "CWE-347",
+   "pub": "2026-11-18",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+   "description": "ALTCHA PHP is a lightweight PHP library for creating and verifying ALTCHA challenges. From 2.0.0 until 2.0.3, the verifySolution method skips HMAC signature verification when a challenge payload omits the signature field, even when hmacSignatureSecret is configured. An attacker can remove the signature, supply attacker-selected low-difficulty challenge parameters, solve the resulting proof of work, and submit a payload that verifies successfully, bypassing the CAPTCHA control. This issue is fixed in version 2.0.3.",
+   "added": "2026-12-01"
+  },
+  {
    "id": "CVE-2026-73570",
    "score": 8.9,
    "sev": "HIGH",
@@ -2496,6 +2928,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
    "description": "An integer underflow in the mcpack2pb component of Apache bRPC (version < 1.18.0) on all platforms allows remote attackers to crash a bRPC server by sending a request containing a string field with a zero value_size. The UnparsedValue::as_string() function computes `_size - 1` without validating `_size`; when value_size is 0 the expression underflows to SIZE_MAX, resize() throws std::length_error, and because the exception is not caught on the request parsing path the process aborts (SIGABRT). Root Cause: In src/mcpack2pb/parser.cpp, UnparsedValue::as_string() resizes the output string to `_size - 1`, where `_size` is the value_size of a string field taken directly from the network data. A value_size of 0 underflows the unsigned size_t, and the subsequent resize() throws an exception that is not caught. Affected Scenarios: bRPC servers that accept nshead frames wired to the ubrpc mcpack2 adaptor (for example the NsheadService + UbrpcMcpack2Adaptor deployment pattern) can be crashed by a single unauthenticated request. Stock open-source bRPC registers the ubrpc/nshead_mcpack protocols as client-only, so default server configurations are not affected. How to Fix: 1. Upgrade bRPC to a version that includes this fix. 2. Apply the patch in PR https://github.com/apache/brpc/pull/3450",
    "added": "2026-11-20"
+  },
+  {
+   "id": "CVE-2026-75795",
+   "score": 8.8,
+   "sev": "HIGH",
+   "vendor": "WordPress",
+   "cwe": "CWE-352",
+   "pub": "2026-11-18",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "description": "The Edwiser Bridge WordPress plugin before 4.3.5 does not correctly scope one of its REST API authentication checks, disabling WordPress's REST nonce validation for every route on the site, which allows attackers to make a logged-in administrator perform arbitrary privileged actions, such as creating a new administrator account, via CSRF.",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-76024",
@@ -2640,6 +3084,18 @@
    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
    "description": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Information into Log File vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Information exposure and Unauthorized access.",
    "added": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-82149",
+   "score": 5.9,
+   "sev": "MEDIUM",
+   "vendor": "Dell",
+   "cwe": "CWE-15",
+   "pub": "2026-11-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:N",
+   "description": "Dell SupportAssist OS Recovery, versions prior to 5.5.16.3, contain an External Control of System or Configuration Setting vulnerability. An unauthenticated attacker with adjacent network access could potentially exploit this vulnerability, leading to Elevation of Privileges.",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-82174",
@@ -2858,6 +3314,18 @@
    "added": "2026-11-30"
   },
   {
+   "id": "CVE-2026-91540",
+   "score": 7.3,
+   "sev": "HIGH",
+   "vendor": "Oracle",
+   "cwe": "CWE-287",
+   "pub": "2026-11-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:C/C:H/I:H/A:N",
+   "description": "Vulnerability in the Oracle Access Manager product of Oracle Fusion Middleware (component: Authentication Engine). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Difficult to exploit vulnerability allows high privileged attacker with network access via SAML to compromise Oracle Access Manager. Successful attacks require human interaction from a person other than the attacker and while the vulnerability is in Oracle Access Manager, attacks may significantly impact additional products (scope change). Successful attacks of this vulnerability can result in unauthorized creation, deletion or modification access to critical data or all Oracle Access Manager accessible data as well as unauthorized access to critical data or complete access to all Oracle Access Manager accessible data. CVSS 3.1 Base Score 7.3 (Confidentiality and Integrity impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:C/C:H/I:H/A:N).",
+   "added": "2026-12-01"
+  },
+  {
    "id": "CVE-2026-91896",
    "score": 3.9,
    "sev": "LOW",
@@ -2952,6 +3420,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:L/A:N",
    "description": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.6 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to read Kubernetes Secrets from other namespaces in clusters connected through the GitLab agent for Kubernetes due to incorrect authorization in workspaces.",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-97330",
+   "score": 6.8,
+   "sev": "MEDIUM",
+   "vendor": "WordPress",
+   "cwe": "CWE-79",
+   "pub": "2026-11-18",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:H",
+   "description": "The Team Members WordPress plugin before 5.4.2 does not properly escape team member social link URLs when they are rendered back in the administration area, allowing users with the Contributor role and above to perform Stored Cross-Site Scripting attacks against higher privileged users who edit the team.",
+   "added": "2026-12-01"
   },
   {
    "id": "CVE-2026-99143",

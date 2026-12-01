@@ -1573,5 +1573,243 @@
   "flaw": "A response naming an unused task makes the kernel dereference a NULL pointer.",
   "access": "Remote with no login, from a malicious iSCSI target; no user action needed.",
   "impact": "Can crash the system, an outage. No data is read; nothing is changed."
+ },
+ "CVE-2026-100971": {
+  "vendor": "NVIDIA OpenShell",
+  "affects": "NVIDIA OpenShell for Linux (L7 path allowlist)",
+  "flaw": "Semicolon-dot path sequences slip past the path allowlist, a path traversal.",
+  "access": "Local, with a low-privilege account; no user action needed.",
+  "impact": "Can read and tamper with data reaching beyond the sandbox's allowed paths. No outage."
+ },
+ "CVE-2026-114843": {
+  "vendor": "Oracle Financial Services",
+  "affects": "Oracle Financial Services Enterprise Case Management (Web UI)",
+  "flaw": "A weakness in the Web UI lets a signed-in user compromise the application over HTTP.",
+  "access": "Remote, with a low-privilege account; no user action needed.",
+  "impact": "Can read a subset of data and change some data. No outage."
+ },
+ "CVE-2026-114879": {
+  "vendor": "Oracle E-Business Suite",
+  "affects": "Oracle iStore in E-Business Suite (Shopping Cart)",
+  "flaw": "A weakness in the shopping cart lets a signed-in user compromise iStore over HTTP.",
+  "access": "Remote, with a low-privilege account; no user action needed.",
+  "impact": "Can read all of iStore's data. Nothing is changed; no outage."
+ },
+ "CVE-2026-114993": {
+  "vendor": "Oracle Hyperion",
+  "affects": "Oracle Hyperion Data Relationship Management (access and security)",
+  "flaw": "A weakness in access and security lets an outside attacker compromise the application over HTTP.",
+  "access": "Remote with no login; no user action needed.",
+  "impact": "Can read a subset of the application's data. Nothing is changed; no outage."
+ },
+ "CVE-2026-115117": {
+  "vendor": "Oracle Hyperion",
+  "affects": "Oracle Hyperion Financial Management (Security component)",
+  "flaw": "A weakness in the security component lets a signed-in user compromise the application over HTTP.",
+  "access": "Remote, with a low-privilege account; no user action needed.",
+  "impact": "Can change or delete all data, read a subset of it and cause a partial outage."
+ },
+ "CVE-2026-115140": {
+  "vendor": "Oracle Hyperion",
+  "affects": "Oracle Hyperion Planning (Security component)",
+  "flaw": "A weakness in the security component lets an outside attacker compromise the application over HTTPS.",
+  "access": "Remote with no login, but hard to exploit; no user action needed.",
+  "impact": "Can read and change all of the application's data. No outage."
+ },
+ "CVE-2026-116001": {
+  "vendor": "Apache mod_perl",
+  "affects": "Apache Perl (mod_perl)",
+  "flaw": "A NULL pointer dereference.",
+  "access": "Remote with no login; no user action needed.",
+  "impact": "Can crash the service, a full outage. No data is read; nothing is changed."
+ },
+ "CVE-2026-116005": {
+  "vendor": "Apache mod_perl",
+  "affects": "Apache Perl (mod_perl)",
+  "flaw": "A fixed-size stack buffer overflow.",
+  "access": "Remote with no login; no user action needed.",
+  "impact": "Can crash the service, a full outage. No data is read; nothing is changed."
+ },
+ "CVE-2026-116043": {
+  "vendor": "Apache mod_perl",
+  "affects": "Apache Perl (mod_perl)",
+  "flaw": "A NULL pointer dereference and an out-of-bounds read, including in per-request $/ save and restore.",
+  "access": "Remote with no login; no user action needed.",
+  "impact": "Can crash the service, a full outage. No data is read; nothing is changed."
+ },
+ "CVE-2026-116443": {
+  "vendor": "Dell PowerStore",
+  "affects": "Dell PowerStore SDNAS (NAS TFTP service)",
+  "flaw": "A stack-based buffer overflow in the NAS TFTP service.",
+  "access": "Remote with no login; no user action needed.",
+  "impact": "Can crash the service or possibly run code, taking full control."
+ },
+ "CVE-2026-120570": {
+  "vendor": "Enfold",
+  "affects": "Enfold theme for WordPress",
+  "flaw": "A template name saved through AJAX isn't sanitized, allowing stored cross-site scripting.",
+  "access": "Remote, with a low-privilege (contributor) account; no user action beyond normal page views.",
+  "impact": "Script runs in other users' sessions, reaching beyond the page to read or change some data. No outage."
+ },
+ "CVE-2026-122121": {
+  "vendor": "Apache JSPWiki",
+  "affects": "Apache JSPWiki (legacy theming)",
+  "flaw": "Crafted attachment filenames are rendered unescaped, allowing cross-site scripting.",
+  "access": "Remote with no login; a user must view the crafted attachment page.",
+  "impact": "Script runs in the viewer's browser, reaching beyond the wiki to read or change some data. No outage."
+ },
+ "CVE-2026-123169": {
+  "vendor": "SolarWinds Serv-U",
+  "affects": "SolarWinds Serv-U (TOTP multi-factor login)",
+  "flaw": "The TOTP multi-factor check lacks brute-force protection.",
+  "access": "Remote, with a low-privilege account's password; no user action needed.",
+  "impact": "Can get past the second factor to read and change some of that account's data. No outage."
+ },
+ "CVE-2026-123913": {
+  "vendor": "VMware ESX",
+  "affects": "VMware ESX (VMkernel)",
+  "flaw": "A stack-based buffer overflow in the VMkernel.",
+  "access": "Local, with a high-privilege account; no user action needed.",
+  "impact": "Can take full control, reaching beyond the starting point into the hypervisor."
+ },
+ "CVE-2026-125718": {
+  "vendor": "Adobe Campaign Classic",
+  "affects": "Adobe Campaign Classic",
+  "flaw": "SQL injection that bypasses a security feature.",
+  "access": "Remote, with a low-privilege account; no user action needed.",
+  "impact": "Can read data reaching beyond the app, with limited writes and some disruption."
+ },
+ "CVE-2026-130151": {
+  "vendor": "Okta Privileged Access",
+  "affects": "Okta Privileged Access Gateway (RDP smartcard redirection)",
+  "flaw": "Memory management bugs in the bundled FreeRDP's smartcard redirection.",
+  "access": "Remote, with a low-privilege account, but hard to exploit; no user action needed.",
+  "impact": "Can run commands as the Gateway service, reaching beyond the RDP session."
+ },
+ "CVE-2026-130622": {
+  "vendor": "AWS Private CA",
+  "affects": "AWS Private CA Connector for Kubernetes (aws-privateca-issuer)",
+  "flaw": "An issuer in one namespace can load another namespace's stored AWS credentials.",
+  "access": "Remote, with a low-privilege (issuer-creating) account, but hard to exploit; no user action needed.",
+  "impact": "Can get certificates signed by another namespace's CA, reaching beyond its namespace; learns some data. No outage."
+ },
+ "CVE-2026-130669": {
+  "vendor": "ImageMagick",
+  "affects": "ImageMagick (-subimage option)",
+  "flaw": "A NULL pointer dereference when -subimage is used on a single-image list.",
+  "access": "Local with no login; a user must process the crafted input.",
+  "impact": "Can crash the process, a limited disruption. No data is read; nothing is changed."
+ },
+ "CVE-2026-130972": {
+  "vendor": "Google Chrome",
+  "affects": "Google Chrome (Picture-in-Picture)",
+  "flaw": "An observable difference in Picture-in-Picture leaks cross-origin data.",
+  "access": "Remote with no login, but hard to exploit; a user must open a crafted page.",
+  "impact": "Can learn some cross-origin data. Nothing is changed; no outage."
+ },
+ "CVE-2026-130976": {
+  "vendor": "Google Chrome",
+  "affects": "Google Chrome (PDFium)",
+  "flaw": "A use-after-free in the PDF engine.",
+  "access": "Remote with no login; a user must open a crafted PDF.",
+  "impact": "Can run code inside the browser sandbox."
+ },
+ "CVE-2026-131190": {
+  "vendor": "Splunk Enterprise",
+  "affects": "Splunk Enterprise (RapidDiag REST endpoints)",
+  "flaw": "RapidDiag endpoints accept a factory-default shared key, skipping user login.",
+  "access": "Remote with no login; no user action needed.",
+  "impact": "Can read process metadata and log file inventory. Nothing is changed; no outage."
+ },
+ "CVE-2026-131260": {
+  "vendor": "Splunk SOAR",
+  "affects": "Splunk SOAR (container import, Mission Control)",
+  "flaw": "HTML notes in imported containers aren't sanitized, allowing stored cross-site scripting.",
+  "access": "Remote, with a low-privilege (container edit) account; a user must view the note.",
+  "impact": "Script acts as the viewer, reaching beyond the note to read and change data. No outage."
+ },
+ "CVE-2026-131276": {
+  "vendor": "Splunk SOAR",
+  "affects": "Splunk SOAR (ingestion history view)",
+  "flaw": "The ingestion history view doesn't limit results to assets the user may see.",
+  "access": "Remote, with a low-privilege account; no user action needed.",
+  "impact": "Can learn some asset and tenant metadata. Nothing is changed; no outage."
+ },
+ "CVE-2026-131299": {
+  "vendor": "Splunk App for Stream",
+  "affects": "Splunk App for Stream (REST API on the management port)",
+  "flaw": "XML vocabulary uploads are parsed with external entities enabled (XXE).",
+  "access": "Remote with no login; no user action needed.",
+  "impact": "Can read local files the Splunk process can reach. Nothing is changed; no outage."
+ },
+ "CVE-2026-133071": {
+  "vendor": "Moodle",
+  "affects": "Moodle (Lesson activity editing)",
+  "flaw": "A missing permission check lets teachers view and move lesson pages from courses they can't access.",
+  "access": "Remote, with a low-privilege (teacher) account; no user action needed.",
+  "impact": "Can read some restricted course content and change where it lives by moving pages. No outage."
+ },
+ "CVE-2026-134844": {
+  "vendor": "PostgreSQL JDBC",
+  "affects": "pgjdbc, the PostgreSQL JDBC driver (metadata queries)",
+  "flaw": "Unqualified operator and type names in catalog queries can resolve to attacker-planted objects.",
+  "access": "Remote, with a low-privilege database role, but hard to exploit; no user action needed.",
+  "impact": "Planted code runs with the application's role: can read, change and disrupt its data."
+ },
+ "CVE-2026-135390": {
+  "vendor": "Pion DTLS",
+  "affects": "Pion DTLS (Go) listeners sharing a session store with outbound clients",
+  "flaw": "DTLS 1.2 resumption accepts a session from an outbound connection, skipping listener auth.",
+  "access": "Remote with no login, but hard to exploit; no user action needed.",
+  "impact": "Can bypass listener authentication to read and change data on the connection. No outage."
+ },
+ "CVE-2026-135735": {
+  "vendor": "FFmpeg",
+  "affects": "FFmpeg (high-bit-depth planar RGBA filtering)",
+  "flaw": "A heap out-of-bounds read past lookup tables on over-depth samples.",
+  "access": "Local with no login; a user must process the crafted video.",
+  "impact": "Can crash the application and leak some heap data into output video. Nothing is changed."
+ },
+ "CVE-2026-136822": {
+  "vendor": "D-Link",
+  "affects": "D-Link R32 router (web admin)",
+  "flaw": "OS command injection through the time zone setting.",
+  "access": "Remote, with a low-privilege account; no user action needed.",
+  "impact": "Can run commands and take over the router, reaching beyond it."
+ },
+ "CVE-2026-138391": {
+  "vendor": "D-Link",
+  "affects": "D-Link DI-8100 router (web server)",
+  "flaw": "A heap-based buffer overflow when receiving HTTP requests.",
+  "access": "Remote with no login; no user action needed.",
+  "impact": "Can take full control, reaching beyond the router."
+ },
+ "CVE-2026-71481": {
+  "vendor": "ALTCHA",
+  "affects": "ALTCHA PHP library (with an HMAC secret set)",
+  "flaw": "Signature checks are skipped when the challenge omits its signature, so a CAPTCHA can be bypassed.",
+  "access": "Remote with no login; no user action needed.",
+  "impact": "Can bypass the CAPTCHA control fully. No data is read; no outage."
+ },
+ "CVE-2026-75795": {
+  "vendor": "Edwiser Bridge",
+  "affects": "Edwiser Bridge plugin for WordPress",
+  "flaw": "A misscoped REST check disables nonce validation site-wide, allowing CSRF.",
+  "access": "Remote with no login; a user must open a crafted page while signed in as admin.",
+  "impact": "Can make the admin create a new administrator: full control of the site."
+ },
+ "CVE-2026-82149": {
+  "vendor": "Dell SupportAssist",
+  "affects": "Dell SupportAssist OS Recovery",
+  "flaw": "External control of a system or configuration setting, leading to elevated privileges.",
+  "access": "Adjacent network, with no login, but hard to exploit; no user action needed.",
+  "impact": "Can change system settings and read some data. No outage."
+ },
+ "CVE-2026-91540": {
+  "vendor": "Oracle Access Manager",
+  "affects": "Oracle Access Manager (Authentication Engine, SAML)",
+  "flaw": "A weakness in SAML authentication lets a privileged attacker compromise Access Manager.",
+  "access": "Remote, with a high-privilege account, but hard to exploit; a user must take an action.",
+  "impact": "Can read and change all its data, reaching beyond it to other products. No outage."
  }
 }

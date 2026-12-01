@@ -21,5 +21,11 @@
  "CVE-2026-76024": "contradicts scoring: described as code execution / scored data exposure only",
  "CVE-2026-76300": "thin: Cisco hardening release, no product or impact named",
  "CVE-2026-84905": "contradicts scoring: described as creating higher-privileged accounts with a working login / scored limited integrity only",
- "CVE-2026-88772": "thin: Citrix NetScaler 'RCE or DoS' with no flaw named"
+ "CVE-2026-88772": "thin: Citrix NetScaler 'RCE or DoS' with no flaw named",
+ "CVE-2026-105968": "contradicts scoring: caller must hold an authenticated role whose name contains the required one / scored no login",
+ "CVE-2026-111507": "contradicts scoring: only stated impact is denial of service / scored full confidentiality and integrity compromise",
+ "CVE-2026-130756": "contradicts scoring: pnpm (labeled Node.js) attack needs traffic interception with a recovered CA key / scored easy remote attack",
+ "CVE-2026-135746": "too thin: one-line off-by-one in Samsung lwnode, no product context or how it's reached",
+ "CVE-2026-138346": "contradicts scoring: Y Soft SAFEQ (labeled Microsoft) impact is reading files and needs specific environment knowledge / scored easy with full integrity impact",
+ "CVE-2026-97330": "contradicts scoring: Contributor-level (low-privilege) users can attack / scored high privilege"
 }
