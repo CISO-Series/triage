@@ -27,5 +27,9 @@
  "CVE-2026-130756": "contradicts scoring: pnpm (labeled Node.js) attack needs traffic interception with a recovered CA key / scored easy remote attack",
  "CVE-2026-135746": "too thin: one-line off-by-one in Samsung lwnode, no product context or how it's reached",
  "CVE-2026-138346": "contradicts scoring: Y Soft SAFEQ (labeled Microsoft) impact is reading files and needs specific environment knowledge / scored easy with full integrity impact",
- "CVE-2026-97330": "contradicts scoring: Contributor-level (low-privilege) users can attack / scored high privilege"
+ "CVE-2026-97330": "contradicts scoring: Contributor-level (low-privilege) users can attack / scored high privilege",
+ "CVE-2026-104374": "Not a vulnerability: an informational note about a dormant SSA fork of GitHub's marketing site, scored 0.0.",
+ "CVE-2026-142608": "Description contradicts the scoring: Mongoose BSON forgery described as reading, changing and deleting documents, but scored 0.0 with no impact.",
+ "CVE-2026-137855": "Description contradicts the scoring: Zimbra sanitizer bypass by an unauthenticated email sender, scored 0.0 as a physical attack with no impact.",
+ "CVE-2026-59405": "Description contradicts the scoring: an on-path attacker with no account steals credentials and injects messages, but scored high privilege with limited confidentiality only."
 }

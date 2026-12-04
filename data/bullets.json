@@ -1811,5 +1811,89 @@
   "flaw": "A weakness in SAML authentication lets a privileged attacker compromise Access Manager.",
   "access": "Remote, with a high-privilege account, but hard to exploit; a user must take an action.",
   "impact": "Can read and change all its data, reaching beyond it to other products. No outage."
+ },
+ "CVE-2026-113632": {
+  "vendor": "Apache Camel",
+  "affects": "Apache Camel Google Mail, Drive, Calendar and Sheets components, in apps whose routes use several Google accounts",
+  "flaw": "Each component reuses the first endpoint's Google client for every endpoint, so all routes act as the first account.",
+  "access": "Remote, needs a low-privilege foothold in a route using another account; no user action; hard to exploit.",
+  "impact": "Can read and change mail, files, events and sheets in the wrong account. No outage."
+ },
+ "CVE-2026-119106": {
+  "vendor": "IBM AIX",
+  "affects": "IBM AIX and VIOS",
+  "flaw": "A heap-based buffer overflow.",
+  "access": "Remote, no login, no user action.",
+  "impact": "Can run code: full control of data and the system."
+ },
+ "CVE-2026-119642": {
+  "vendor": "Django",
+  "affects": "Django admin, for models with a custom one-to-one primary key",
+  "flaw": "Repeated changelist searches using the \"pk\" alias let staff enumerate related model data.",
+  "access": "Remote, high-privilege staff account with view permission; no user action.",
+  "impact": "Can learn some related records. Nothing is changed; no outage."
+ },
+ "CVE-2026-122058": {
+  "vendor": "Drupal Simple OAuth",
+  "affects": "Drupal Simple OAuth (OAuth2) & OpenID Connect module",
+  "flaw": "Incorrect authorization lets a user reach restricted functions by browsing to them directly.",
+  "access": "Remote, high-privilege account; no user action; hard to exploit.",
+  "impact": "Can read and change data and disrupt the site."
+ },
+ "CVE-2026-123886": {
+  "vendor": "Spring Data Elasticsearch",
+  "affects": "Spring Data Elasticsearch apps passing untrusted input to @Query methods with positional placeholders",
+  "flaw": "Arguments are inserted before SpEL is evaluated, so an argument holding a SpEL expression gets run.",
+  "access": "Remote, low-privilege; no user action.",
+  "impact": "Can run code in the application and exhaust its memory."
+ },
+ "CVE-2026-125670": {
+  "vendor": "ManageEngine ADManager Plus",
+  "affects": "ManageEngine ADManager Plus (Mobile App management actions)",
+  "flaw": "An authorization bypass lets delegated technicians act on directory objects outside their assigned OU scope.",
+  "access": "Remote, low-privilege technician account; no user action.",
+  "impact": "Can read, change and delete directory objects outside their scope."
+ },
+ "CVE-2026-135416": {
+  "vendor": "D-Link DIR-600L",
+  "affects": "D-Link DIR-600L router",
+  "flaw": "The hedwig.cgi handler is missing an authentication check.",
+  "access": "Remote, no login, no user action.",
+  "impact": "Can change some settings or data. No data is read; no outage."
+ },
+ "CVE-2026-140351": {
+  "vendor": "ImageMagick",
+  "affects": "ImageMagick",
+  "flaw": "A small heap overwrite happens when a crafted image's pixel data is exported in one very specific situation.",
+  "access": "Local with no login and no user action; hard to exploit.",
+  "impact": "Can crash the program, a limited outage. No data is read; nothing is changed."
+ },
+ "CVE-2026-144339": {
+  "vendor": "filelock",
+  "affects": "Python filelock library on Windows",
+  "flaw": "A Windows opportunistic lock on the lock file can delay another process acquiring the lock.",
+  "access": "Local, low-privilege account with read access to the lock file; no user action; hard to exploit.",
+  "impact": "Can slow or stall some lock acquisitions. No data is read; nothing is changed."
+ },
+ "CVE-2026-59372": {
+  "vendor": "Spring Boot",
+  "affects": "Spring Boot Actuator, when the server runs in a Turkish or Azerbaijani locale",
+  "flaw": "Actuator's sanitization of sensitive values mishandles certain characters in those locales.",
+  "access": "Remote, high-privilege access to Actuator endpoints; no user action.",
+  "impact": "Can expose some values that should be masked. Nothing is changed; no outage."
+ },
+ "CVE-2026-78098": {
+  "vendor": "Apache JSPWiki",
+  "affects": "Apache JSPWiki",
+  "flaw": "A specially crafted wiki page bypasses page-level access control lists.",
+  "access": "Remote, low-privilege account; no user action.",
+  "impact": "Can read and change protected pages. No outage."
+ },
+ "CVE-2026-78099": {
+  "vendor": "Apache JSPWiki",
+  "affects": "Apache JSPWiki",
+  "flaw": "Cross-site request forgery protections can be bypassed under specific conditions and HTTP methods.",
+  "access": "Remote, no login; a user must open a crafted page while signed in.",
+  "impact": "Can act as the victim: read, change and delete wiki data, or take the wiki down."
  }
 }

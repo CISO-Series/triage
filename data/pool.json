@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "cves": [
   {
    "id": "CVE-2023-37366",
@@ -144,6 +144,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
    "description": "IBM Langflow OSS 1.0.0 through 1.12.3 is vulnerable to server-side request forgery (SSRF). This may allow an authenticated attacker to send unauthorized requests from the system, potentially leading to network enumeration or facilitating other attacks.",
    "added": "2026-11-20"
+  },
+  {
+   "id": "CVE-2026-104374",
+   "score": 0.0,
+   "sev": "NONE",
+   "vendor": "GitHub",
+   "cwe": "CWE-1104",
+   "pub": "2026-12-02",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N",
+   "description": "The repository is SSA's 2018 fork of GitHub Inc.'s `github/government.github.com` marketing site, created solely to contribute a data-list entry upstream. SSA's total contribution — six commits, all from `open.source@ssa.gov` on 2018-07-27, verified against the git history at the reviewed commit:\\n\\n```diff\\n# 32a9f1e / ae54031 — _data/governments.yml (\\\"U.S. Federal\\\" section)\\n+ - SSAgov\\n# f0885ce / a295d10 — _data/governments.yml (dead-link removal)\\n- - OntarioDigital\\n# d00a9a9 — _data/civic_hackers.yml (dead-link removal)\\n- - spendb\\n# b2af669 — _data/research.yml (dead-link removal)\\n- - scalability-llnl\\n```\\n\\nThe reviewed commit `0580274` is a merge authored from a `github.com` maintainer address on 2018-07-31, combining SSA's contribution branch (`patch-1`) with the then-current upstream branch; the last push was 2018-08-01 and the repository has been dormant since. No SSA-authored code, configuration, workflow, hostname, or secret exists anywhere in it. Of the eight branches, `patch-1` is SSA's contribution branch (YAML edits only) and the other six non-default branches are upstream feature branches inherited at fork time, authored 2015–2018 from non-SSA addresses.\\n\\nBecause the repository is a 2018 snapshot of a third-party (GitHub Inc.) codebase whose only surviving SSA-authored content is one YAML list line (`_data/governments.yml:701`, confirmed by blame), static-analysis, dependency, and secret-scan results it produces are upstream-attributable — see *Not filed* for the full disposition of all 33 scanner results. None represents an SSA vulnerability. The repository also is not deployed: `CNAME` names `government.github.com`, a GitHub-owned domain already bound to the upstream repository's own Pages deployment, and GitHub Pages will not bind the same custom domain to a second repository.\\n\\nFiled as Informational because dormant contribution forks under an agency GitHub organization create recurring false-positive load on organization-wide security scanning and expose the agency to supply-chain-alert fatigue for code it neither wrote nor operates.\\n\\nAdditional affected files (entire file): N/A — Informational",
+   "added": "2026-12-04"
   },
   {
    "id": "CVE-2026-104682",
@@ -468,6 +480,18 @@
    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N",
    "description": "An issue was discovered in Django 6.1 before 6.1.3, 6.0 before 6.0.10, and 5.2 before 5.2.19. The `django.middleware.cache.UpdateCacheMiddleware` and the `django.views.decorators.cache.cache_page()` decorator generate identical cache keys for requests that omit a header listed in the response’s `Vary` header and requests that include that header with an empty value, potentially allowing remote attackers to access private data cached for another request. Earlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected. Django would like to thank Andrew Gonzalez for reporting this issue.",
    "added": "2026-11-20"
+  },
+  {
+   "id": "CVE-2026-113632",
+   "score": 6.8,
+   "sev": "MEDIUM",
+   "vendor": "Apache",
+   "cwe": "CWE-488",
+   "pub": "2026-12-03",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N",
+   "description": "Exposure of Data Element to Wrong Session vulnerability in Apache Camel Google Mail, Google Drive, Google Calendar and Google Sheets components. This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0. The google-mail, google-mail-stream, google-drive, google-calendar, google-calendar-stream, google-sheets and google-sheets-stream components created a single Google API client per component, from the credentials (clientId, clientSecret, refreshToken or accessToken, or serviceAccountKey with delegate) of the first endpoint that needed one, and handed that client to every other endpoint of the component regardless of the credentials configured on it. In an application whose routes use several Google accounts, every endpoint therefore acted as the first account: messages were read and sent in its mailbox, and files, events and spreadsheets were read and changed in it, without any log entry. An application that uses a single Google account is not affected. Upgrade to Apache Camel 4.24.0, which fixes the issue. Users on the 4.22.x LTS release stream should upgrade to 4.22.3. Users on the 4.18.x LTS release stream should upgrade to 4.18.6.",
+   "added": "2026-12-04"
   },
   {
    "id": "CVE-2026-113698",
@@ -962,6 +986,18 @@
    "added": "2026-11-20"
   },
   {
+   "id": "CVE-2026-119106",
+   "score": 9.8,
+   "sev": "CRITICAL",
+   "vendor": "IBM",
+   "cwe": "CWE-122",
+   "pub": "2026-12-03",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "description": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary code due to a heap-based buffer overflow.",
+   "added": "2026-12-04"
+  },
+  {
    "id": "CVE-2026-119171",
    "score": 5.3,
    "sev": "MEDIUM",
@@ -1008,6 +1044,18 @@
    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
    "description": "n8n from 2.14.0 through 2.46.3 contains a path traversal vulnerability in the Databricks node that allows unauthenticated attackers to reach arbitrary Databricks API endpoints by injecting unencoded resource identifiers. Attackers can supply ../ sequences and query strings via webhook, chat, or form inputs mapped to spaceId, indexName, or filePath to read secrets using the stored credential.",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-119642",
+   "score": 2.7,
+   "sev": "LOW",
+   "vendor": "Django",
+   "cwe": "CWE-200",
+   "pub": "2026-12-02",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N",
+   "description": "An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20. The admin changelist allows staff users with view permission on a registered model with a custom `OneToOneField` primary key to enumerate related model data via repeated lookup searches using the \"pk\" alias in the query string. Earlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected. Django would like to thank JoeCyberTech for reporting this issue.",
+   "added": "2026-12-04"
   },
   {
    "id": "CVE-2026-119673",
@@ -1238,6 +1286,18 @@
    "added": "2026-11-20"
   },
   {
+   "id": "CVE-2026-122058",
+   "score": 6.6,
+   "sev": "MEDIUM",
+   "vendor": "Drupal",
+   "cwe": "CWE-863",
+   "pub": "2026-11-26",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+   "description": "Incorrect Authorization vulnerability in Drupal Simple OAuth (OAuth2) & OpenID Connect allows Forceful Browsing. This issue affects Simple OAuth (OAuth2) & OpenID Connect versions: from 0.0.0 to 5.2.6, from 6.0.0 to 6.0.10, from 6.1.0 to 6.1.4.",
+   "added": "2026-12-04"
+  },
+  {
    "id": "CVE-2026-122121",
    "score": 6.1,
    "sev": "MEDIUM",
@@ -1344,6 +1404,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
    "description": "The GetPaid WordPress plugin from 2.8.63 to 2.8.64 does not ensure item quantities on its payment forms are whole numbers, allowing unauthenticated users to have an invoice for a priced item marked as paid without being charged.",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-123886",
+   "score": 8.8,
+   "sev": "HIGH",
+   "vendor": "Spring",
+   "cwe": "CWE-94",
+   "pub": "2026-11-23",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "description": "Spring Data Elasticsearch replaces positional placeholders in string-based @Query methods with the method arguments before it evaluates SpEL expressions in the resulting query string. As a result, an argument that contains a SpEL expression is evaluated as part of the query, even if the declared query does not use SpEL. An application is affected if it passes untrusted input as an argument to a repository query method that declares a @Query with positional placeholders. In that case, a remote attacker can execute arbitrary code in the application, and repeated requests can exhaust memory through the unbounded expression cache.",
+   "added": "2026-12-04"
   },
   {
    "id": "CVE-2026-123890",
@@ -1584,6 +1656,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
    "description": "Use after free in XML in Google Chrome prior to 157.0.8103.50 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
    "added": "2026-11-20"
+  },
+  {
+   "id": "CVE-2026-125670",
+   "score": 8.8,
+   "sev": "HIGH",
+   "vendor": "Zoho",
+   "cwe": "CWE-863",
+   "pub": "2026-12-02",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "description": "Zohocorp ManageEngine ADManager Plus version below 8050 was affected by an authorization bypass vulnerability in the Mobile App management actions, allowing authenticated technicians to bypass OU-scoped delegation restrictions and perform unauthorized operations on objects outside their assigned scope.",
+   "added": "2026-12-04"
   },
   {
    "id": "CVE-2026-125676",
@@ -2402,6 +2486,18 @@
    "added": "2026-12-01"
   },
   {
+   "id": "CVE-2026-135416",
+   "score": 5.3,
+   "sev": "MEDIUM",
+   "vendor": "D-Link",
+   "cwe": "CWE-287",
+   "pub": "2026-11-23",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+   "description": "A vulnerability has been found in D-Link DIR-600L 2.17b02. Affected by this vulnerability is the function hedwigcgi_main of the file hedwig.cgi. The manipulation leads to missing authentication. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used.",
+   "added": "2026-12-04"
+  },
+  {
    "id": "CVE-2026-135707",
    "score": 3.3,
    "sev": "LOW",
@@ -2534,6 +2630,18 @@
    "added": "2026-11-27"
   },
   {
+   "id": "CVE-2026-137855",
+   "score": 0.0,
+   "sev": "NONE",
+   "vendor": "Zimbra",
+   "cwe": "CWE-178",
+   "pub": "2026-12-03",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:P/AC:H/PR:H/UI:R/S:U/C:N/I:N/A:N",
+   "description": "A case-handling vulnerability in the email HTML sanitizers of Zimbra Collaboration Suite (ZCS) allows an unauthenticated sender to bypass the restriction on forms targeting the Zimbra host. The sanitizer compares a lowercased hostname with the request host, then attempts a case-sensitive replacement of that lowercase value in the original URL. An uppercase or mixed-case hostname can therefore remain unchanged even though the browser treats it as the same origin. A signed-in Classic recipient who submits the crafted form can send an authenticated request to the Zimbra host. This does not bypass the destination endpoint's own authorization or CSRF protections; a state-changing exploit requires a suitable endpoint. ZCS 10.1.0 through 10.1.21 are affected.",
+   "added": "2026-12-04"
+  },
+  {
    "id": "CVE-2026-138346",
    "score": 8.7,
    "sev": "HIGH",
@@ -2556,6 +2664,42 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
    "description": "A vulnerability has been found in D-Link DI-8100 16.07.26A1. Affected by this issue is the function httpd_do_recv of the file /usr/sbin/jhttpd. The manipulation leads to heap-based buffer overflow. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used.",
    "added": "2026-12-01"
+  },
+  {
+   "id": "CVE-2026-140351",
+   "score": 2.9,
+   "sev": "LOW",
+   "vendor": "ImageMagick",
+   "cwe": "CWE-787",
+   "pub": "2026-12-01",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+   "description": "ImageMagick before 6.9.13-61 and 7.x before 7.1.2-36 contains a heap-based buffer overflow in its pixel export handling. An attacker can supply a crafted image that, when its pixel data is exported in a very specific situation, causes a small heap buffer over-write, potentially leading to a crash or memory corruption.",
+   "added": "2026-12-04"
+  },
+  {
+   "id": "CVE-2026-142608",
+   "score": 0.0,
+   "sev": "NONE",
+   "vendor": "MongoDB",
+   "cwe": "CWE-843",
+   "pub": "2026-12-02",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N",
+   "description": "Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. From 6.3.5 until 6.13.13, Mongoose treats a plain object with an own _bsontype property as a BSON value, allowing forged ObjectID values to replay an identifier from a preceding database command when that command has a compatible layout and buffer offset, or to store and disclose other command-buffer fragments, while forged BSONRegExp values bypass String-path filtering. Applications that pass request-derived values into ObjectId or String queries and writes can consequently read, modify, or delete documents accessed by another request under the compatible-layout condition, store and disclose fragments such as reset codes or API keys without that identifier-replay condition, or execute unintended regular-expression matches even when sanitizeFilter or common MongoDB sanitizers are enabled. This issue is fixed in version 6.13.13.",
+   "added": "2026-12-04"
+  },
+  {
+   "id": "CVE-2026-144339",
+   "score": 2.5,
+   "sev": "LOW",
+   "vendor": "Python",
+   "cwe": "CWE-1322",
+   "pub": "2026-12-03",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
+   "description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a local account with read access to a native lock file can delay a nonblocking or short-timeout FileLock acquisition. With AsyncFileLock(run_in_executor=False), the delay also blocks unrelated tasks on the event loop. The default executor keeps the loop responsive but an acquisition can still miss its own deadline on the affected release. The delay is caused by a Windows opportunistic lock (oplock). This issue is fixed in version 4.3.0.",
+   "added": "2026-12-04"
   },
   {
    "id": "CVE-2026-16682",
@@ -2736,6 +2880,30 @@
    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
    "description": "A crafted DXF document causes a heap buffer overflow in Draw in Apache OpenOffice 4.1.16 and earlier. This could cause a crash or otherwise a corruption of memory areas. Users are recommended to upgrade to version 4.1.17, which fixes this issue.",
    "added": "2026-11-20"
+  },
+  {
+   "id": "CVE-2026-59372",
+   "score": 2.7,
+   "sev": "LOW",
+   "vendor": "Spring",
+   "cwe": "",
+   "pub": "2026-12-02",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N",
+   "description": "Spring Boot Actuator's sanitization mishandles certain characters when running in a Turkish or Azerbaijani locale.",
+   "added": "2026-12-04"
+  },
+  {
+   "id": "CVE-2026-59405",
+   "score": 2.2,
+   "sev": "LOW",
+   "vendor": "Spring",
+   "cwe": "",
+   "pub": "2026-12-02",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:L/I:N/A:N",
+   "description": "The XmppConnectionFactoryBean in Spring Integration XMPP builds an XMPPTCPConnectionConfiguration without setting a security mode, so Smack's default of SecurityMode.ifpossible applies. TLS is then negotiated only if the server advertises STARTTLS. Because the STARTTLS feature is advertised in the cleartext stream-features stanza, an on-path attacker can remove it, and the client silently continues without encryption. The configured credentials (or the SCRAM exchange) and all later message traffic are then sent in plaintext, which lets the attacker steal credentials and read and inject XMPP messages that the integration flow treats as legitimate. Applications are affected if they use XmppConnectionFactoryBean to create the XMPP connection, rather than supplying their own XMPPTCPConnectionConfiguration , and an attacker can actively interpose on the network path to the XMPP server.",
+   "added": "2026-12-04"
   },
   {
    "id": "CVE-2026-61417",
@@ -3060,6 +3228,30 @@
    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:L/A:N",
    "description": "ManageEngine Key Manager Plus versions before 7151 are vulnerable to an improper access control issue that allow authenticated users to modify another user's ACME certificate deployment credentials.",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-78098",
+   "score": 8.1,
+   "sev": "HIGH",
+   "vendor": "Apache",
+   "cwe": "CWE-288",
+   "pub": "2026-11-25",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+   "description": "Wiki page level access control list bypass in Apache JSPWIKI versions prior to 3.0.1 on all platforms allows an attacker to bypass page level access controls through a specifically crafted wiki page. Users are recommended to upgrade to version 3.0.1 which fixes this issue.",
+   "added": "2026-12-04"
+  },
+  {
+   "id": "CVE-2026-78099",
+   "score": 8.8,
+   "sev": "HIGH",
+   "vendor": "Apache",
+   "cwe": "CWE-352",
+   "pub": "2026-11-25",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "description": "Cross Site Request Forgery in multiple components in Apache JSPWIKI on the specified versions on all platforms allows an attacker to bypass CSRF protections under specific conditions and http methods. Users are recommended to upgrade to version 3.0.1, which fixes this issue.",
+   "added": "2026-12-04"
   },
   {
    "id": "CVE-2026-80267",

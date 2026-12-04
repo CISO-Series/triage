@@ -210,5 +210,62 @@
    "Two admin-only authorization bugs with the same access; a PowerStore admin takeover sounds worse, but GitLab wins because it reaches beyond GitLab into the cluster.",
    "Two Windows bugs a tenth apart; a DHCP Server takeover sounds worse, but it needs a high-privilege account and is hard to exploit, while the memory leak needs only low privilege and reaches beyond its component."
   ]
+ },
+ "5": {
+  "date": "2026-12-08",
+  "pairs": [
+   [
+    "CVE-2026-130590",
+    "CVE-2026-109807"
+   ],
+   [
+    "CVE-2026-86424",
+    "CVE-2026-65660"
+   ],
+   [
+    "CVE-2026-105025",
+    "CVE-2026-123169"
+   ],
+   [
+    "CVE-2026-120570",
+    "CVE-2026-82175"
+   ],
+   [
+    "CVE-2026-121415",
+    "CVE-2026-135416"
+   ],
+   [
+    "CVE-2026-104682",
+    "CVE-2026-118541"
+   ],
+   [
+    "CVE-2026-124649",
+    "CVE-2026-100971"
+   ],
+   [
+    "CVE-2026-115140",
+    "CVE-2026-133031"
+   ],
+   [
+    "CVE-2026-88237",
+    "CVE-2026-91540"
+   ],
+   [
+    "CVE-2026-64855",
+    "CVE-2026-120718"
+   ]
+  ],
+  "notes": [
+   "auto: gap 3.2",
+   "auto: gap 6.3",
+   "auto: gap 2.4",
+   "auto: gap 2.6",
+   "auto: gap 1.6",
+   "auto: gap 1.6",
+   "The WordPress XSS is remote, no-login and says take over the site, while the NVIDIA OpenShell path traversal is local; but the XSS is hard to exploit and needs a user to open the lightbox, and the traversal needs neither.",
+   "TeamCity's stored XSS promises full control of the server, but it needs a high-privilege account and a user to view the settings; Oracle Hyperion is hard to exploit yet needs no login and no user action.",
+   "The WSL use-after-free takes over the whole system, but it is local; Oracle Access Manager needs high privilege, a user action and is hard to exploit, yet being remote edges it ahead.",
+   "A tenth apart: the F5 BIG-IP token bug keeps full control of the management plane, but it is hard to exploit and needs an already-obtained token; soapbar's signature forgery is easy, no-login and remote, which decides it."
+  ]
  }
 }
