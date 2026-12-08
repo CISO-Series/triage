@@ -267,5 +267,62 @@
    "The WSL use-after-free takes over the whole system, but it is local; Oracle Access Manager needs high privilege, a user action and is hard to exploit, yet being remote edges it ahead.",
    "A tenth apart: the F5 BIG-IP token bug keeps full control of the management plane, but it is hard to exploit and needs an already-obtained token; soapbar's signature forgery is easy, no-login and remote, which decides it."
   ]
+ },
+ "6": {
+  "date": "2026-12-11",
+  "pairs": [
+   [
+    "CVE-2026-81059",
+    "CVE-2026-99152"
+   ],
+   [
+    "CVE-2026-126912",
+    "CVE-2026-131276"
+   ],
+   [
+    "CVE-2026-116005",
+    "CVE-2026-114993"
+   ],
+   [
+    "CVE-2026-93601",
+    "CVE-2026-130940"
+   ],
+   [
+    "CVE-2026-134135",
+    "CVE-2026-76460"
+   ],
+   [
+    "CVE-2026-116043",
+    "CVE-2026-75795"
+   ],
+   [
+    "CVE-2026-131260",
+    "CVE-2026-126163"
+   ],
+   [
+    "CVE-2026-107519",
+    "CVE-2026-114950"
+   ],
+   [
+    "CVE-2026-125718",
+    "CVE-2026-123045"
+   ],
+   [
+    "CVE-2026-130663",
+    "CVE-2026-127396"
+   ]
+  ],
+  "notes": [
+   "auto: gap 4.2",
+   "auto: gap 5.3",
+   "auto: gap 2.2",
+   "auto: gap 2.0",
+   "auto: gap 1.2",
+   "auto: gap 1.3",
+   "FortiMail needs no login and its format string bug sounds like code execution, but it is hard to exploit; the Splunk SOAR stored XSS needs a login and a viewer yet is easy and reaches beyond the note.",
+   "MySQL promises a full server takeover while PowerStore only crashes a service and leaks data, but MySQL needs a high-privilege database account and PowerStore only a low-privilege one.",
+   "The Mori Chatbot CSRF needs no login and ends in site takeover, but it needs a signed-in admin to open a page; Adobe Campaign's SQL injection needs a login yet no user action and reaches beyond the app.",
+   "Oracle Agile PLM is remote, no-login and easy while the ImageMagick encoder bug is local, hard and needs a user to run the conversion, yet injecting code into the output gives full impact and edges it ahead by two tenths."
+  ]
  }
 }

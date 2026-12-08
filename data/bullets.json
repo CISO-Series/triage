@@ -1895,5 +1895,110 @@
   "flaw": "Cross-site request forgery protections can be bypassed under specific conditions and HTTP methods.",
   "access": "Remote, no login; a user must open a crafted page while signed in.",
   "impact": "Can act as the victim: read, change and delete wiki data, or take the wiki down."
+ },
+ "CVE-2025-71477": {
+  "vendor": "Internet Download Manager",
+  "affects": "Tonec Internet Download Manager for Windows",
+  "flaw": "Downloaded files aren't tagged with Mark-of-the-Web, so Windows and Office don't treat them as coming from the internet.",
+  "access": "Local, no login; a user must download and open a malicious file.",
+  "impact": "Can bypass some download warnings and macro blocking. No data is read; no outage."
+ },
+ "CVE-2026-100965": {
+  "vendor": "NVIDIA Triton",
+  "affects": "NVIDIA Triton Inference Server for Linux",
+  "flaw": "An attacker can trigger an exception the server doesn't catch.",
+  "access": "Remote, no login; no user action.",
+  "impact": "Can crash the inference server, causing an outage. No data is read; nothing is changed."
+ },
+ "CVE-2026-115280": {
+  "vendor": "Print Invoice & Delivery Notes",
+  "affects": "Print Invoice & Delivery Notes for WooCommerce, a WordPress plugin",
+  "flaw": "Its front-end print document skips authorization checks for a reserved order identifier.",
+  "access": "Remote, no login; no user action.",
+  "impact": "Can expose some store contact details and plant files in other writable folders, with limited disruption."
+ },
+ "CVE-2026-123045": {
+  "vendor": "Mori Chatbot",
+  "affects": "Mori Chatbot WordPress plugin",
+  "flaw": "A misapplied REST authentication filter turns off WordPress's request-forgery protection for the whole site.",
+  "access": "Remote, no login; a user must open a crafted page while signed in as an administrator.",
+  "impact": "Can create a new administrator and take over the site."
+ },
+ "CVE-2026-128866": {
+  "vendor": "IBM Langflow",
+  "affects": "IBM Langflow OSS",
+  "flaw": "Server-side request forgery lets a user make the server fetch addresses of the attacker's choosing.",
+  "access": "Remote, low-privilege account; no user action.",
+  "impact": "Can read sensitive information reachable from the server. Nothing is changed; no outage."
+ },
+ "CVE-2026-134135": {
+  "vendor": "Apache TinkerPop",
+  "affects": "Apache TinkerPop gremlin-server",
+  "flaw": "The server deserializes untrusted data from signed-in users.",
+  "access": "Remote, low-privilege account; no user action.",
+  "impact": "Can escalate privileges and run code on the server."
+ },
+ "CVE-2026-137073": {
+  "vendor": "libxml2",
+  "affects": "GNOME libxml2, in apps that reuse a closed XML reader",
+  "flaw": "A double free in the reader walker frees the input a second time after the reader is closed.",
+  "access": "Local, no login; a user must process crafted XML in an affected app; hard to exploit.",
+  "impact": "Can crash the app and possibly read or change limited memory."
+ },
+ "CVE-2026-137076": {
+  "vendor": "FFmpeg",
+  "affects": "FFmpeg, in apps that reuse one decoder for several users",
+  "flaw": "Flushing the decoder doesn't clear its frame buffers, so recycled buffers keep earlier picture data.",
+  "access": "Local, no login; a user must process a crafted damaged stream; hard to exploit.",
+  "impact": "Can leak some of another user's decoded pictures. Nothing is changed; no outage."
+ },
+ "CVE-2026-137303": {
+  "vendor": "HPE Networking Central",
+  "affects": "HPE Networking Central On-Premises",
+  "flaw": "A path traversal in the API lets a user write outside the intended folder.",
+  "access": "Remote, low-privilege account; no user action; hard to exploit.",
+  "impact": "Can overwrite certain files, reaching beyond the API, with some disruption. No data is read."
+ },
+ "CVE-2026-138000": {
+  "vendor": "undici",
+  "affects": "undici, the Node.js HTTP client, when the retry interceptor gets headers as an array of pairs",
+  "flaw": "A server that cuts off a resumable response makes the retry logic throw an uncaught error.",
+  "access": "Remote, no login; no user action.",
+  "impact": "Can crash the client's Node.js process, causing an outage. No data is read; nothing is changed."
+ },
+ "CVE-2026-140352": {
+  "vendor": "ImageMagick",
+  "affects": "ImageMagick, when encoding ASHLAR images with multiple threads",
+  "flaw": "A use-after-free in the ASHLAR encoder follows a specific failure during encoding.",
+  "access": "Local, no login; no user action; hard to exploit.",
+  "impact": "Can crash some encoding jobs. No data is read; nothing is changed."
+ },
+ "CVE-2026-145591": {
+  "vendor": "Crawl4AI",
+  "affects": "Crawl4AI Docker server",
+  "flaw": "Pooled browser contexts are shared by configuration, not by caller, so one client gets another's browser state.",
+  "access": "Remote, low-privilege API client; no user action; hard to exploit.",
+  "impact": "Can read some of another caller's cookies and sessions and plant limited changes in later crawls. No outage."
+ },
+ "CVE-2026-59427": {
+  "vendor": "Spring Cloud Gateway",
+  "affects": "Spring Cloud Gateway, with LocalResponseCache on a route to an upstream with private responses",
+  "flaw": "The cache misreads combined Cache-Control values and stores responses the upstream marked private or no-store.",
+  "access": "Remote, no login; no user action.",
+  "impact": "Can read private responses meant for signed-in users. Nothing is changed; no outage."
+ },
+ "CVE-2026-81206": {
+  "vendor": "IBM InfoSphere",
+  "affects": "IBM InfoSphere Information Server",
+  "flaw": "Credentials are stored in cleartext.",
+  "access": "Remote, low-privilege account; no user action.",
+  "impact": "Can learn some stored credentials and make limited changes with them. No outage."
+ },
+ "CVE-2026-96905": {
+  "vendor": "Participants Database",
+  "affects": "Participants Database WordPress plugin",
+  "flaw": "Its public search can query hidden fields, letting attackers reconstruct each record's private access token.",
+  "access": "Remote, no login; no user action.",
+  "impact": "Can read and change some participant records. No outage."
  }
 }

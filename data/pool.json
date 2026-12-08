@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-08",
  "cves": [
   {
    "id": "CVE-2023-37366",
@@ -24,6 +24,30 @@
    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
    "description": "FFmpeg 7.1 before 8.1 contains a NULL pointer dereference vulnerability in decode_slice() in libavcodec/hevc/hevcdec.c that leaves a stale slice_initialized flag after early returns. Attackers can supply a crafted HEVC stream whose dependent slice segment decodes against inconsistent state, crashing hls_prediction_unit() and causing denial of service.",
    "added": "2026-11-30"
+  },
+  {
+   "id": "CVE-2025-71477",
+   "score": 3.3,
+   "sev": "LOW",
+   "vendor": "Microsoft",
+   "cwe": "CWE-693",
+   "pub": "2026-12-03",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
+   "description": "Tonec Internet Download Manager for Windows through 6.42 Build 32 contains a Mark-of-the-Web bypass vulnerability because it does not write the Zone.Identifier alternate data stream to downloaded files. Attackers can persuade victims to download malicious batch scripts, executables, or macro-enabled Office documents that run without SmartScreen warnings, Office macro blocking, or zone-based Defender detections.",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "CVE-2026-100965",
+   "score": 7.5,
+   "sev": "HIGH",
+   "vendor": "NVIDIA",
+   "cwe": "CWE-248",
+   "pub": "2026-11-24",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "description": "NVIDIA Triton Inference Server for Linux contains a vulnerability where an attacker could cause an uncaught exception. A successful exploit of this vulnerability might lead to denial of service.",
+   "added": "2026-12-08"
   },
   {
    "id": "CVE-2026-100971",
@@ -156,6 +180,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N",
    "description": "The repository is SSA's 2018 fork of GitHub Inc.'s `github/government.github.com` marketing site, created solely to contribute a data-list entry upstream. SSA's total contribution — six commits, all from `open.source@ssa.gov` on 2018-07-27, verified against the git history at the reviewed commit:\\n\\n```diff\\n# 32a9f1e / ae54031 — _data/governments.yml (\\\"U.S. Federal\\\" section)\\n+ - SSAgov\\n# f0885ce / a295d10 — _data/governments.yml (dead-link removal)\\n- - OntarioDigital\\n# d00a9a9 — _data/civic_hackers.yml (dead-link removal)\\n- - spendb\\n# b2af669 — _data/research.yml (dead-link removal)\\n- - scalability-llnl\\n```\\n\\nThe reviewed commit `0580274` is a merge authored from a `github.com` maintainer address on 2018-07-31, combining SSA's contribution branch (`patch-1`) with the then-current upstream branch; the last push was 2018-08-01 and the repository has been dormant since. No SSA-authored code, configuration, workflow, hostname, or secret exists anywhere in it. Of the eight branches, `patch-1` is SSA's contribution branch (YAML edits only) and the other six non-default branches are upstream feature branches inherited at fork time, authored 2015–2018 from non-SSA addresses.\\n\\nBecause the repository is a 2018 snapshot of a third-party (GitHub Inc.) codebase whose only surviving SSA-authored content is one YAML list line (`_data/governments.yml:701`, confirmed by blame), static-analysis, dependency, and secret-scan results it produces are upstream-attributable — see *Not filed* for the full disposition of all 33 scanner results. None represents an SSA vulnerability. The repository also is not deployed: `CNAME` names `government.github.com`, a GitHub-owned domain already bound to the upstream repository's own Pages deployment, and GitHub Pages will not bind the same custom domain to a second repository.\\n\\nFiled as Informational because dormant contribution forks under an agency GitHub organization create recurring false-positive load on organization-wide security scanning and expose the agency to supply-chain-alert fatigue for code it neither wrote nor operates.\\n\\nAdditional affected files (entire file): N/A — Informational",
    "added": "2026-12-04"
+  },
+  {
+   "id": "CVE-2026-104640",
+   "score": 4.1,
+   "sev": "MEDIUM",
+   "vendor": "WordPress",
+   "cwe": "CWE-918",
+   "pub": "2026-12-06",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:N/A:N",
+   "description": "The Gutenberg Block Editor Toolkit WordPress plugin through 1.40.6 does not validate a user-supplied URL before using it in a server-side HTTP request and returns the response to the caller, allowing users with the Contributor role and above to perform SSRF attacks against internal services.",
+   "added": "2026-12-08"
   },
   {
    "id": "CVE-2026-104682",
@@ -746,6 +782,18 @@
    "added": "2026-12-01"
   },
   {
+   "id": "CVE-2026-115280",
+   "score": 7.3,
+   "sev": "HIGH",
+   "vendor": "WordPress",
+   "cwe": "CWE-862",
+   "pub": "2026-11-25",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+   "description": "The Print Invoice & Delivery Notes for WooCommerce WordPress plugin before 7.4.0 does not perform authorisation checks when rendering its front-end print document for a reserved order identifier, allowing unauthenticated users to disclose the configured store contact details (including the site administrator's email address) and to create Print Invoice & Delivery Notes for WooCommerce WordPress plugin before 7.4.0 files in arbitrary existing, writable directories outside the Print Invoice & Delivery Notes for WooCommerce WordPress plugin before 7.4.0's own folder.",
+   "added": "2026-12-08"
+  },
+  {
    "id": "CVE-2026-116001",
    "score": 7.5,
    "sev": "HIGH",
@@ -1322,6 +1370,18 @@
    "added": "2026-11-27"
   },
   {
+   "id": "CVE-2026-123045",
+   "score": 8.8,
+   "sev": "HIGH",
+   "vendor": "WordPress",
+   "cwe": "CWE-352",
+   "pub": "2026-12-05",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "description": "The Mori Chatbot WordPress plugin before 3.7.4 does not correctly restrict a REST API authentication filter, disabling WordPress's REST nonce protection for the whole site and allowing unauthenticated attackers to perform any cookie-authenticated REST action, including creating a new administrator account, by tricking a logged-in administrator into opening a crafted page (CSRF).",
+   "added": "2026-12-08"
+  },
+  {
    "id": "CVE-2026-123158",
    "score": 8.1,
    "sev": "HIGH",
@@ -1464,6 +1524,30 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L",
    "description": "VMware Avi Load Balancer contains a directory traversal vulnerability. Broadcom has evaluated the severity of the issue to be in the Low severity range with a maximum CVSSv3 base score of 3.8. Affected versions: VMware Avi Load Balancer 32.1.1 through 32.1.3: fixed in 32.1.4 VMware Avi Load Balancer 31.1.1 through 31.2.3: fixed in 32.1.4 VMware Avi Load Balancer 30.1.1 through 30.2.7: fixed in 32.1.4 VMware Avi Load Balancer 22.1.1 through 22.1.7: fixed in 32.1.4",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-124049",
+   "score": 8.0,
+   "sev": "HIGH",
+   "vendor": "Progress",
+   "cwe": "CWE-73",
+   "pub": "2026-12-07",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:H",
+   "description": "In Progress WhatsUp Gold versions prior to 26.1.0, a missing authentication vulnerability exists in a network service. An unauthenticated remote attacker can execute arbitrary code.",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "CVE-2026-124055",
+   "score": 7.0,
+   "sev": "HIGH",
+   "vendor": "Progress",
+   "cwe": "CWE-639",
+   "pub": "2026-12-07",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:R/S:U/C:L/I:H/A:H",
+   "description": "In Progress WhatsUp Gold versions prior to 26.1.0, an authorization vulnerability exists in the web API. An authenticated user can access or modify resources belonging to other users.",
+   "added": "2026-12-08"
   },
   {
    "id": "CVE-2026-124077",
@@ -1860,6 +1944,18 @@
    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:L/A:N",
    "description": "russh is a Rust SSH client and server library that includes an SSH agent protocol implementation. Prior to version 0.65.1, try_sign() captures an Arc<PrivateKey> before awaiting Agent::confirm() and does not revalidate the shared lock state or key presence after the await. This is a distinct residual defect in the remediation for CVE-2026-116794. A peer, including a remote SSH server using agent forwarding, can begin a confirmation-constrained signature request while the agent is unlocked and receive the signature after another connection locks the agent if the stale confirmation returns true. New post-lock requests are rejected and private key material is not disclosed, but the pending operation bypasses the current lock state. This issue is fixed in version 0.65.1.",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-128866",
+   "score": 6.5,
+   "sev": "MEDIUM",
+   "vendor": "IBM",
+   "cwe": "CWE-918",
+   "pub": "2026-12-03",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+   "description": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information due to a server-side request forgery vulnerability.",
+   "added": "2026-12-08"
   },
   {
    "id": "CVE-2026-129019",
@@ -2462,6 +2558,18 @@
    "added": "2026-11-27"
   },
   {
+   "id": "CVE-2026-134135",
+   "score": 8.8,
+   "sev": "HIGH",
+   "vendor": "Apache",
+   "cwe": "CWE-502",
+   "pub": "2026-12-01",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "description": "Deserialization of untrusted data vulnerability in Apache TinkerPop: gremlin-server, creating the potential for authenticated users to escalate privileges and execute arbitrary code. This issue affects Apache TinkerPop: gremlin-server: before 3.7.7, from 3.8.0 before 3.8.2. Users are recommended to upgrade to version 3.7.7 or 3.8.2, which fixes the issue.",
+   "added": "2026-12-08"
+  },
+  {
    "id": "CVE-2026-134844",
    "score": 7.5,
    "sev": "HIGH",
@@ -2594,6 +2702,18 @@
    "added": "2026-11-27"
   },
   {
+   "id": "CVE-2026-136679",
+   "score": 3.3,
+   "sev": "LOW",
+   "vendor": "Samsung",
+   "cwe": "CWE-476",
+   "pub": "2026-11-25",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
+   "description": "NULL Pointer Dereference vulnerability in Samsung Open Source Walrus allows Input Data Manipulation.",
+   "added": "2026-12-08"
+  },
+  {
    "id": "CVE-2026-136822",
    "score": 9.9,
    "sev": "CRITICAL",
@@ -2618,6 +2738,30 @@
    "added": "2026-11-27"
   },
   {
+   "id": "CVE-2026-137073",
+   "score": 5.8,
+   "sev": "MEDIUM",
+   "vendor": "libxml2",
+   "cwe": "CWE-415",
+   "pub": "2026-11-25",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:H",
+   "description": "GNOME libxml2 through 2.15.4 contains a double free vulnerability in xmlReaderNewWalker() that frees reader->input again after xmlTextReaderClose() already released it. Applications reusing a closed xmlTextReader with xmlReaderNewWalker() can crash, and groomed heap memory can control the close callback for possible code execution.",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "CVE-2026-137076",
+   "score": 2.5,
+   "sev": "LOW",
+   "vendor": "FFmpeg",
+   "cwe": "CWE-226",
+   "pub": "2026-11-25",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N",
+   "description": "FFmpeg through 9.1 contains an information disclosure vulnerability because avcodec_flush_buffers() does not release the decoder context's frame buffer pool, so recycled buffers retain prior picture data. Attackers can supply crafted damaged streams to applications reusing one decoder context across users to recover another user's decoded picture content from unwritten frame regions.",
+   "added": "2026-12-08"
+  },
+  {
    "id": "CVE-2026-13721",
    "score": 6.5,
    "sev": "MEDIUM",
@@ -2630,6 +2774,18 @@
    "added": "2026-11-27"
   },
   {
+   "id": "CVE-2026-137303",
+   "score": 7.1,
+   "sev": "HIGH",
+   "vendor": "HPE",
+   "cwe": "CWE-22",
+   "pub": "2026-12-01",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:H/A:L",
+   "description": "A path traversal vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow a low-privileged authenticated remote attacker to overwrite certain files on the affected system, possibly leading to a denial-of-service condition.",
+   "added": "2026-12-08"
+  },
+  {
    "id": "CVE-2026-137855",
    "score": 0.0,
    "sev": "NONE",
@@ -2640,6 +2796,18 @@
    "vector": "CVSS:3.1/AV:P/AC:H/PR:H/UI:R/S:U/C:N/I:N/A:N",
    "description": "A case-handling vulnerability in the email HTML sanitizers of Zimbra Collaboration Suite (ZCS) allows an unauthenticated sender to bypass the restriction on forms targeting the Zimbra host. The sanitizer compares a lowercased hostname with the request host, then attempts a case-sensitive replacement of that lowercase value in the original URL. An uppercase or mixed-case hostname can therefore remain unchanged even though the browser treats it as the same origin. A signed-in Classic recipient who submits the crafted form can send an authenticated request to the Zimbra host. This does not bypass the destination endpoint's own authorization or CSRF protections; a state-changing exploit requires a suitable endpoint. ZCS 10.1.0 through 10.1.21 are affected.",
    "added": "2026-12-04"
+  },
+  {
+   "id": "CVE-2026-138000",
+   "score": 7.5,
+   "sev": "HIGH",
+   "vendor": "Node.js",
+   "cwe": "CWE-248",
+   "pub": "2026-12-05",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "description": "undici is an HTTP client for Node.js. In versions 8.12.0 through 8.14.0, when an application composes the retry interceptor outside an interceptor that normalizes request headers, such as dns, cache, or deduplicate, and passes request headers as an array of name and value pairs, an origin that sends part of a resumable response body and then closes the connection makes the retry interceptor rebuild the request headers for a byte-range resume. The resume logic reads every header array as a flat name and value list, so it throws an uncaught TypeError inside the retry timer and terminates the Node.js process. The attacker only needs to control the response, which results in denial of service of the client process. The 7.x line is not affected. The issue is fixed in undici 8.14.1, and users should upgrade to 8.14.1 or later. As a workaround, pass request headers as an object or a flat name and value array instead of an array of pairs.",
+   "added": "2026-12-08"
   },
   {
    "id": "CVE-2026-138346",
@@ -2678,6 +2846,18 @@
    "added": "2026-12-04"
   },
   {
+   "id": "CVE-2026-140352",
+   "score": 2.9,
+   "sev": "LOW",
+   "vendor": "ImageMagick",
+   "cwe": "CWE-416",
+   "pub": "2026-12-01",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+   "description": "ImageMagick before 7.1.2-36 contains a use after free vulnerability in the ASHLAR encoder caused by multi-threading when a specific failure occurs. Attackers can trigger the failure condition while encoding ASHLAR images to access freed memory, causing crashes or memory corruption.",
+   "added": "2026-12-08"
+  },
+  {
    "id": "CVE-2026-142608",
    "score": 0.0,
    "sev": "NONE",
@@ -2700,6 +2880,18 @@
    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L",
    "description": "filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a local account with read access to a native lock file can delay a nonblocking or short-timeout FileLock acquisition. With AsyncFileLock(run_in_executor=False), the delay also blocks unrelated tasks on the event loop. The default executor keeps the loop responsive but an acquisition can still miss its own deadline on the affected release. The delay is caused by a Windows opportunistic lock (oplock). This issue is fixed in version 4.3.0.",
    "added": "2026-12-04"
+  },
+  {
+   "id": "CVE-2026-145591",
+   "score": 4.2,
+   "sev": "MEDIUM",
+   "vendor": "Docker",
+   "cwe": "CWE-488",
+   "pub": "2026-12-06",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N",
+   "description": "Crawl4AI Docker server before 0.9.6 contains an information disclosure vulnerability that allows authenticated API clients to access other callers' browser state because pooled browser contexts are keyed only by configuration, not caller identity. Attackers can crawl an origin after a victim to receive the victim's cookies, sessions, and site storage, or plant service workers that intercept later crawls.",
+   "added": "2026-12-08"
   },
   {
    "id": "CVE-2026-16682",
@@ -2904,6 +3096,18 @@
    "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:L/I:N/A:N",
    "description": "The XmppConnectionFactoryBean in Spring Integration XMPP builds an XMPPTCPConnectionConfiguration without setting a security mode, so Smack's default of SecurityMode.ifpossible applies. TLS is then negotiated only if the server advertises STARTTLS. Because the STARTTLS feature is advertised in the cleartext stream-features stanza, an on-path attacker can remove it, and the client silently continues without encryption. The configured credentials (or the SCRAM exchange) and all later message traffic are then sent in plaintext, which lets the attacker steal credentials and read and inject XMPP messages that the integration flow treats as legitimate. Applications are affected if they use XmppConnectionFactoryBean to create the XMPP connection, rather than supplying their own XMPPTCPConnectionConfiguration , and an attacker can actively interpose on the network path to the XMPP server.",
    "added": "2026-12-04"
+  },
+  {
+   "id": "CVE-2026-59427",
+   "score": 7.5,
+   "sev": "HIGH",
+   "vendor": "Spring",
+   "cwe": "",
+   "pub": "2026-12-02",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+   "description": "Spring Cloud Gateway's LocalResponseCache decides whether an upstream response may be stored by comparing each complete Cache-Control header value with the strings private and no-store , instead of parsing the comma-separated directives. A protected upstream response with a combined value, such as private, no-store or the Spring Security default no-cache, no-store, max-age=0, must-revalidate , is therefore stored in the route cache even though the upstream prohibited it. A later request can then be served that cached response without reaching the upstream, so an unauthenticated attacker can read content that was meant for an authenticated user. Applications are affected only if LocalResponseCache is enabled on a route that forwards to an upstream that returns user-specific or otherwise private responses with a Cache-Control header containing more than one directive, and the upstream does not distinguish callers with a Vary header.",
+   "added": "2026-12-08"
   },
   {
    "id": "CVE-2026-61417",
@@ -3278,6 +3482,18 @@
    "added": "2026-11-30"
   },
   {
+   "id": "CVE-2026-81206",
+   "score": 5.4,
+   "sev": "MEDIUM",
+   "vendor": "IBM",
+   "cwe": "CWE-312",
+   "pub": "2026-12-03",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+   "description": "IBM InfoSphere Information Server 11.7.0.0 through 11.7.1.6 could allow a remote authenticated attacker to obtain sensitive information due to improper storage of credentials in cleartext.",
+   "added": "2026-12-08"
+  },
+  {
    "id": "CVE-2026-82149",
    "score": 5.9,
    "sev": "MEDIUM",
@@ -3482,6 +3698,18 @@
    "added": "2026-11-20"
   },
   {
+   "id": "CVE-2026-90638",
+   "score": 8.2,
+   "sev": "HIGH",
+   "vendor": "Apache",
+   "cwe": "CWE-787",
+   "pub": "2026-11-30",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+   "description": "An uncontrolled memory access in the PDF export code of Apache OpenOffice versions through 4.1.16 allows a crafted CFF font to cause an out-of-bounds write, causing program crash or memory corruption. Users are recommended to upgrade to version 4.1.17, which fixes this issue.",
+   "added": "2026-12-08"
+  },
+  {
    "id": "CVE-2026-90727",
    "score": 3.8,
    "sev": "LOW",
@@ -3600,6 +3828,18 @@
    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
    "description": "Weak authentication in Windows AppContainer allows an authorized attacker to disclose information locally.",
    "added": "2026-11-20"
+  },
+  {
+   "id": "CVE-2026-96905",
+   "score": 6.5,
+   "sev": "MEDIUM",
+   "vendor": "WordPress",
+   "cwe": "CWE-200",
+   "pub": "2026-12-03",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+   "description": "The Participants Database WordPress plugin through 2.7.8.5 does not restrict the search field of its unauthenticated front-end list-search action to the fields an administrator marked searchable, letting unauthenticated attackers use it as a substring oracle over hidden fields, including the private record-access token, to reconstruct that token and then read and edit any participant's full record.",
+   "added": "2026-12-08"
   },
   {
    "id": "CVE-2026-97187",

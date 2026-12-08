@@ -31,5 +31,10 @@
  "CVE-2026-104374": "Not a vulnerability: an informational note about a dormant SSA fork of GitHub's marketing site, scored 0.0.",
  "CVE-2026-142608": "Description contradicts the scoring: Mongoose BSON forgery described as reading, changing and deleting documents, but scored 0.0 with no impact.",
  "CVE-2026-137855": "Description contradicts the scoring: Zimbra sanitizer bypass by an unauthenticated email sender, scored 0.0 as a physical attack with no impact.",
- "CVE-2026-59405": "Description contradicts the scoring: an on-path attacker with no account steals credentials and injects messages, but scored high privilege with limited confidentiality only."
+ "CVE-2026-59405": "Description contradicts the scoring: an on-path attacker with no account steals credentials and injects messages, but scored high privilege with limited confidentiality only.",
+ "CVE-2026-104640": "Description contradicts the scoring: SSRF by Contributor-level users, scored as needing high privilege.",
+ "CVE-2026-124049": "Description contradicts the scoring: an unauthenticated remote attacker runs code, scored as needing a low-privilege login, user action and hard to exploit.",
+ "CVE-2026-124055": "Description contradicts the scoring: an authorization flaw in the web API, scored as an adjacent-network attack needing user action with a full outage.",
+ "CVE-2026-136679": "Description too thin: a one-line NULL pointer note that doesn't say what Samsung Walrus is or how it's reached.",
+ "CVE-2026-90638": "Description contradicts the scoring: a crafted font hitting OpenOffice's PDF export (a desktop file-processing bug), scored remote with no user action."
 }
