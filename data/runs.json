@@ -324,5 +324,62 @@
    "The Mori Chatbot CSRF needs no login and ends in site takeover, but it needs a signed-in admin to open a page; Adobe Campaign's SQL injection needs a login yet no user action and reaches beyond the app.",
    "Oracle Agile PLM is remote, no-login and easy while the ImageMagick encoder bug is local, hard and needs a user to run the conversion, yet injecting code into the output gives full impact and edges it ahead by two tenths."
   ]
+ },
+ "7": {
+  "date": "2026-12-15",
+  "pairs": [
+   [
+    "CVE-2026-131240",
+    "CVE-2026-119106"
+   ],
+   [
+    "CVE-2026-76426",
+    "CVE-2026-121896"
+   ],
+   [
+    "CVE-2026-76466",
+    "CVE-2026-99143"
+   ],
+   [
+    "CVE-2025-71477",
+    "CVE-2026-131275"
+   ],
+   [
+    "CVE-2026-117626",
+    "CVE-2026-103515"
+   ],
+   [
+    "CVE-2026-90727",
+    "CVE-2026-130668"
+   ],
+   [
+    "CVE-2026-123925",
+    "CVE-2026-125258"
+   ],
+   [
+    "CVE-2026-137072",
+    "CVE-2026-104315"
+   ],
+   [
+    "CVE-2026-127372",
+    "CVE-2026-109473"
+   ],
+   [
+    "CVE-2026-135390",
+    "CVE-2026-100965"
+   ]
+  ],
+  "notes": [
+   "auto: gap 6.3",
+   "auto: gap 5.0",
+   "auto: gap 2.0",
+   "auto: gap 2.1",
+   "auto: gap 1.6",
+   "auto: gap 1.3",
+   "The VMware Avi traversal is remote and can change files, while the FFmpeg divide-by-zero is local, hard and needs a user to process a video; FFmpeg edges ahead because it needs no login, where Avi needs a high-privilege account.",
+   "An SSRF in IBM Langflow sounds like the bigger server-side bug, but it needs a login and only maps the network; the local, hard, user-triggered libxml2 use-after-free needs no login and both leaks memory and crashes.",
+   "A Windows kernel use-after-free that takes over the system is the famous, scary-sounding card, but it is local and hard to exploit; the Oracle Hyperion bug is remote and easy for any signed-in user, which outweighs the kernel's scope change.",
+   "A tenth apart: the Pion DTLS auth bypass reads and changes connection data and sounds worse than an NVIDIA Triton crash, but it is hard to exploit; Triton's easy remote, no-login full outage scores just higher."
+  ]
  }
 }

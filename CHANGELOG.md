@@ -138,3 +138,13 @@ All notable changes to the CISO Series Triage repo are logged here.
   - Q9 (P1): Mori Chatbot CSRF vs Adobe Campaign Classic SQL injection. Mori needs no login and ends in site takeover but needs a signed-in admin to open a page; Campaign needs a login yet no user action and reaches beyond the app.
   - Q10 (P0): Oracle Agile PLM vs ImageMagick encoder code injection, two tenths apart. Agile PLM is remote, no-login and easy; the ImageMagick bug is local, hard and needs a user to run the conversion, but planting code in the output gives it full impact.
 - Rebuilt `index.html`, which now carries runs #5 and #6, and republished the live link. — Rich
+
+## 2026-12-11
+- Twice-weekly CVE refresh (Friday). The NVD fetch failed: two attempts stalled partway through the download (the second after 4,000 of 12,028 results) and were stopped, so no CVEs were added. The pool still holds 324: 140 used in runs #1–7, 38 skipped and 146 ready for future runs.
+- No new cards and no skips, since nothing new came in.
+- Planned run #7 (Tue Dec 15). Questions 1–6 by score gap; questions 7–10 by judgment:
+  - Q7 (P2): VMware Avi Load Balancer directory traversal vs FFmpeg Dolby Vision divide-by-zero. Avi is remote and can change files; FFmpeg is local, hard and needs a user to process a video, but it needs no login where Avi needs a high-privilege account.
+  - Q8 (P2): IBM Langflow SSRF vs libxml2 DTD-validation use-after-free. The SSRF sounds like the bigger server-side bug but needs a login and only maps the network; libxml2 needs no login and both leaks memory and crashes.
+  - Q9 (P1): Windows Kernel use-after-free vs Oracle Hyperion Financial Close Management. The famous kernel takeover is local and hard to exploit; Hyperion is remote and easy for any signed-in user, which outweighs the kernel's scope change.
+  - Q10 (P0): Pion DTLS session-resumption auth bypass vs NVIDIA Triton uncaught exception, a tenth apart. Pion reads and changes connection data but is hard to exploit; Triton's easy remote, no-login outage scores just higher.
+- Rebuilt `index.html`, which now carries runs #6 and #7, and republished the live link. — Rich
