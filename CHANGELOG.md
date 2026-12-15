@@ -148,3 +148,13 @@ All notable changes to the CISO Series Triage repo are logged here.
   - Q9 (P1): Windows Kernel use-after-free vs Oracle Hyperion Financial Close Management. The famous kernel takeover is local and hard to exploit; Hyperion is remote and easy for any signed-in user, which outweighs the kernel's scope change.
   - Q10 (P0): Pion DTLS session-resumption auth bypass vs NVIDIA Triton uncaught exception, a tenth apart. Pion reads and changes connection data but is hard to exploit; Triton's easy remote, no-login outage scores just higher.
 - Rebuilt `index.html`, which now carries runs #6 and #7, and republished the live link. — Rich
+
+## 2026-12-15
+- Twice-weekly CVE refresh (Tuesday). The NVD fetch failed again: the download stalled after 8,000 of 11,300 results and was stopped after about 30 minutes, so no CVEs were added. The pool still holds 324: 160 used in runs #1–8, 38 skipped and 126 ready for future runs.
+- No new cards and no skips, since nothing new came in.
+- Planned run #8 (Fri Dec 18). Questions 1–6 by score gap; questions 7–10 by judgment:
+  - Q7 (P2): Moodle user-list filters vs FFmpeg GEM decoder memory leak. Moodle is remote and sounds like the bigger data leak, but it needs a high-privilege manager account; FFmpeg is local and needs a user to open a file, yet needs no login.
+  - Q8 (P2): Django cache-key collision vs Dell Alienware Command Center spoofing. Django is remote with no login but hard to exploit, needs a victim's request and only leaks some cached data; the local Alienware bug needs a login and a user action yet both changes data and disrupts the app.
+  - Q9 (P1): Splunk RapidDiag default key vs Dell Secure Connect Gateway hard-coded credentials. Splunk is remote with no login, which usually wins, but only reads diagnostic data; Dell is local and needs a login, yet hard-coded credentials hand over full control.
+  - Q10 (P0): IBM Langflow missing authorization vs Zimbra SNMP command injection (KEV), a tenth apart. Both run code remotely; Langflow is easy but needs a signed-in user, while Zimbra is hard to exploit and only on SNMP setups but needs no login and reaches beyond the mail server.
+- Rebuilt `index.html`, which now carries runs #7 and #8, and republished the live link. — Rich
