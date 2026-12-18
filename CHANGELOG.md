@@ -158,3 +158,13 @@ All notable changes to the CISO Series Triage repo are logged here.
   - Q9 (P1): Splunk RapidDiag default key vs Dell Secure Connect Gateway hard-coded credentials. Splunk is remote with no login, which usually wins, but only reads diagnostic data; Dell is local and needs a login, yet hard-coded credentials hand over full control.
   - Q10 (P0): IBM Langflow missing authorization vs Zimbra SNMP command injection (KEV), a tenth apart. Both run code remotely; Langflow is easy but needs a signed-in user, while Zimbra is hard to exploit and only on SNMP setups but needs no login and reaches beyond the mail server.
 - Rebuilt `index.html`, which now carries runs #7 and #8, and republished the live link. — Rich
+
+## 2026-12-18
+- Twice-weekly CVE refresh (Friday). The NVD fetch failed for the third run in a row: the download stalled after 8,000 of 11,586 results and was stopped after about 20 minutes, so no CVEs were added. The pool still holds 324: 180 used in runs #1–9, 38 skipped and 106 ready for future runs.
+- No new cards and no skips, since nothing new came in.
+- Planned run #9 (Tue Dec 22). Questions 1–6 by score gap; questions 7–10 by judgment:
+  - Q7 (P2): Windows XWizard heap overflow vs Oracle AutoVue. AutoVue is remote, no-login and promises a full takeover, but it's hard to exploit; the local XWizard bug needs a login, yet it's easy and reaches beyond the component to the whole system.
+  - Q8 (P2): Windows Projected File System race vs Adobe Experience Manager DOM XSS. The Windows bug sounds weightier but is local and hard to exploit; the AEM XSS needs a login and a victim's click, yet is remote, easy and reaches beyond AEM.
+  - Q9 (P1): Apache Roller weblog search vs libxml2 closed-reader double free. Roller is remote, no-login and easy, while libxml2 is local, hard and needs a user to process XML; but the double free threatens memory and uptime, where Roller only leaks commenter emails.
+  - Q10 (P0): NVIDIA OpenShell shared SSH secret vs Drupal Simple OAuth forceful browsing, a tenth apart. Near-identical cards: both remote, both need a high-privilege account, both read, change and disrupt; OpenShell edges it because the Drupal bug is hard to exploit.
+- Rebuilt `index.html`, which now carries runs #8 and #9, and republished the live link. — Rich

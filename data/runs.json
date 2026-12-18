@@ -438,5 +438,62 @@
    "Splunk is remote with no login, which usually wins, but it only reads diagnostic data; Dell's hard-coded credentials are local and need a login, yet the flaw itself hints at full control of the gateway.",
    "Both run code remotely; Langflow is easy but needs a signed-in user, while Zimbra is hard to exploit and only on SNMP setups, but needs no login and reaches beyond the mail server, edging it a tenth higher."
   ]
+ },
+ "9": {
+  "date": "2026-12-22",
+  "pairs": [
+   [
+    "CVE-2026-17390",
+    "CVE-2026-116443"
+   ],
+   [
+    "CVE-2026-130151",
+    "CVE-2026-129228"
+   ],
+   [
+    "CVE-2026-89114",
+    "CVE-2026-133071"
+   ],
+   [
+    "CVE-2026-129929",
+    "CVE-2026-114789"
+   ],
+   [
+    "CVE-2026-61694",
+    "CVE-2026-130664"
+   ],
+   [
+    "CVE-2026-133493",
+    "CVE-2026-125670"
+   ],
+   [
+    "CVE-2026-113760",
+    "CVE-2026-127330"
+   ],
+   [
+    "CVE-2026-113764",
+    "CVE-2026-123228"
+   ],
+   [
+    "CVE-2026-137073",
+    "CVE-2026-118409"
+   ],
+   [
+    "CVE-2026-122058",
+    "CVE-2026-100974"
+   ]
+  ],
+  "notes": [
+   "auto: gap 3.4",
+   "auto: gap 3.2",
+   "auto: gap 2.1",
+   "auto: gap 2.4",
+   "auto: gap 1.2",
+   "auto: gap 1.2",
+   "Oracle AutoVue is remote, no-login and promises a full takeover, but it's hard to exploit; the Windows XWizard overflow is local and needs a login, yet it's easy and reaches beyond the component to the whole system.",
+   "A Windows file-system bug sounds weightier than a DOM XSS, but it's local and hard to exploit (a race); the AEM XSS needs a login and a victim's click, yet is remote, easy and reaches beyond AEM.",
+   "Roller is remote, no-login and easy, while libxml2 is local, hard and needs a user to process XML; but a double free threatens memory and uptime, where Roller only leaks commenter emails.",
+   "Near-identical cards: both remote, both need a high-privilege account, both read, change and disrupt; the tenth goes to NVIDIA OpenShell because Drupal Simple OAuth is hard to exploit."
+  ]
  }
 }
