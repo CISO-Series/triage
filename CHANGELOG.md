@@ -168,3 +168,14 @@ All notable changes to the CISO Series Triage repo are logged here.
   - Q9 (P1): Apache Roller weblog search vs libxml2 closed-reader double free. Roller is remote, no-login and easy, while libxml2 is local, hard and needs a user to process XML; but the double free threatens memory and uptime, where Roller only leaks commenter emails.
   - Q10 (P0): NVIDIA OpenShell shared SSH secret vs Drupal Simple OAuth forceful browsing, a tenth apart. Near-identical cards: both remote, both need a high-privilege account, both read, change and disrupt; OpenShell edges it because the Drupal bug is hard to exploit.
 - Rebuilt `index.html`, which now carries runs #8 and #9, and republished the live link. — Rich
+
+## 2026-12-22
+- Twice-weekly CVE refresh (Tuesday). The NVD fetch (last 14 days) worked this time, though it took over an hour. It added 40 CVEs to the pool, which now holds 364: 200 used in runs #1–10, 39 skipped and 125 ready for future runs.
+- Wrote cards for 39 of the new CVEs; every card passed the build's vector check.
+- Skipped 1. Description contradicts the scoring: CVE-2026-131530 (Cisco Secure Email Gateway anti-spam engine, unauthenticated root command execution / scored as only limited confidentiality and integrity impact).
+- Planned run #10 (Fri Dec 25). Questions 1–6 by score gap; questions 7–10 by judgment:
+  - Q7 (P2): Windows Remote Desktop use-after-free vs Oracle Universal Work Queue. Remote Desktop promises code execution with no login but is hard to exploit and needs a user action; the easy Oracle data flaw that only needs a low-privilege login scores higher.
+  - Q8 (P2): Oracle Hyperion Financial Management vs FFmpeg 360-degree video filter. FFmpeg needs no login and can run code but is local, hard and user-driven; the remote, easy Hyperion flaw for any signed-in user scores higher.
+  - Q9 (P1): Apache Camel Google components vs Windows Human Interface Devices. The full Windows takeover needs physical access and is hard; the quieter Camel account mix-up is remote and reads and changes data, so it edges ahead.
+  - Q10 (P0): AWS Private CA issuer vs FFmpeg logo removal filter, a tenth apart. Both are hard to exploit; AWS is remote with a scope change but partial impact, FFmpeg is local and user-driven with full impact.
+- Rebuilt `index.html`, which now carries runs #9 and #10, and republished the live link. — Rich

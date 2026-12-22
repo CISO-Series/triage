@@ -2000,5 +2000,278 @@
   "flaw": "Its public search can query hidden fields, letting attackers reconstruct each record's private access token.",
   "access": "Remote, no login; no user action.",
   "impact": "Can read and change some participant records. No outage."
+ },
+ "CVE-2026-105519": {
+  "vendor": "Microsoft IIS",
+  "affects": "Internet Information Services web servers.",
+  "flaw": "Different forms of the same path are resolved improperly, allowing code execution.",
+  "access": "Remote with no login and no user action, but hard to exploit.",
+  "impact": "Can run code and take full control: read data, change it and knock the service out."
+ },
+ "CVE-2026-111743": {
+  "vendor": "WordPress theme",
+  "affects": "WordPress sites using the Hotel Booking Lite theme.",
+  "flaw": "A plugin installer handler skips permission and request checks, so any user can upload and activate files.",
+  "access": "Remote with a low-privilege subscriber login; no user action needed.",
+  "impact": "Can run code and take full control: read data, change it and knock the service out."
+ },
+ "CVE-2026-119668": {
+  "vendor": "IBM",
+  "affects": "IBM Content Cortex.",
+  "flaw": "Formulas in CSV files aren't neutralized, allowing CSV injection.",
+  "access": "Remote with a low-privilege login; a user must open the file. It is hard to exploit.",
+  "impact": "Some data can be read and changed, reaching beyond the product. No outage."
+ },
+ "CVE-2026-122273": {
+  "vendor": "Windows",
+  "affects": "Windows Remote Desktop.",
+  "flaw": "A use-after-free memory bug allows code execution over the network.",
+  "access": "Remote with no login, but a user must take an action such as connecting; hard to exploit.",
+  "impact": "Can run code and take full control: read data, change it and knock the service out."
+ },
+ "CVE-2026-122684": {
+  "vendor": "Windows",
+  "affects": "Windows Human Interface Devices support.",
+  "flaw": "An invalid pointer is released, allowing elevation of privileges.",
+  "access": "Physical access with no login and no user action, but hard to exploit.",
+  "impact": "Can take full control of the machine: read data, change it and crash it."
+ },
+ "CVE-2026-122709": {
+  "vendor": "Windows",
+  "affects": "Windows Media.",
+  "flaw": "A use-after-free memory bug lets a user elevate privileges.",
+  "access": "Local with a low-privilege login; no user action needed.",
+  "impact": "Can take full control (read, change, crash), reaching beyond the vulnerable component."
+ },
+ "CVE-2026-125459": {
+  "vendor": "Windows",
+  "affects": "The Windows Mark of the Web protection for downloaded files.",
+  "flaw": "The interface fails to warn a user about an unsafe action, bypassing a security feature.",
+  "access": "Remote with no login; a user must open the attacker's content.",
+  "impact": "No data is read. Can bypass the safeguard in limited ways and cause some disruption."
+ },
+ "CVE-2026-125505": {
+  "vendor": "Windows",
+  "affects": "The Windows Search component.",
+  "flaw": "A null pointer dereference lets a signed-in user execute code.",
+  "access": "Local with a low-privilege login, and hard to exploit; no user action needed.",
+  "impact": "Can run code and take full control: read data, change it and knock the service out."
+ },
+ "CVE-2026-125558": {
+  "vendor": "Windows PowerShell",
+  "affects": "Windows PowerShell.",
+  "flaw": "A heap buffer overflow allows code execution over the network.",
+  "access": "Remote with no login; a user must take an action such as running or opening content.",
+  "impact": "Can run code and take full control: read data, change it and knock the service out."
+ },
+ "CVE-2026-127435": {
+  "vendor": "Oracle",
+  "affects": "Oracle SOA Suite (Fabric Layer).",
+  "flaw": "An easily exploited flaw gives unauthorized access to the suite's data.",
+  "access": "Remote with no login and no user action.",
+  "impact": "Can read all of its data, reaching beyond the product. Nothing is changed; no outage."
+ },
+ "CVE-2026-127509": {
+  "vendor": "Oracle",
+  "affects": "Oracle Identity Manager (security component).",
+  "flaw": "A hard-to-exploit flaw gives unauthorized access to the product's data.",
+  "access": "Local with a high-privilege logon to the server, and hard to exploit; no user action needed.",
+  "impact": "Can read all of its data. Nothing is changed; no outage."
+ },
+ "CVE-2026-127533": {
+  "vendor": "Oracle",
+  "affects": "Oracle Universal Work Queue in E-Business Suite (site administration).",
+  "flaw": "An easily exploited flaw gives unauthorized access to view and alter its data.",
+  "access": "Remote over HTTP with a low-privilege login; no user action needed.",
+  "impact": "Can read and change or delete all of its data. No outage."
+ },
+ "CVE-2026-128150": {
+  "vendor": "Windows",
+  "affects": "The Windows Storage Spaces Controller.",
+  "flaw": "An untrusted pointer is dereferenced, disclosing information.",
+  "access": "Physical access with no login and no user action.",
+  "impact": "Can read sensitive data. Nothing is changed; no outage."
+ },
+ "CVE-2026-131524": {
+  "vendor": "Cisco",
+  "affects": "Cisco ASA and Firepower Threat Defense firewalls (VPN web server).",
+  "flaw": "Improper handling of an internal buffer is triggered by crafted HTTP requests.",
+  "access": "Remote with no login and no user action.",
+  "impact": "Can run code as root or crash the device, reaching beyond the vulnerable component."
+ },
+ "CVE-2026-135344": {
+  "vendor": "Microsoft Excel",
+  "affects": "Microsoft Office Excel.",
+  "flaw": "A heap buffer overflow allows code execution.",
+  "access": "Remote with no login; a user must open a malicious file.",
+  "impact": "Can run code and take full control: read data, change it and knock the service out."
+ },
+ "CVE-2026-137216": {
+  "vendor": "Windows",
+  "affects": "The Windows NFC (contactless) class extension.",
+  "flaw": "A heap buffer overflow allows elevation of privileges.",
+  "access": "Physical access with no login and no user action.",
+  "impact": "Can take full control of the machine: read data, change it and crash it."
+ },
+ "CVE-2026-141403": {
+  "vendor": "Apache Airflow",
+  "affects": "Airflow with the FAB auth manager and custom roles.",
+  "flaw": "Users without asset permission can still see asset names and addresses through DAG views.",
+  "access": "Remote with a low-privilege login; no user action needed.",
+  "impact": "Can see some asset names and addresses. Nothing is changed; no outage."
+ },
+ "CVE-2026-141618": {
+  "vendor": "MongoDB",
+  "affects": "MongoDB Server using roles named in client certificates.",
+  "flaw": "Source-network limits on a role aren't applied when the role comes from the certificate.",
+  "access": "Remote with a low-privilege certificate identity; no user action needed.",
+  "impact": "Can read and change the data those roles govern. No outage."
+ },
+ "CVE-2026-141640": {
+  "vendor": "MongoDB",
+  "affects": "MongoDB Server queries that rely on collation.",
+  "flaw": "A query rewrite ignores the collation, so filters can return rows they should exclude.",
+  "access": "Remote with a low-privilege read account; no user action needed.",
+  "impact": "Can read data the filters should have hidden. Nothing is changed; no outage."
+ },
+ "CVE-2026-141693": {
+  "vendor": "Google Chrome",
+  "affects": "Chrome's V8 JavaScript engine.",
+  "flaw": "A type confusion bug allows code execution inside the sandbox.",
+  "access": "Remote with no login; a user must visit a crafted web page.",
+  "impact": "Can run code in the browser sandbox: read data, change it and crash it."
+ },
+ "CVE-2026-145705": {
+  "vendor": "Windows",
+  "affects": "The Windows HTTP.sys web driver.",
+  "flaw": "An out-of-bounds read discloses information.",
+  "access": "Remote with no login and no user action.",
+  "impact": "Can read sensitive memory data. Nothing is changed; no outage."
+ },
+ "CVE-2026-145717": {
+  "vendor": "F5 BIG-IP",
+  "affects": "BIG-IP APM with a virtual desktop (VDI) profile on a virtual server.",
+  "flaw": "Certain requests make the traffic-handling process run attacker code.",
+  "access": "Remote with no login and no user action.",
+  "impact": "Can run code and take full control: read data, change it and knock the service out."
+ },
+ "CVE-2026-147577": {
+  "vendor": "Fortinet",
+  "affects": "FortiAnalyzer and FortiManager, including cloud editions.",
+  "flaw": "Improper authentication lets crafted web requests run code or commands.",
+  "access": "Remote with no login and no user action.",
+  "impact": "Can run code and take full control: read data, change it and knock the service out."
+ },
+ "CVE-2026-147960": {
+  "vendor": "Google Chrome",
+  "affects": "Chrome's Blink rendering engine.",
+  "flaw": "A use-after-free allows code execution inside the sandbox.",
+  "access": "Remote with no login; a user must visit a crafted web page.",
+  "impact": "Can run code in the browser sandbox: read data, change it and crash it."
+ },
+ "CVE-2026-148096": {
+  "vendor": "Google Chrome",
+  "affects": "Chrome's GPU component.",
+  "flaw": "An uninitialized resource leaks memory to an attacker who already controls a page renderer.",
+  "access": "Remote with no login; a user must visit a crafted page. It is hard to exploit.",
+  "impact": "Can read some memory from beyond the sandbox. Nothing is changed; no outage."
+ },
+ "CVE-2026-149415": {
+  "vendor": "n8n",
+  "affects": "n8n's Chroma vector store node on hosts with a shared Chroma Cloud key.",
+  "flaw": "An empty API key falls back to the server's own key.",
+  "access": "Remote with a low-privilege member login; no user action needed.",
+  "impact": "Can read, overwrite or delete some collections, with limited disruption, reaching beyond n8n."
+ },
+ "CVE-2026-150003": {
+  "vendor": "FFmpeg",
+  "affects": "FFmpeg's color conversion in its scaling library.",
+  "flaw": "Unexpected color settings in a video cause a null pointer crash during conversion.",
+  "access": "Local with no login; a user must process the attacker's input.",
+  "impact": "Can crash the application. No data is read and nothing is changed."
+ },
+ "CVE-2026-150646": {
+  "vendor": "FFmpeg",
+  "affects": "FFmpeg's scaling library with bicubic scaler settings.",
+  "flaw": "Unchecked scaler settings push reads past lookup tables.",
+  "access": "Local with no login; a user must process the attacker's input.",
+  "impact": "Can crash the application. No data is read and nothing is changed."
+ },
+ "CVE-2026-151021": {
+  "vendor": "FFmpeg",
+  "affects": "FFmpeg's 360-degree video filter producing stereo output.",
+  "flaw": "Uneven frame sizes make one view write past its memory buffer.",
+  "access": "Local with no login; a user must process video with the attacker's settings. Hard to exploit.",
+  "impact": "Can corrupt memory to run code: read data, change it and crash."
+ },
+ "CVE-2026-151035": {
+  "vendor": "FFmpeg",
+  "affects": "FFmpeg's logo removal filter.",
+  "flaw": "A failed mask image load frees a pointer that was never set.",
+  "access": "Local with no login; a user must process the attacker's mask image. Hard to exploit.",
+  "impact": "Can crash or corrupt memory, possibly to run code, exposing and altering data."
+ },
+ "CVE-2026-151423": {
+  "vendor": "Wiredoor",
+  "affects": "Wiredoor gateways where non-admin users hold node tokens.",
+  "flaw": "A route field allows injecting web server settings that skip login checks.",
+  "access": "Remote with a low-privilege node token; no user action needed.",
+  "impact": "Can hijack other nodes' traffic, reading and altering it. No outage."
+ },
+ "CVE-2026-153070": {
+  "vendor": "Cyberwatch",
+  "affects": "Cyberwatch Vulnerability Manager and Compliance Manager.",
+  "flaw": "A web server rule misses one address form, skipping login for a job dashboard.",
+  "access": "Remote with no login and no user action.",
+  "impact": "Can view some job and server statistics. Nothing is changed; no outage."
+ },
+ "CVE-2026-153228": {
+  "vendor": "Google Chrome",
+  "affects": "Chrome's Safe Browsing component.",
+  "flaw": "A use-after-free may allow code execution outside the sandbox.",
+  "access": "Remote with no login; a user must visit a crafted web page.",
+  "impact": "Can run code beyond the browser sandbox: read data, change it and crash."
+ },
+ "CVE-2026-154160": {
+  "vendor": "D-Link",
+  "affects": "D-Link DIR-615 routers (web server).",
+  "flaw": "A crafted request header overflows a buffer; an exploit is public.",
+  "access": "Remote with no login and no user action.",
+  "impact": "Can take full control (read, change, crash), reaching beyond the web server."
+ },
+ "CVE-2026-154269": {
+  "vendor": "Drupal",
+  "affects": "Drupal core.",
+  "flaw": "Incorrect authorization allows forced browsing to restricted content.",
+  "access": "Remote with no login and no user action.",
+  "impact": "Can see some restricted information. Nothing is changed; no outage."
+ },
+ "CVE-2026-154768": {
+  "vendor": "FFmpeg",
+  "affects": "FFmpeg's video decoding on big-endian builds.",
+  "flaw": "A crafted video with picture hash data triggers an invalid memory free.",
+  "access": "Local with no login; a user must open the crafted file. Hard to exploit.",
+  "impact": "Can crash the application; corrupted memory may expose or change some data."
+ },
+ "CVE-2026-156217": {
+  "vendor": "D-Link",
+  "affects": "D-Link DAP-2310 wireless access points.",
+  "flaw": "A web handler argument overflows a stack buffer; an exploit is public.",
+  "access": "Remote with a low-privilege login; no user action needed.",
+  "impact": "Can crash the device. No data is read and nothing is changed."
+ },
+ "CVE-2026-156409": {
+  "vendor": "FFmpeg",
+  "affects": "FFmpeg's black-frame detection filter on x86 CPUs with AVX2.",
+  "flaw": "Reading a full processor vector at row ends can run past the frame buffer.",
+  "access": "Local with no login; a user must process the attacker's video. Hard to exploit.",
+  "impact": "Can crash the application and expose some memory. Nothing is changed."
+ },
+ "CVE-2026-96629": {
+  "vendor": "AdminNeo",
+  "affects": "The AdminNeo web database manager.",
+  "flaw": "Weak, reversible anti-forgery tokens can be forged.",
+  "access": "Remote with no login; a user must visit an attacker's page while signed in. Hard to exploit.",
+  "impact": "Can change or delete database data and disrupt it. No data is read."
  }
 }

@@ -36,5 +36,6 @@
  "CVE-2026-124049": "Description contradicts the scoring: an unauthenticated remote attacker runs code, scored as needing a low-privilege login, user action and hard to exploit.",
  "CVE-2026-124055": "Description contradicts the scoring: an authorization flaw in the web API, scored as an adjacent-network attack needing user action with a full outage.",
  "CVE-2026-136679": "Description too thin: a one-line NULL pointer note that doesn't say what Samsung Walrus is or how it's reached.",
- "CVE-2026-90638": "Description contradicts the scoring: a crafted font hitting OpenOffice's PDF export (a desktop file-processing bug), scored remote with no user action."
+ "CVE-2026-90638": "Description contradicts the scoring: a crafted font hitting OpenOffice's PDF export (a desktop file-processing bug), scored remote with no user action.",
+ "CVE-2026-131530": "Description contradicts the scoring: unauthenticated root command execution, but scored as only limited confidentiality and integrity impact."
 }

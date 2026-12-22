@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-22",
  "cves": [
   {
    "id": "CVE-2023-37366",
@@ -216,6 +216,18 @@
    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
    "description": "Double free in Windows Advanced Rasterization Platform allows an authorized attacker to elevate privileges locally.",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-105519",
+   "score": 8.1,
+   "sev": "HIGH",
+   "vendor": "Microsoft",
+   "cwe": "CWE-41",
+   "pub": "2026-12-10",
+   "kev": true,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+   "added": "2026-12-22"
   },
   {
    "id": "CVE-2026-105588",
@@ -468,6 +480,18 @@
    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
    "description": "Dell PowerStore contains an authorization bypass vulnerability. A remote attacker could exploit this vulnerability to act under another user's session, potentially leading to denial of service.",
    "added": "2026-12-01"
+  },
+  {
+   "id": "CVE-2026-111743",
+   "score": 8.8,
+   "sev": "HIGH",
+   "vendor": "WordPress",
+   "cwe": "CWE-434",
+   "pub": "2026-12-15",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "description": "The Hotel Booking Lite theme for WordPress is vulnerable to arbitrary file upload in versions up to, and including, 2.5.2. This is due to the hotel_booking_lite_install_and_activate_plugin() AJAX handler being registered at wp_ajax_hotel_booking_lite_install_and_activate_plugin with no capability check and no nonce verification, allowing an authenticated user to supply an attacker-controlled URL that is downloaded via wp_safe_remote_get(), written into wp-content/plugins/ with file_put_contents(), extracted with unzip_file(), and then activated with activate_plugin(). This makes it possible for authenticated attackers, with Subscriber-level access and above, to upload arbitrary files on the affected site's server which may make remote code execution possible.",
+   "added": "2026-12-22"
   },
   {
    "id": "CVE-2026-112907",
@@ -1106,6 +1130,18 @@
    "added": "2026-12-04"
   },
   {
+   "id": "CVE-2026-119668",
+   "score": 4.4,
+   "sev": "MEDIUM",
+   "vendor": "IBM",
+   "cwe": "CWE-1236",
+   "pub": "2026-12-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:L/I:L/A:N",
+   "description": "IBM Content Cortex 26.0.0.0 could allow a remote authenticated attacker to conduct a CSV injection attack due to improper neutralization of formulas in CSV files.",
+   "added": "2026-12-22"
+  },
+  {
    "id": "CVE-2026-119673",
    "score": 2.8,
    "sev": "LOW",
@@ -1368,6 +1404,42 @@
    "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:N/I:L/A:N",
    "description": "GitLab has remediated an issue in GitLab EE affecting all versions from 18.8 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to access GitLab Duo features restricted by group-based access rules due to improper handling of failed updates to those rules.",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-122273",
+   "score": 7.5,
+   "sev": "HIGH",
+   "vendor": "Microsoft",
+   "cwe": "CWE-416",
+   "pub": "2026-12-08",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "description": "Use after free in Windows Remote Desktop allows an unauthorized attacker to execute code over a network.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-122684",
+   "score": 6.4,
+   "sev": "MEDIUM",
+   "vendor": "Microsoft",
+   "cwe": "CWE-763",
+   "pub": "2026-12-08",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "description": "Release of invalid pointer or reference in Windows Devices Human Interface allows an unauthorized attacker to elevate privileges with a physical attack.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-122709",
+   "score": 8.8,
+   "sev": "HIGH",
+   "vendor": "Microsoft",
+   "cwe": "CWE-416",
+   "pub": "2026-12-08",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+   "description": "Use after free in Windows Media allows an authorized attacker to elevate privileges locally.",
+   "added": "2026-12-22"
   },
   {
    "id": "CVE-2026-123045",
@@ -1742,6 +1814,42 @@
    "added": "2026-11-20"
   },
   {
+   "id": "CVE-2026-125459",
+   "score": 5.4,
+   "sev": "MEDIUM",
+   "vendor": "Microsoft",
+   "cwe": "CWE-356",
+   "pub": "2026-12-08",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:L",
+   "description": "Product ui does not warn user of unsafe actions in Windows Mark of the Web (MOTW) allows an unauthorized attacker to bypass a security feature over a network.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-125505",
+   "score": 7.0,
+   "sev": "HIGH",
+   "vendor": "Microsoft",
+   "cwe": "CWE-476",
+   "pub": "2026-12-08",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "description": "Null pointer dereference in Microsoft Windows Search Component allows an authorized attacker to execute code locally.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-125558",
+   "score": 8.8,
+   "sev": "HIGH",
+   "vendor": "Microsoft",
+   "cwe": "CWE-122",
+   "pub": "2026-12-08",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "description": "Heap-based buffer overflow in Windows PowerShell allows an unauthorized attacker to execute code over a network.",
+   "added": "2026-12-22"
+  },
+  {
    "id": "CVE-2026-125670",
    "score": 8.8,
    "sev": "HIGH",
@@ -1934,6 +2042,42 @@
    "added": "2026-11-20"
   },
   {
+   "id": "CVE-2026-127435",
+   "score": 8.6,
+   "sev": "HIGH",
+   "vendor": "Oracle",
+   "cwe": "CWE-200",
+   "pub": "2026-12-15",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+   "description": "Vulnerability in the Oracle SOA Suite product of Oracle Fusion Middleware (component: Fabric Layer). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle SOA Suite. While the vulnerability is in Oracle SOA Suite, attacks may significantly impact additional products (scope change). Successful attacks of this vulnerability can result in unauthorized access to critical data or complete access to all Oracle SOA Suite accessible data. CVSS 3.1 Base Score 8.6 (Confidentiality impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N).",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-127509",
+   "score": 4.1,
+   "sev": "MEDIUM",
+   "vendor": "Oracle",
+   "cwe": "CWE-284",
+   "pub": "2026-12-15",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N",
+   "description": "Vulnerability in the Oracle Identity Manager product of Oracle Fusion Middleware (component: Security). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Difficult to exploit vulnerability allows high privileged attacker with logon to the infrastructure where Oracle Identity Manager executes to compromise Oracle Identity Manager. Successful attacks of this vulnerability can result in unauthorized access to critical data or complete access to all Oracle Identity Manager accessible data. CVSS 3.1 Base Score 4.1 (Confidentiality impacts). CVSS Vector: (CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N).",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-127533",
+   "score": 8.1,
+   "sev": "HIGH",
+   "vendor": "Oracle",
+   "cwe": "CWE-306",
+   "pub": "2026-12-15",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+   "description": "Vulnerability in the Oracle Universal Work Queue product of Oracle E-Business Suite (component: Work Provider Site Level Administration). Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Universal Work Queue. Successful attacks of this vulnerability can result in unauthorized creation, deletion or modification access to critical data or all Oracle Universal Work Queue accessible data as well as unauthorized access to critical data or complete access to all Oracle Universal Work Queue accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N).",
+   "added": "2026-12-22"
+  },
+  {
    "id": "CVE-2026-128088",
    "score": 2.2,
    "sev": "LOW",
@@ -1944,6 +2088,18 @@
    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:L/A:N",
    "description": "russh is a Rust SSH client and server library that includes an SSH agent protocol implementation. Prior to version 0.65.1, try_sign() captures an Arc<PrivateKey> before awaiting Agent::confirm() and does not revalidate the shared lock state or key presence after the await. This is a distinct residual defect in the remediation for CVE-2026-116794. A peer, including a remote SSH server using agent forwarding, can begin a confirmation-constrained signature request while the agent is unlocked and receive the signature after another connection locks the agent if the stale confirmation returns true. New post-lock requests are rejected and private key material is not disclosed, but the pending operation bypasses the current lock state. This issue is fixed in version 0.65.1.",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-128150",
+   "score": 4.6,
+   "sev": "MEDIUM",
+   "vendor": "Microsoft",
+   "cwe": "CWE-822",
+   "pub": "2026-12-08",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+   "description": "Untrusted pointer dereference in Windows Storage Spaces Controller allows an unauthorized attacker to disclose information with a physical attack.",
+   "added": "2026-12-22"
   },
   {
    "id": "CVE-2026-128866",
@@ -2450,6 +2606,30 @@
    "added": "2026-12-01"
   },
   {
+   "id": "CVE-2026-131524",
+   "score": 10.0,
+   "sev": "CRITICAL",
+   "vendor": "Cisco",
+   "cwe": "CWE-122",
+   "pub": "2026-12-16",
+   "kev": true,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+   "description": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-131530",
+   "score": 6.5,
+   "sev": "MEDIUM",
+   "vendor": "Cisco",
+   "cwe": "CWE-95",
+   "pub": "2026-12-09",
+   "kev": true,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+   "description": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system. Note: Cisco has assigned this security advisory a Security Impact Rating (SIR) of Critical rather than Medium as the score indicates. The overall impact is the result of a chain of weaknesses that are individually evaluated at most as Medium and that, if combined,&nbsp;could result in an attacker elevating privileges to root. The fixed software that is mentioned in this advisory blocks the whole attack chain.",
+   "added": "2026-12-22"
+  },
+  {
    "id": "CVE-2026-132165",
    "score": 9.8,
    "sev": "CRITICAL",
@@ -2580,6 +2760,18 @@
    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
    "description": "pgjdbc, the PostgreSQL JDBC Driver, uses unqualified operators and functions in the catalog queries of DatabaseMetaData, ResultSetMetaData and TypeInfoCache. A role with CREATE on a schema of the application's search_path can add an operator with an exact type match, and the server runs it with the privileges of the application's role. TypeInfoCache also resolves an unqualified type name such as interval by its own ranking. A domain with that name in another schema, even the temporary schema of another session, can be used instead, and its CHECK runs in the application's session. All versions before 42.7.15 are affected, and 42.7.15 fixes the problem.",
    "added": "2026-12-01"
+  },
+  {
+   "id": "CVE-2026-135344",
+   "score": 8.8,
+   "sev": "HIGH",
+   "vendor": "Microsoft",
+   "cwe": "CWE-122",
+   "pub": "2026-12-08",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "added": "2026-12-22"
   },
   {
    "id": "CVE-2026-135390",
@@ -2774,6 +2966,18 @@
    "added": "2026-11-27"
   },
   {
+   "id": "CVE-2026-137216",
+   "score": 6.8,
+   "sev": "MEDIUM",
+   "vendor": "Microsoft",
+   "cwe": "CWE-122",
+   "pub": "2026-12-08",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "description": "Heap-based buffer overflow in Windows NFC Class Extension allows an unauthorized attacker to elevate privileges with a physical attack.",
+   "added": "2026-12-22"
+  },
+  {
    "id": "CVE-2026-137303",
    "score": 7.1,
    "sev": "HIGH",
@@ -2858,6 +3062,54 @@
    "added": "2026-12-08"
   },
   {
+   "id": "CVE-2026-141403",
+   "score": 4.3,
+   "sev": "MEDIUM",
+   "vendor": "Apache",
+   "cwe": "CWE-863",
+   "pub": "2026-12-10",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+   "description": "In the Apache Airflow FAB provider (apache-airflow-providers-fab), the FAB auth manager returned every asset as readable to any authenticated user, including users whose role does not grant read access to Assets. A user whose role allows reading Dags but not Assets could therefore see the names and URIs of the assets those Dags are scheduled on, through the Dag details API and the Dag dependencies view, even though the assets endpoints correctly refused them. Only deployments that use the FAB auth manager with custom roles granting Dag read without Assets read are affected. Users are recommended to upgrade to apache-airflow-providers-fab 3.12.0 or later.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-141618",
+   "score": 8.1,
+   "sev": "HIGH",
+   "vendor": "MongoDB",
+   "cwe": "CWE-863",
+   "pub": "2026-12-08",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+   "description": "A logic flaw in the MongoDB Server authorization component can cause connection-source restrictions attached to a database role to not be applied when that role is supplied to the server inside a client certificate rather than read from a stored account. A party that holds a client certificate and key issued by a certificate authority the server trusts, where the certificate names such a role, may therefore use that role and any roles it inherits from network locations the restriction was meant to exclude. This may result in unintended access to or unintended modification of data governed by those roles.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-141640",
+   "score": 6.5,
+   "sev": "MEDIUM",
+   "vendor": "MongoDB",
+   "cwe": "CWE-697",
+   "pub": "2026-12-08",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+   "description": "MongoDB Server may apply incorrect string comparison semantics when the query optimizer internally rewrites a filter, so the rewritten form ignores the collation that the request or the collection specified. An authenticated user with basic read privileges may receive incorrect query results. In deployments that rely on such filters to restrict which rows a reader can see, this may result in unintended access to data.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-141693",
+   "score": 8.8,
+   "sev": "HIGH",
+   "vendor": "Google",
+   "cwe": "CWE-843",
+   "pub": "2026-12-09",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "description": "Type confusion in V8 in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "added": "2026-12-22"
+  },
+  {
    "id": "CVE-2026-142608",
    "score": 0.0,
    "sev": "NONE",
@@ -2892,6 +3144,222 @@
    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N",
    "description": "Crawl4AI Docker server before 0.9.6 contains an information disclosure vulnerability that allows authenticated API clients to access other callers' browser state because pooled browser contexts are keyed only by configuration, not caller identity. Attackers can crawl an origin after a victim to receive the victim's cookies, sessions, and site storage, or plant service workers that intercept later crawls.",
    "added": "2026-12-08"
+  },
+  {
+   "id": "CVE-2026-145705",
+   "score": 7.5,
+   "sev": "HIGH",
+   "vendor": "Microsoft",
+   "cwe": "CWE-125",
+   "pub": "2026-12-08",
+   "kev": true,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+   "description": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-145717",
+   "score": 9.8,
+   "sev": "CRITICAL",
+   "vendor": "F5",
+   "cwe": "CWE-95",
+   "pub": "2026-12-09",
+   "kev": true,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-147577",
+   "score": 9.8,
+   "sev": "CRITICAL",
+   "vendor": "Fortinet",
+   "cwe": "CWE-287",
+   "pub": "2026-12-09",
+   "kev": true,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "description": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-147960",
+   "score": 8.8,
+   "sev": "HIGH",
+   "vendor": "Google",
+   "cwe": "CWE-416",
+   "pub": "2026-12-09",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "description": "Use after free in Blink in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-148096",
+   "score": 3.4,
+   "sev": "LOW",
+   "vendor": "Google",
+   "cwe": "CWE-908",
+   "pub": "2026-12-09",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N",
+   "description": "Uninitialized resource in GPU in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to read memory outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-149415",
+   "score": 7.4,
+   "sev": "HIGH",
+   "vendor": "n8n",
+   "cwe": "CWE-285",
+   "pub": "2026-12-10",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:L",
+   "description": "n8n before 2.49.0 and 3.x before 3.3.0 contains an improper authorization vulnerability in the Chroma Vector Store node, which accepts a Chroma Cloud credential with an empty API key and then falls back to the n8n process's CHROMA_API_KEY environment variable. A member who can create credentials and run workflows can save such a credential to read, overwrite, or delete collections in the host's Chroma Cloud account.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-150003",
+   "score": 5.5,
+   "sev": "MEDIUM",
+   "vendor": "FFmpeg",
+   "cwe": "CWE-476",
+   "pub": "2026-12-11",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+   "description": "FFmpeg 8.0 through 9.1 contains a NULL pointer dereference vulnerability in gamut_from_colorspace() in libswscale/cms.c that allows attackers to crash applications converting attacker-supplied video. Attackers can supply crafted input, such as an AV1 file with unassigned color_primaries values 13 to 21, to trigger a segmentation fault during 3D LUT color mapping.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-150646",
+   "score": 5.5,
+   "sev": "MEDIUM",
+   "vendor": "FFmpeg",
+   "cwe": "CWE-125",
+   "pub": "2026-12-12",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+   "description": "FFmpeg through 9.1 contains a heap-based out-of-bounds read vulnerability in libswscale that allows attackers controlling bicubic scaler parameters to crash the process by supplying unvalidated param0 and param1 values. Attackers can set param1 to 60 or more, overflowing coefficient arithmetic in initFilter() so yuv2rgb_X_c_template() reads past SwsContext lookup tables during RGB4/BGR4 conversion, causing denial of service.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-151021",
+   "score": 7.0,
+   "sev": "HIGH",
+   "vendor": "FFmpeg",
+   "cwe": "CWE-787",
+   "pub": "2026-12-13",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "description": "FFmpeg through 9.1 contains a heap out-of-bounds write vulnerability in the remap slice functions in libavfilter/vf_v360.c that round the second view's chroma offset and the per-view chroma size up separately for side-by-side and top-bottom stereo output. Attackers who can set out_stereo and an odd per-eye output size on a chroma-subsampled format can make the second view write one chroma row or column past the plane, corrupting heap memory and causing crashes or possibly code execution.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-151035",
+   "score": 7.0,
+   "sev": "HIGH",
+   "vendor": "FFmpeg",
+   "cwe": "CWE-824",
+   "pub": "2026-12-13",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "description": "FFmpeg through 9.1 contains an access of uninitialized pointer vulnerability in load_mask() in libavfilter/vf_removelogo.c that frees gray_data[0] on the error path even when the conversion to gray failed before writing it. Attackers who can supply the mask image, for example a format the scaler rejects, can make the filter free an uninitialized stack pointer, crashing the process or possibly corrupting the heap.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-151423",
+   "score": 8.1,
+   "sev": "HIGH",
+   "vendor": "nginx",
+   "cwe": "CWE-74",
+   "pub": "2026-12-14",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+   "description": "Wiredoor before 1.8.3 contains an nginx configuration injection vulnerability that allows non-admin node token holders to inject location directives via the skipAuthRoutes field. Attackers can send crafted lines with curly braces to POST /api/cli/expose/http, adding an unauthenticated regex catch-all location that bypasses requireAuth and hijacks other nodes' traffic.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-153070",
+   "score": 5.3,
+   "sev": "MEDIUM",
+   "vendor": "nginx",
+   "cwe": "CWE-288",
+   "pub": "2026-12-15",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+   "description": "Authentication bypass using an alternate path in the bundled nginx configuration of Cyberwatch Vulnerability Manager and Compliance Manager 12.4.0 before 15.7.0 allows an unauthenticated remote attacker to view the dashboard of the embedded Sidekiq Web UI, including job counters, the processing history and Redis server statistics, by requesting /admin/sidekiq without a trailing slash, a path that the authentication rule protecting the interface did not cover.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-153228",
+   "score": 9.6,
+   "sev": "CRITICAL",
+   "vendor": "Google",
+   "cwe": "CWE-416",
+   "pub": "2026-12-16",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+   "description": "Use after free in Safebrowsing in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-154160",
+   "score": 10.0,
+   "sev": "CRITICAL",
+   "vendor": "D-Link",
+   "cwe": "CWE-119",
+   "pub": "2026-12-16",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+   "description": "A vulnerability was identified in D-Link DIR-615 5.11RU. This vulnerability affects the function FUN_0042cf54 of the file /sbin/httpd of the component HTTP Request Handler. The manipulation of the argument SOAPAction leads to buffer overflow. The attack is possible to be carried out remotely. The exploit is publicly available and might be used.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-154269",
+   "score": 5.3,
+   "sev": "MEDIUM",
+   "vendor": "Drupal",
+   "cwe": "CWE-863",
+   "pub": "2026-12-17",
+   "kev": true,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+   "description": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-154768",
+   "score": 5.8,
+   "sev": "MEDIUM",
+   "vendor": "FFmpeg",
+   "cwe": "CWE-416",
+   "pub": "2026-12-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:H",
+   "description": "FFmpeg 8.0 before 8.0.4, 8.1.x before 8.1.4 and 9.0.x before 9.0.3 contains a use-after-free vulnerability in ff_h274_hash_freep() in libavcodec/h274.c on big-endian builds. Attackers can supply a crafted VVC file carrying a decoded picture hash SEI message with crccheck enabled to trigger an invalid free, crashing the application or corrupting heap memory.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-156217",
+   "score": 6.5,
+   "sev": "MEDIUM",
+   "vendor": "D-Link",
+   "cwe": "CWE-119",
+   "pub": "2026-12-21",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+   "description": "A security vulnerability has been detected in D-Link DAP-2310 1.00. The affected element is the function redirect_htm of the component ATP CGI Handler. Such manipulation of the argument SetPath leads to stack-based buffer overflow. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+   "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-156409",
+   "score": 5.3,
+   "sev": "MEDIUM",
+   "vendor": "FFmpeg",
+   "cwe": "CWE-125",
+   "pub": "2026-12-21",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:H",
+   "description": "FFmpeg 8.0 through 9.1 contains an out-of-bounds read vulnerability in the AVX2 blackdetect functions in libavfilter/x86/vf_blackdetect.asm that load a full 32-byte vector at the end of each row and mask the excess bytes only afterwards, reading up to 31 bytes past the row. On x86 CPUs with AVX2, attackers who control the width of video analyzed by the blackdetect filter in an application that supplies frames without padding after the last row can make the filter read past the frame buffer, crashing the process.",
+   "added": "2026-12-22"
   },
   {
    "id": "CVE-2026-16682",
@@ -3828,6 +4296,18 @@
    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
    "description": "Weak authentication in Windows AppContainer allows an authorized attacker to disclose information locally.",
    "added": "2026-11-20"
+  },
+  {
+   "id": "CVE-2026-96629",
+   "score": 6.8,
+   "sev": "MEDIUM",
+   "vendor": "PHP",
+   "cwe": "CWE-330",
+   "pub": "2026-12-09",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:H",
+   "description": "AdminNeo is a full-featured database management tool written in PHP. Prior to 5.5.1, get_token() in admin/include/functions.inc.php emits the CSRF token format (rand XOR secret):rand, exposing both values needed to recover the session secret, while rand(1, 1e6) provides approximately 20 bits of entropy. verify_token() recomputes the same expression with a loose comparison with ==, so an attacker who observes or guesses the token secret can forge tokens and use a victim's authenticated session for cross-site database operations that modify or delete data. The 5.5.1 remediation blocks the documented cross-site browser delivery path, but it does not change the reversible token construction, low entropy, or loose comparison. The documented cross-site attack path is mitigated in version 5.5.1.",
+   "added": "2026-12-22"
   },
   {
    "id": "CVE-2026-96905",

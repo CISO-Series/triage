@@ -495,5 +495,62 @@
    "Roller is remote, no-login and easy, while libxml2 is local, hard and needs a user to process XML; but a double free threatens memory and uptime, where Roller only leaks commenter emails.",
    "Near-identical cards: both remote, both need a high-privilege account, both read, change and disrupt; the tenth goes to NVIDIA OpenShell because Drupal Simple OAuth is hard to exploit."
   ]
+ },
+ "10": {
+  "date": "2026-12-25",
+  "pairs": [
+   [
+    "CVE-2026-65135",
+    "CVE-2026-131227"
+   ],
+   [
+    "CVE-2026-126388",
+    "CVE-2026-137216"
+   ],
+   [
+    "CVE-2026-102764",
+    "CVE-2026-125505"
+   ],
+   [
+    "CVE-2026-94244",
+    "CVE-2026-113698"
+   ],
+   [
+    "CVE-2026-147577",
+    "CVE-2026-127435"
+   ],
+   [
+    "CVE-2026-129937",
+    "CVE-2026-114948"
+   ],
+   [
+    "CVE-2026-127533",
+    "CVE-2026-122273"
+   ],
+   [
+    "CVE-2026-115117",
+    "CVE-2026-151021"
+   ],
+   [
+    "CVE-2026-122684",
+    "CVE-2026-113632"
+   ],
+   [
+    "CVE-2026-151035",
+    "CVE-2026-130622"
+   ]
+  ],
+  "notes": [
+   "auto: gap 3.5",
+   "auto: gap 3.1",
+   "auto: gap 2.8",
+   "auto: gap 2.2",
+   "auto: gap 1.2",
+   "auto: gap 1.2",
+   "Remote Desktop promises code execution with no login but is hard to exploit and needs a user action; the easy Oracle data flaw that only needs a low-privilege login scores higher.",
+   "FFmpeg needs no login and can run code but is local, hard and user-driven; the remote, easy Hyperion flaw for any signed-in user scores higher.",
+   "A full Windows takeover needs physical access and is hard; the quieter Camel account mix-up is remote and reads and changes data, so it edges ahead.",
+   "Both are hard to exploit: AWS Private CA is remote with a scope change but partial impact, FFmpeg is local and user-driven with full impact, a tenth apart."
+  ]
  }
 }
