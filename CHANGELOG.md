@@ -179,3 +179,21 @@ All notable changes to the CISO Series Triage repo are logged here.
   - Q9 (P1): Apache Camel Google components vs Windows Human Interface Devices. The full Windows takeover needs physical access and is hard; the quieter Camel account mix-up is remote and reads and changes data, so it edges ahead.
   - Q10 (P0): AWS Private CA issuer vs FFmpeg logo removal filter, a tenth apart. Both are hard to exploit; AWS is remote with a scope change but partial impact, FFmpeg is local and user-driven with full impact.
 - Rebuilt `index.html`, which now carries runs #9 and #10, and republished the live link. — Rich
+
+## 2026-12-25
+- Twice-weekly CVE refresh (Friday). The NVD fetch (last 14 days) worked and added 40 CVEs to the pool, which now holds 404: 220 used in runs #1–11, 46 skipped and 138 ready for future runs.
+- Wrote cards for 33 of the new CVEs; three were reworded after the build's vector check rejected them.
+- Skipped 7, all because the description contradicts the scoring:
+  - CVE-2026-102614 (Tcpreplay): stated result is a process crash, scored as full compromise.
+  - CVE-2026-118851 (Dell Inventory Collector): unauthenticated local attacker, scored as needing a login.
+  - CVE-2026-143895 (Dell Secure Connect Gateway): leads to denial of service, scored with no outage.
+  - CVE-2026-147004 (Sizor size chart plugin): Contributor-level users can attack, scored as high privilege.
+  - CVE-2026-149556 (VMware SVGA device): needs administrator rights on a VM, scored as needing no privileges.
+  - CVE-2026-154751 (FFmpeg RTP/JPEG): attacker controls a network stream, scored as local.
+  - CVE-2026-81471 (Dell iDRAC Service Module): described as denial of service only, scored with high integrity impact too.
+- Planned run #11 (Tue Dec 29). Questions 1–6 by score gap; questions 7–10 by judgment:
+  - Q7 (P2): Hotel Booking Lite WordPress theme vs Cluster API Provider Azure. Both are remote low-privilege bugs and the theme promises full takeover; the Kubernetes one scores higher because a tenant's reach extends beyond their own namespace.
+  - Q8 (P2): Oracle BPM Suite vs HPE iLO 7. Control of a server management controller sounds bigger but needs an admin account; the Oracle bug needs no login, only a user action.
+  - Q9 (P1): IBM ContextForge MCP Gateway vs Vim PowerShell plugin. Running commands sounds worse than cross-team agent tampering, but Vim is local and needs a user while the gateway bug is remote.
+  - Q10 (P0): JetHost Total Care plugin vs Apache Traffic Server certificate check, two tenths apart. Network-wide PHP execution needs an administrator; the certificate flaw needs no login but is hard to exploit.
+- Rebuilt `index.html`, which now carries runs #10 and #11, and republished the live link. — Rich

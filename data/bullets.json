@@ -2273,5 +2273,236 @@
   "flaw": "Weak, reversible anti-forgery tokens can be forged.",
   "access": "Remote with no login; a user must visit an attacker's page while signed in. Hard to exploit.",
   "impact": "Can change or delete database data and disrupt it. No data is read."
+ },
+ "CVE-2025-13458": {
+  "vendor": "WordPress",
+  "affects": "WordPress plugins by merkulove (settings export and import).",
+  "flaw": "A missing permission check lets subscribers import and export plugin settings.",
+  "access": "Remote with a low-privilege account; no user action needed.",
+  "impact": "Can read some settings and change some of them. No outage."
+ },
+ "CVE-2026-107234": {
+  "vendor": "Apache Mynewt",
+  "affects": "Apache Mynewt embedded OS, with its OIC (CoAP) support enabled.",
+  "flaw": "Poor checks on CoAP messages can cause endless loops, double frees or memory corruption.",
+  "access": "Remote with no login; no user action needed.",
+  "impact": "Can hang or crash the device. No data is read; nothing is changed."
+ },
+ "CVE-2026-119540": {
+  "vendor": "IBM Content Cortex",
+  "affects": "IBM Content Cortex.",
+  "flaw": "Input is not neutralized when web pages are built, allowing script injection that runs code.",
+  "access": "Remote with a low-privilege account; a user must view the affected page.",
+  "impact": "Can run code and take full control, reaching beyond the vulnerable component."
+ },
+ "CVE-2026-122338": {
+  "vendor": "Adobe Experience Manager",
+  "affects": "Adobe Experience Manager Forms.",
+  "flaw": "A stored cross-site scripting flaw lets scripts be planted in form fields.",
+  "access": "Remote with a low-privilege account; a user must browse to the page with the field.",
+  "impact": "Can read and change some data in the victim's browser, reaching beyond the product. No outage."
+ },
+ "CVE-2026-127431": {
+  "vendor": "Oracle",
+  "affects": "Oracle Service Delivery Platform (Messaging Enabler).",
+  "flaw": "An easily exploited flaw gives unauthorized access to data and can partly disrupt the service.",
+  "access": "Local with a high-privilege logon to the server; no user action needed.",
+  "impact": "Can read all its data and cause a partial outage, reaching beyond the product. Nothing is changed."
+ },
+ "CVE-2026-127440": {
+  "vendor": "Oracle",
+  "affects": "Oracle Business Process Management Suite (BPM Composer).",
+  "flaw": "An easily exploited web flaw exposes the suite's data to reading and tampering.",
+  "access": "Remote with no login; a user must take an action, such as clicking a link.",
+  "impact": "Can read, change and delete all of its data. No outage."
+ },
+ "CVE-2026-127456": {
+  "vendor": "Oracle",
+  "affects": "Oracle Internet Directory (LDAP server).",
+  "flaw": "An easily exploited flaw in the LDAP server allows takeover.",
+  "access": "Remote with a low-privilege account; no user action needed.",
+  "impact": "Can take over the product: full control of data and service."
+ },
+ "CVE-2026-127483": {
+  "vendor": "Oracle",
+  "affects": "Oracle Reports Developer (runtime and engine).",
+  "flaw": "A hard-to-exploit flaw gives unauthorized access to its data.",
+  "access": "Local with a low-privilege logon to the server, and hard to exploit; no user action needed.",
+  "impact": "Can read all of its data. Nothing is changed; no outage."
+ },
+ "CVE-2026-127541": {
+  "vendor": "Oracle",
+  "affects": "Oracle Web Applications Desktop Integrator in E-Business Suite (file download).",
+  "flaw": "An unspecified flaw in the file download component allows takeover over HTTP.",
+  "access": "Remote with a high-privilege account; no user action needed.",
+  "impact": "Can take over the product: full control of data and service."
+ },
+ "CVE-2026-128880": {
+  "vendor": "IBM ContextForge",
+  "affects": "IBM ContextForge MCP Gateway (A2A agent routes).",
+  "flaw": "Token team scoping isn't enforced, so one team can alter another team's agents.",
+  "access": "Remote with a low-privilege account; no user action needed.",
+  "impact": "Can read stored credentials, and change or delete other teams' agents. No outage."
+ },
+ "CVE-2026-132076": {
+  "vendor": "WordPress",
+  "affects": "JetHost Total Care plugin on WordPress multisite.",
+  "flaw": "Unescaped settings written to the config file let a site admin inject PHP across the network.",
+  "access": "Remote with a high-privilege account; no user action needed.",
+  "impact": "Can run code across the whole network of sites."
+ },
+ "CVE-2026-134743": {
+  "vendor": "Apache Roller",
+  "affects": "Apache Roller blog server, with HTML comments enabled (off by default).",
+  "flaw": "Comment formatting slows drastically on very long text, tying up the CPU.",
+  "access": "Remote with no login; no user action needed.",
+  "impact": "Can keep the server busy and disrupt service. No data is read; nothing is changed."
+ },
+ "CVE-2026-135087": {
+  "vendor": "IBM Netezza",
+  "affects": "IBM Netezza appliance software (CallHome, NPS and platform).",
+  "flaw": "A broken or risky cryptographic algorithm is used.",
+  "access": "Remote with no login; no user action needed.",
+  "impact": "Can expose some sensitive information. Nothing is changed; no outage."
+ },
+ "CVE-2026-135413": {
+  "vendor": "Okta",
+  "affects": "Okta's open-source MCP server, used with an AI model to query system logs.",
+  "flaw": "Text in log fields can be read by the AI as instructions (prompt injection).",
+  "access": "Remote with no login, but hard to exploit; a user must query the poisoned logs.",
+  "impact": "Can change or delete much in the Okta tenant and expose some data. No outage."
+ },
+ "CVE-2026-136636": {
+  "vendor": "IBM Langflow",
+  "affects": "IBM Langflow OSS (code security scanner).",
+  "flaw": "An incomplete blocklist lets users slip injected code past the scanner.",
+  "access": "Remote with a low-privilege account; no user action needed.",
+  "impact": "Can run code and take full control of the service."
+ },
+ "CVE-2026-138442": {
+  "vendor": "ServiceNow",
+  "affects": "ServiceNow AI Platform (script sandbox).",
+  "flaw": "A sandbox escape allows arbitrary code to run; limited exploitation was seen.",
+  "access": "Remote with no login; no user action needed.",
+  "impact": "Can run code and take full control, reaching beyond the sandbox."
+ },
+ "CVE-2026-150530": {
+  "vendor": "Apache Traffic Server",
+  "affects": "Apache Traffic Server (access logging).",
+  "flaw": "The TLS server name sent by a client is logged unescaped, allowing forged log records.",
+  "access": "Remote with no login, but hard to exploit; no user action needed.",
+  "impact": "Can plant some false or split log entries. No data is read; no outage."
+ },
+ "CVE-2026-150537": {
+  "vendor": "Apache Traffic Server",
+  "affects": "Apache Traffic Server (TLS connections to origin servers).",
+  "flaw": "An origin certificate is accepted on a Common Name match even when its alternate names don't.",
+  "access": "Remote with no login, but hard to exploit; no user action needed.",
+  "impact": "An impostor origin could read and change the traffic. No outage."
+ },
+ "CVE-2026-150580": {
+  "vendor": "Apache Traffic Server",
+  "affects": "Apache Traffic Server built with newer OpenSSL (TLS to origins and client-certificate users).",
+  "flaw": "TLS certificate compression is negotiated even when settings say it is disabled.",
+  "access": "Remote with no login, but hard to exploit; no user action needed.",
+  "impact": "Can change how connections are negotiated, in a limited way. No data is read; no outage."
+ },
+ "CVE-2026-151185": {
+  "vendor": "Vim",
+  "affects": "Vim's PowerShell file plugin (help lookup key).",
+  "flaw": "Typographic quotes aren't escaped, so looking up help on selected text can run commands.",
+  "access": "Local with no login; a user must open a crafted script, select text and press the help key.",
+  "impact": "Can run commands as the Vim user: read, change and disrupt."
+ },
+ "CVE-2026-152654": {
+  "vendor": "SonicWall",
+  "affects": "SonicWall SMA 1000 appliances (management console REST API).",
+  "flaw": "An authentication bypass exposes configuration and security settings.",
+  "access": "Remote with no login; no user action needed.",
+  "impact": "Can read and change settings, and may take over the underlying system."
+ },
+ "CVE-2026-153059": {
+  "vendor": "Cluster API Provider Azure",
+  "affects": "Kubernetes Cluster API Provider Azure, where tenants can edit cluster identity objects.",
+  "flaw": "A certificate path setting makes the controller copy any of its files into a tenant-readable secret.",
+  "access": "Remote with a low-privilege account; no user action needed.",
+  "impact": "Can read tokens and change data with them, reaching beyond the tenant. No outage."
+ },
+ "CVE-2026-153348": {
+  "vendor": "D-Link",
+  "affects": "D-Link DIR-820LW router (HNAP interface).",
+  "flaw": "A stack buffer overflow; an exploit is public.",
+  "access": "Adjacent network with no login; no user action needed.",
+  "impact": "Can run code and take full control of the router."
+ },
+ "CVE-2026-154274": {
+  "vendor": "Drupal",
+  "affects": "Drupal Key auth module.",
+  "flaw": "Incorrect authorization lets users browse to things they shouldn't reach.",
+  "access": "Remote with a low-privilege account; no user action needed.",
+  "impact": "Can read and change some data and cause some disruption."
+ },
+ "CVE-2026-155675": {
+  "vendor": "FFmpeg",
+  "affects": "FFmpeg (setts bitstream filter), in apps that reuse it across streams.",
+  "flaw": "A held packet survives a reset and is emitted into the next stream.",
+  "access": "Local with no login, but hard to exploit; a user must process media streams in a reusing app.",
+  "impact": "Can expose some data from a previous stream and change some output of the next. No outage."
+ },
+ "CVE-2026-155712": {
+  "vendor": "HPE iLO",
+  "affects": "HPE Integrated Lights-Out 7 (Redfish SNMP configuration).",
+  "flaw": "An admin can inject SNMP directives and overwrite files the SNMP service can reach.",
+  "access": "Remote with a high-privilege account; no user action needed.",
+  "impact": "Can read, change and disrupt, up to full control of the management controller."
+ },
+ "CVE-2026-155717": {
+  "vendor": "HPE iLO",
+  "affects": "HPE Integrated Lights-Out 7 (firmware update manager).",
+  "flaw": "A crafted firmware package can disclose sensitive memory.",
+  "access": "Remote with a high-privilege account; no user action needed.",
+  "impact": "Can read sensitive memory. Nothing is changed; no outage."
+ },
+ "CVE-2026-157106": {
+  "vendor": "WordPress",
+  "affects": "Ultimate Member plugin, sites with restricted file-upload profile fields.",
+  "flaw": "The download endpoint ignores field privacy, so members can fetch others' uploads.",
+  "access": "Remote with a low-privilege account; no user action needed.",
+  "impact": "Can read other users' files, such as ID scans. Nothing is changed; no outage."
+ },
+ "CVE-2026-157110": {
+  "vendor": "GoldWay ERP",
+  "affects": "Ausland GoldWay ERP (password recovery API).",
+  "flaw": "Weak password recovery; an exploit is public and the vendor hasn't responded.",
+  "access": "Remote with no login; no user action needed.",
+  "impact": "Can read and change some data and cause some disruption."
+ },
+ "CVE-2026-47446": {
+  "vendor": "NVIDIA Isaac-GR00T",
+  "affects": "NVIDIA Isaac-GR00T for Linux.",
+  "flaw": "A path traversal flaw can lead to data tampering.",
+  "access": "Local with no login; a user must take an action.",
+  "impact": "Can change some data. No data is read; no outage."
+ },
+ "CVE-2026-67461": {
+  "vendor": "NVIDIA Dynamo",
+  "affects": "NVIDIA Dynamo for Linux.",
+  "flaw": "A server-side request forgery flaw can lead to information disclosure.",
+  "access": "Remote with no login, but hard to exploit; no user action needed.",
+  "impact": "Can expose some information. Nothing is changed; no outage."
+ },
+ "CVE-2026-84227": {
+  "vendor": "IBM Guardium",
+  "affects": "IBM Guardium Data Protection (patch installation script).",
+  "flaw": "A race condition lets someone with write access swap the script before root runs it.",
+  "access": "Local with a low-privilege account, and hard to exploit; no user action needed.",
+  "impact": "Can run commands as root and take full control at the next reboot."
+ },
+ "CVE-2026-94232": {
+  "vendor": "Apache Tomcat",
+  "affects": "Apache Tomcat.",
+  "flaw": "An incomplete earlier fix leaves an input validation flaw.",
+  "access": "Remote with no login; no user action needed.",
+  "impact": "Can take over the product: full control of data and service."
  }
 }

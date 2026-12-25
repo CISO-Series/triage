@@ -552,5 +552,62 @@
    "A full Windows takeover needs physical access and is hard; the quieter Camel account mix-up is remote and reads and changes data, so it edges ahead.",
    "Both are hard to exploit: AWS Private CA is remote with a scope change but partial impact, FFmpeg is local and user-driven with full impact, a tenth apart."
   ]
+ },
+ "11": {
+  "date": "2026-12-29",
+  "pairs": [
+   [
+    "CVE-2026-94232",
+    "CVE-2026-94407"
+   ],
+   [
+    "CVE-2026-147960",
+    "CVE-2026-133072"
+   ],
+   [
+    "CVE-2026-119976",
+    "CVE-2026-136636"
+   ],
+   [
+    "CVE-2026-157106",
+    "CVE-2026-123886"
+   ],
+   [
+    "CVE-2026-145705",
+    "CVE-2026-135735"
+   ],
+   [
+    "CVE-2026-128150",
+    "CVE-2026-20011"
+   ],
+   [
+    "CVE-2026-111743",
+    "CVE-2026-153059"
+   ],
+   [
+    "CVE-2026-127440",
+    "CVE-2026-155712"
+   ],
+   [
+    "CVE-2026-128880",
+    "CVE-2026-151185"
+   ],
+   [
+    "CVE-2026-150537",
+    "CVE-2026-132076"
+   ]
+  ],
+  "notes": [
+   "auto: gap 3.3",
+   "auto: gap 3.4",
+   "auto: gap 2.3",
+   "auto: gap 2.3",
+   "auto: gap 1.4",
+   "auto: gap 1.2",
+   "Both are remote low-privilege bugs and the theme one promises full takeover; the Kubernetes provider scores higher because a tenant's reach extends beyond their own namespace.",
+   "Full control of a server management controller sounds bigger, but it needs an admin account; the Oracle bug needs no login, only a user click.",
+   "Running commands through Vim sounds worse than cross-team agent tampering, but Vim is local and needs a user while the gateway bug is remote with no user action.",
+   "Network-wide PHP execution needs an administrator, while the certificate flaw needs no login despite being hard to exploit and only reading and changing traffic."
+  ]
  }
 }

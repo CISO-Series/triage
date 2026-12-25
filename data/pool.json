@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-25",
  "cves": [
   {
    "id": "CVE-2023-37366",
@@ -12,6 +12,18 @@
    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:L",
    "description": "An issue was discovered in Samsung Exynos Mobile Processor, Automotive Processor, and Modem Exynos 9810, Exynos 9610, Exynos 9820, Exynos 980, Exynos 850, Exynos 1080, Exynos 2100, Exynos 2200, Exynos 1280, Exynos 1380, Exynos 1330, Exynos 9110, Exynos W920, Exynos Modem 5123, Exynos Modem 5300, an Exynos Auto T5123. In the Shannon SM Task, improper handling of a loop with an unreachable exit condition cannot guarantee the termination of a required service via a malformed SM message.",
    "added": "2026-11-30"
+  },
+  {
+   "id": "CVE-2025-13458",
+   "score": 5.4,
+   "sev": "MEDIUM",
+   "vendor": "WordPress",
+   "cwe": "CWE-862",
+   "pub": "2026-12-16",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+   "description": "Multiple plugins for WordPress by merkulove are vulnerable to unauthorized access due to a missing capability check on the ajax_export_settings() and ajax_import_settings() functions of the TabMigration class in various versions. This makes it possible for authenticated attackers, with Subscriber-level access and above, to import and export plugin settings.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2025-71476",
@@ -120,6 +132,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N",
    "description": "A flaw was found in Moodle. User list filters do not properly enforce visibility restrictions on user profile fields. An authorized user with manager privileges can filter user lists using profile attributes they are not permitted to view directly, resulting in unauthorized information disclosure by inferring hidden user data.",
    "added": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-102614",
+   "score": 8.4,
+   "sev": "HIGH",
+   "vendor": "Microsoft",
+   "cwe": "CWE-787",
+   "pub": "2026-12-23",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "description": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, and version 4.6.0-beta1, Tcprewrite's tcp_opt Fragroute module uses the size of a pointer instead of the packet buffer's capacity when calculating space for TCP options. In a Fragroute-enabled build using that module, the calculation can underflow and defeat the bounds check, allowing a heap out-of-bounds write and process crash. The overwrite occurs when the packet's actual buffer has too little space for the added options. Versions 4.5.4 and 4.6.0-beta2 fix the issue.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-102764",
@@ -312,6 +336,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:H",
    "description": "The Royal Addons for Elementor WordPress plugin before 1.7.1070 does not sanitise and escape one of its map widget's size settings before concatenating it into an HTML attribute, allowing users with the Contributor role or above to inject JavaScript that runs in the browser of any user who views the page, including an administrator reviewing a pending submission.",
    "added": "2026-11-20"
+  },
+  {
+   "id": "CVE-2026-107234",
+   "score": 7.5,
+   "sev": "HIGH",
+   "vendor": "Apache",
+   "cwe": "CWE-20",
+   "pub": "2026-12-22",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "description": "Improper Input Validation vulnerability in Apache Mynewt OIC (CoAP) implementation. The CoAP option parser did not validate extended option lengths against the remaining message length, the CoAP engine kept a pointer to a freed transaction after sending a non-confirmable message, and the OIC representation parser truncated array element counts, did not check array element types and sizes, ignored CBOR decoding errors and allocation failures, and did not validate the type of discovery response values. A specially crafted CoAP message sent by an unauthenticated network peer, or a response sent by a malicious OIC server, could make the device loop forever, free memory twice, or corrupt heap memory, leading to denial of service or memory corruption. This issue requires OIC support (net/oic) to be enabled; some of these issues require OIC server (OC_SERVER) or client (OC_CLIENT) support. This issue affects Apache Mynewt: through 1.15.0. Users are recommended to upgrade to version 1.16.0, which fixes the issue.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-107327",
@@ -1058,6 +1094,18 @@
    "added": "2026-11-20"
   },
   {
+   "id": "CVE-2026-118851",
+   "score": 6.7,
+   "sev": "MEDIUM",
+   "vendor": "Dell",
+   "cwe": "CWE-367",
+   "pub": "2026-12-14",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+   "description": "Dell Inventory Collector Client, versions prior to 15.0.3, contains a Stack-based Buffer Overflow vulnerability. An unauthenticated attacker with local access could potentially exploit this vulnerability, leading to Code execution.",
+   "added": "2026-12-25"
+  },
+  {
    "id": "CVE-2026-119106",
    "score": 9.8,
    "sev": "CRITICAL",
@@ -1104,6 +1152,18 @@
    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
    "description": "Use after free in Windows Broadcast DVR User Service allows an authorized attacker to elevate privileges locally.",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-119540",
+   "score": 9.0,
+   "sev": "CRITICAL",
+   "vendor": "IBM",
+   "cwe": "CWE-79",
+   "pub": "2026-12-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H",
+   "description": "IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of input during web page generation.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-119557",
@@ -1416,6 +1476,18 @@
    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
    "description": "Use after free in Windows Remote Desktop allows an unauthorized attacker to execute code over a network.",
    "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-122338",
+   "score": 5.4,
+   "sev": "MEDIUM",
+   "vendor": "Adobe",
+   "cwe": "CWE-79",
+   "pub": "2026-12-22",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+   "description": "Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts into vulnerable form fields. Malicious JavaScript may be executed in a victim's browser when they browse to the page containing the vulnerable field. Scope is changed.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-122684",
@@ -2042,6 +2114,18 @@
    "added": "2026-11-20"
   },
   {
+   "id": "CVE-2026-127431",
+   "score": 6.7,
+   "sev": "MEDIUM",
+   "vendor": "Oracle",
+   "cwe": "CWE-284",
+   "pub": "2026-12-15",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:L",
+   "description": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows high privileged attacker with logon to the infrastructure where Service Delivery Platform executes to compromise Service Delivery Platform. While the vulnerability is in Service Delivery Platform, attacks may significantly impact additional products (scope change). Successful attacks of this vulnerability can result in unauthorized access to critical data or complete access to all Service Delivery Platform accessible data and unauthorized ability to cause a partial denial of service (partial DOS) of Service Delivery Platform. CVSS 3.1 Base Score 6.7 (Confidentiality and Availability impacts). CVSS Vector: (CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:L).",
+   "added": "2026-12-25"
+  },
+  {
    "id": "CVE-2026-127435",
    "score": 8.6,
    "sev": "HIGH",
@@ -2052,6 +2136,42 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
    "description": "Vulnerability in the Oracle SOA Suite product of Oracle Fusion Middleware (component: Fabric Layer). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle SOA Suite. While the vulnerability is in Oracle SOA Suite, attacks may significantly impact additional products (scope change). Successful attacks of this vulnerability can result in unauthorized access to critical data or complete access to all Oracle SOA Suite accessible data. CVSS 3.1 Base Score 8.6 (Confidentiality impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N).",
    "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-127440",
+   "score": 8.1,
+   "sev": "HIGH",
+   "vendor": "Oracle",
+   "cwe": "CWE-601",
+   "pub": "2026-12-15",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+   "description": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: BPM Composer). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle Business Process Management Suite. Successful attacks require human interaction from a person other than the attacker. Successful attacks of this vulnerability can result in unauthorized creation, deletion or modification access to critical data or all Oracle Business Process Management Suite accessible data as well as unauthorized access to critical data or complete access to all Oracle Business Process Management Suite accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N).",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "CVE-2026-127456",
+   "score": 8.8,
+   "sev": "HIGH",
+   "vendor": "Oracle",
+   "cwe": "CWE-306",
+   "pub": "2026-12-15",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "description": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows low privileged attacker with network access via LDAP to compromise Oracle Internet Directory. Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "CVE-2026-127483",
+   "score": 4.7,
+   "sev": "MEDIUM",
+   "vendor": "Oracle",
+   "cwe": "CWE-269",
+   "pub": "2026-12-15",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N",
+   "description": "Vulnerability in the Oracle Reports Developer product of Oracle Fusion Middleware (component: Runtime and Engine Components). Supported versions that are affected are 12.2.1.19.0 and 14.1.2.0.0. Difficult to exploit vulnerability allows low privileged attacker with logon to the infrastructure where Oracle Reports Developer executes to compromise Oracle Reports Developer. Successful attacks of this vulnerability can result in unauthorized access to critical data or complete access to all Oracle Reports Developer accessible data. CVSS 3.1 Base Score 4.7 (Confidentiality impacts). CVSS Vector: (CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N).",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-127509",
@@ -2076,6 +2196,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
    "description": "Vulnerability in the Oracle Universal Work Queue product of Oracle E-Business Suite (component: Work Provider Site Level Administration). Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Universal Work Queue. Successful attacks of this vulnerability can result in unauthorized creation, deletion or modification access to critical data or all Oracle Universal Work Queue accessible data as well as unauthorized access to critical data or complete access to all Oracle Universal Work Queue accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N).",
    "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-127541",
+   "score": 7.2,
+   "sev": "HIGH",
+   "vendor": "Oracle",
+   "cwe": "CWE-306",
+   "pub": "2026-12-15",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+   "description": "Vulnerability in the Oracle Web Applications Desktop Integrator product of Oracle E-Business Suite (component: File download). Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows high privileged attacker with network access via HTTP to compromise Oracle Web Applications Desktop Integrator. Successful attacks of this vulnerability can result in takeover of Oracle Web Applications Desktop Integrator. CVSS 3.1 Base Score 7.2 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H).",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-128088",
@@ -2112,6 +2244,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
    "description": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information due to a server-side request forgery vulnerability.",
    "added": "2026-12-08"
+  },
+  {
+   "id": "CVE-2026-128880",
+   "score": 8.1,
+   "sev": "HIGH",
+   "vendor": "IBM",
+   "cwe": "CWE-639",
+   "pub": "2026-12-23",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+   "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user holding a team-scoped API token to modify, disable, or delete an A2A agent belonging to another team, caused by improper enforcement of token team scoping on A2A agent routes. A remote attacker could exploit this vulnerability to redirect the agent to an attacker-controlled endpoint and obtain the agent's stored upstream credentials.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-129019",
@@ -2630,6 +2774,18 @@
    "added": "2026-12-22"
   },
   {
+   "id": "CVE-2026-132076",
+   "score": 7.2,
+   "sev": "HIGH",
+   "vendor": "WordPress",
+   "cwe": "CWE-94",
+   "pub": "2026-12-20",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+   "description": "The JetHost Total Care WordPress plugin before 2.5.2 does not properly sanitise and escape some of its settings before writing them to the wp-config.php file, allowing users with the administrator role on a site of a multisite network to inject arbitrary PHP code that is executed across the whole network.",
+   "added": "2026-12-25"
+  },
+  {
    "id": "CVE-2026-132165",
    "score": 9.8,
    "sev": "CRITICAL",
@@ -2750,6 +2906,18 @@
    "added": "2026-12-08"
   },
   {
+   "id": "CVE-2026-134743",
+   "score": 7.5,
+   "sev": "HIGH",
+   "vendor": "Apache",
+   "cwe": "CWE-1333",
+   "pub": "2026-12-21",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+   "description": "Inefficient Regular Expression Complexity vulnerability in Apache Roller 6.1.6 through 6.1.7. When HTML comments were enabled, formatting a comment's HTML took time that grew quadratically with the length of the text, so an unauthenticated attacker could keep the server's CPU busy by previewing or posting a few very long comments. HTML comments are disabled by default. Users are recommended to upgrade to Apache Roller 6.1.8, which fixes the issue.",
+   "added": "2026-12-25"
+  },
+  {
    "id": "CVE-2026-134844",
    "score": 7.5,
    "sev": "HIGH",
@@ -2760,6 +2928,18 @@
    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
    "description": "pgjdbc, the PostgreSQL JDBC Driver, uses unqualified operators and functions in the catalog queries of DatabaseMetaData, ResultSetMetaData and TypeInfoCache. A role with CREATE on a schema of the application's search_path can add an operator with an exact type match, and the server runs it with the privileges of the application's role. TypeInfoCache also resolves an unqualified type name such as interval by its own ranking. A domain with that name in another schema, even the temporary schema of another session, can be used instead, and its CHECK runs in the application's session. All versions before 42.7.15 are affected, and 42.7.15 fixes the problem.",
    "added": "2026-12-01"
+  },
+  {
+   "id": "CVE-2026-135087",
+   "score": 5.3,
+   "sev": "MEDIUM",
+   "vendor": "IBM",
+   "cwe": "CWE-327",
+   "pub": "2026-12-18",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+   "description": "IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 - 11.3.1.5, Cyclops 11.3.0.2-IF2 - 11.3.1.5, and Platform 1.0.0.0 - 1.0.2.0 SP04 could allow a remote attacker to obtain sensitive information due to the use of a broken or risky cryptographic algorithm.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-135344",
@@ -2784,6 +2964,18 @@
    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
    "description": "Pion DTLS is a Go implementation of Datagram Transport Layer Security. From 2.1.0 until 3.1.14, a listener performing DTLS 1.2 resumption accepted a session created by an outbound client connection without checking which role created it. A malicious server previously contacted by the application can retain the outbound session secret, select the client-side cached session through its session key, and present it to the application's reachable listener when both connections share a SessionStore. The attacker must first complete an outbound connection. WebRTC users are not affected. The listener can accept application data without running its normal PSK callback or client-certificate authentication checks, allowing a peer trusted only for an outbound connection to gain unauthorized listener access. The issue is fixed in version 3.1.14.",
    "added": "2026-12-01"
+  },
+  {
+   "id": "CVE-2026-135413",
+   "score": 5.9,
+   "sev": "MEDIUM",
+   "vendor": "Okta",
+   "cwe": "",
+   "pub": "2026-12-15",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:H/A:N",
+   "description": "An issue in the Okta Open Source Model Context Protocol (MCP) Server (okta-mcp-server) allows text strings within Okta System Log fields (such as the User-Agent header) to be processed by a connected Large Language Model (LLM) without demarcated content boundaries. When an administrator executes queries retrieving these log fields, the connected LLM or MCP client may process embedded text strings as instructions. This can lead to system transactions within the configured OAuth scopes and permissions of the MCP server. In versions prior to 1.1.9, state-modifying tools utilizing a default confirmation mechanism could execute without explicit user confirmation if the connected MCP client did not support protocol-level elicitation.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-135416",
@@ -2892,6 +3084,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
    "description": "Zoho Corporation's ManageEngine Log360 and EventLog Analyzer versions 13062 and below are vulnerable to an issue that could allow an adversary to gain unauthorized access to the product.",
    "added": "2026-11-27"
+  },
+  {
+   "id": "CVE-2026-136636",
+   "score": 8.8,
+   "sev": "HIGH",
+   "vendor": "IBM",
+   "cwe": "CWE-94",
+   "pub": "2026-12-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "description": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in a code injection, resulting from an incomplete blocklist in the code security scanner.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-136679",
@@ -3038,6 +3242,18 @@
    "added": "2026-12-01"
   },
   {
+   "id": "CVE-2026-138442",
+   "score": 10.0,
+   "sev": "CRITICAL",
+   "vendor": "ServiceNow",
+   "cwe": "CWE-470",
+   "pub": "2026-12-17",
+   "kev": true,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+   "description": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
+   "added": "2026-12-25"
+  },
+  {
    "id": "CVE-2026-140351",
    "score": 2.9,
    "sev": "LOW",
@@ -3122,6 +3338,18 @@
    "added": "2026-12-04"
   },
   {
+   "id": "CVE-2026-143895",
+   "score": 4.8,
+   "sev": "MEDIUM",
+   "vendor": "Dell",
+   "cwe": "CWE-307",
+   "pub": "2026-12-22",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N",
+   "description": "Dell Secure Connect Gateway (SCG) 5.0 Appliance, versions prior to 5.38.00.14, contains an Improper Restriction of Excessive Authentication Attempts vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Denial of service.",
+   "added": "2026-12-25"
+  },
+  {
    "id": "CVE-2026-144339",
    "score": 2.5,
    "sev": "LOW",
@@ -3168,6 +3396,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
    "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
    "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-147004",
+   "score": 2.7,
+   "sev": "LOW",
+   "vendor": "WordPress",
+   "cwe": "CWE-862",
+   "pub": "2026-12-21",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:N",
+   "description": "The Sizor Product Size Chart for WooCommerce WordPress plugin before 2.1.6 does not check that the user is authorised to run its setup wizard, allowing users with a role as low as Contributor to change the Sizor Product Size Chart for WooCommerce WordPress plugin before 2.1.6's display settings and publish template size charts shown on every product page.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-147577",
@@ -3218,6 +3458,18 @@
    "added": "2026-12-22"
   },
   {
+   "id": "CVE-2026-149556",
+   "score": 9.3,
+   "sev": "CRITICAL",
+   "vendor": "VMware",
+   "cwe": "CWE-119",
+   "pub": "2026-12-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+   "description": "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with administrative privileges on a virtual machine with 3D acceleration enabled may be able to exploit this issue to execute code on the host. VMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735 VMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133 VMware ESX 8.0: fixed in ESXi80U3m-25926933 VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2 VMware Cloud Foundation (ESX) 5.x: fixed in 5.2.5 VMware Telco Cloud Platform (ESX) 5.0.x: affected (see advisory for remediation) VMware Telco Cloud Platform (ESX) 5.1.x: affected (see advisory for remediation)",
+   "added": "2026-12-25"
+  },
+  {
    "id": "CVE-2026-150003",
    "score": 5.5,
    "sev": "MEDIUM",
@@ -3228,6 +3480,42 @@
    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
    "description": "FFmpeg 8.0 through 9.1 contains a NULL pointer dereference vulnerability in gamut_from_colorspace() in libswscale/cms.c that allows attackers to crash applications converting attacker-supplied video. Attackers can supply crafted input, such as an AV1 file with unassigned color_primaries values 13 to 21, to trigger a segmentation fault during 3D LUT color mapping.",
    "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-150530",
+   "score": 3.7,
+   "sev": "LOW",
+   "vendor": "Apache",
+   "cwe": "CWE-117",
+   "pub": "2026-12-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+   "description": "Apache Traffic Server writes the client TLS SNI to the access log without escaping, which allows forged or split log records. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "CVE-2026-150537",
+   "score": 7.4,
+   "sev": "HIGH",
+   "vendor": "Apache",
+   "cwe": "CWE-297",
+   "pub": "2026-12-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+   "description": "Apache Traffic Server accepts an origin certificate whose DNS subjectAltName does not match the origin name if its Common Name matches. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "CVE-2026-150580",
+   "score": 3.7,
+   "sev": "LOW",
+   "vendor": "Apache",
+   "cwe": "CWE-1188",
+   "pub": "2026-12-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+   "description": "Apache Traffic Server built against OpenSSL 3.2 or later negotiates TLS certificate compression with origins and mTLS clients even when the certificate compression algorithm settings are empty, which the documentation describes as disabled. This issue affects Apache Traffic Server: from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-150646",
@@ -3266,6 +3554,18 @@
    "added": "2026-12-22"
   },
   {
+   "id": "CVE-2026-151185",
+   "score": 7.8,
+   "sev": "HIGH",
+   "vendor": "Vim",
+   "cwe": "CWE-78",
+   "pub": "2026-12-14",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+   "description": "Vim 9.2.0839 before 9.2.1346 contains an OS command injection vulnerability in runtime/ftplugin/ps1.vim that allows attackers to run PowerShell code because the :GetHelp keywordprg only escapes ASCII single quotes. Attackers can embed typographic quotes such as U+2019 in a crafted PowerShell script so that selecting the text and pressing K executes commands as the Vim user.",
+   "added": "2026-12-25"
+  },
+  {
    "id": "CVE-2026-151423",
    "score": 8.1,
    "sev": "HIGH",
@@ -3276,6 +3576,30 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
    "description": "Wiredoor before 1.8.3 contains an nginx configuration injection vulnerability that allows non-admin node token holders to inject location directives via the skipAuthRoutes field. Attackers can send crafted lines with curly braces to POST /api/cli/expose/http, adding an unauthenticated regex catch-all location that bypasses requireAuth and hijacks other nodes' traffic.",
    "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-152654",
+   "score": 9.8,
+   "sev": "CRITICAL",
+   "vendor": "SonicWall",
+   "cwe": "CWE-288",
+   "pub": "2026-12-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "description": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "CVE-2026-153059",
+   "score": 9.6,
+   "sev": "CRITICAL",
+   "vendor": "Microsoft",
+   "cwe": "CWE-73",
+   "pub": "2026-12-20",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+   "description": "A security issue was discovered in Cluster API Provider Azure (CAPZ) versions 1.18.0 and later where setting AzureClusterIdentity.spec.certPath causes the CAPZ controller manager to read an arbitrary file from its own pod filesystem, and the ASO credential controller copies the file contents into the <cluster>-aso-secret Secret in the cluster's namespace. On management clusters where non-cluster-admin users can create or update AzureClusterIdentity objects, a tenant can read any file readable by the controller, including its Kubernetes ServiceAccount token (which can read and write Secrets across the management cluster) and any mounted Azure workload identity token. This issue is fixed in v1.26.3, v1.27.2, and v1.28.2.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-153070",
@@ -3302,6 +3626,18 @@
    "added": "2026-12-22"
   },
   {
+   "id": "CVE-2026-153348",
+   "score": 8.8,
+   "sev": "HIGH",
+   "vendor": "D-Link",
+   "cwe": "CWE-119",
+   "pub": "2026-12-16",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "description": "A weakness has been identified in D-Link DIR-820LW 2.03.B01. Affected by this vulnerability is an unknown functionality of the component HNAP. This manipulation causes stack-based buffer overflow. The attack is only possible within the local network. The exploit has been made available to the public and could be used for attacks.",
+   "added": "2026-12-25"
+  },
+  {
    "id": "CVE-2026-154160",
    "score": 10.0,
    "sev": "CRITICAL",
@@ -3326,6 +3662,30 @@
    "added": "2026-12-22"
   },
   {
+   "id": "CVE-2026-154274",
+   "score": 6.3,
+   "sev": "MEDIUM",
+   "vendor": "Drupal",
+   "cwe": "CWE-863",
+   "pub": "2026-12-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+   "description": "Incorrect Authorization vulnerability in Drupal Key auth allows Forceful Browsing. This issue affects Key auth versions: from 0.0.0 to 2.2.5.",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "CVE-2026-154751",
+   "score": 6.1,
+   "sev": "MEDIUM",
+   "vendor": "FFmpeg",
+   "cwe": "CWE-121",
+   "pub": "2026-12-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:H",
+   "description": "FFmpeg before 4.4.7, 5.0 before 5.1.9, 6.0 before 6.1.5, 7.0 before 7.1.4, 8.0 before 8.0.2, and 8.1 before 8.1.1 contains a stack-based buffer overflow vulnerability in the RTP/JPEG depacketizer in libavformat/rtpdec_jpeg.c that allows remote attackers to corrupt stack memory via oversized quantization tables. Attackers controlling an RTP/JPEG stream can send an in-band quantization table header with length 1024, causing jpeg_create_header() to write the DHT length past the 1024-byte hdr buffer and crash the process.",
+   "added": "2026-12-25"
+  },
+  {
    "id": "CVE-2026-154768",
    "score": 5.8,
    "sev": "MEDIUM",
@@ -3336,6 +3696,42 @@
    "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:H",
    "description": "FFmpeg 8.0 before 8.0.4, 8.1.x before 8.1.4 and 9.0.x before 9.0.3 contains a use-after-free vulnerability in ff_h274_hash_freep() in libavcodec/h274.c on big-endian builds. Attackers can supply a crafted VVC file carrying a decoded picture hash SEI message with crccheck enabled to trigger an invalid free, crashing the application or corrupting heap memory.",
    "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-155675",
+   "score": 3.6,
+   "sev": "LOW",
+   "vendor": "FFmpeg",
+   "cwe": "CWE-226",
+   "pub": "2026-12-18",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:N",
+   "description": "FFmpeg 5.1 through 9.1 contains a sensitive information retention vulnerability in the setts bitstream filter because ff_setts_bsf defines no flush callback, leaving cur_pkt and timestamp state intact after av_bsf_flush(). When applications reuse an AVBSFContext across streams, the held packet from the previous stream is emitted into the next stream, exposing its data to another recipient.",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "CVE-2026-155712",
+   "score": 7.2,
+   "sev": "HIGH",
+   "vendor": "HPE",
+   "cwe": "CWE-74",
+   "pub": "2026-12-18",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+   "description": "A security vulnerability in HPE Integrated Lights-Out 7 (iLO 7) Redfish SNMP configuration may allow remote user with admin privilege to inject SNMP configuration directives and overwrite files accessible to the SNMP service.",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "CVE-2026-155717",
+   "score": 4.9,
+   "sev": "MEDIUM",
+   "vendor": "HPE",
+   "cwe": "CWE-200",
+   "pub": "2026-12-20",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
+   "description": "A vulnerability in HPE Integrated Lights-Out 7 (iLO 7) Firmware Update Manager (FUM) may allow an authenticated privileged user to disclose sensitive memory information through a specially crafted firmware package.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-156217",
@@ -3360,6 +3756,30 @@
    "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:H",
    "description": "FFmpeg 8.0 through 9.1 contains an out-of-bounds read vulnerability in the AVX2 blackdetect functions in libavfilter/x86/vf_blackdetect.asm that load a full 32-byte vector at the end of each row and mask the excess bytes only afterwards, reading up to 31 bytes past the row. On x86 CPUs with AVX2, attackers who control the width of video analyzed by the blackdetect filter in an application that supplies frames without padding after the last row can make the filter read past the frame buffer, crashing the process.",
    "added": "2026-12-22"
+  },
+  {
+   "id": "CVE-2026-157106",
+   "score": 6.5,
+   "sev": "MEDIUM",
+   "vendor": "WordPress",
+   "cwe": "CWE-200",
+   "pub": "2026-12-22",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+   "description": "In the Ultimate Member WordPress plugin, administrators can restrict a profile field to its owner using the Privacy options \"profile owner plus users who can edit members\" or \"profile owner plus specific roles\". The file download endpoint (/um-download/... or ?um_action=download) does not enforce these restrictions. Any authenticated user with the Subscriber role can therefore download files that other members uploaded to such fields, such as ID scans or contracts. This issue is fixed in version 2.14.4.",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "CVE-2026-157110",
+   "score": 7.3,
+   "sev": "HIGH",
+   "vendor": "Go",
+   "cwe": "CWE-640",
+   "pub": "2026-12-22",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+   "description": "A vulnerability was identified in Ausland Consultoria & Informática GoldWay ERP 1.0.0. This affects an unknown part of the file /API/api/profissional/RecuperaSenhaUsuario. The manipulation leads to weak password recovery. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-16682",
@@ -3504,6 +3924,18 @@
    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:L/I:N/A:N",
    "description": "An issue was discovered in camera in Samsung Mobile Processor Exynos 1330, 1380, 1480, 2400, 1580, 2500, 2600, and 1680. An information Leak occurs in the camera driver due to Insertion of Sensitive Information Into Debugging Code.",
    "added": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-47446",
+   "score": 3.3,
+   "sev": "LOW",
+   "vendor": "NVIDIA",
+   "cwe": "CWE-22",
+   "pub": "2026-12-15",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
+   "description": "NVIDIA Isaac-GR00T for Linux contains a vulnerability where an attacker could cause a path traversal. A successful exploit of this vulnerability might lead to data tampering.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-54859",
@@ -3708,6 +4140,18 @@
    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N",
    "description": "An authenticated user may write data outside the intended Docker cache path under specific remote-repository conditions.",
    "added": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-67461",
+   "score": 3.7,
+   "sev": "LOW",
+   "vendor": "NVIDIA",
+   "cwe": "CWE-918",
+   "pub": "2026-12-22",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+   "description": "NVIDIA Dynamo for Linux contains a vulnerability where an attacker could cause a server-side request forgery. A successful exploit of this vulnerability might lead to information disclosure.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-69131",
@@ -3962,6 +4406,18 @@
    "added": "2026-12-08"
   },
   {
+   "id": "CVE-2026-81471",
+   "score": 6.8,
+   "sev": "MEDIUM",
+   "vendor": "Dell",
+   "cwe": "CWE-193",
+   "pub": "2026-12-22",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H",
+   "description": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Off-by-one Error vulnerability in the iDRAC Service Module. An unauthenticated attacker with adjacent network access could potentially exploit this vulnerability, leading to Denial of service.",
+   "added": "2026-12-25"
+  },
+  {
    "id": "CVE-2026-82149",
    "score": 5.9,
    "sev": "MEDIUM",
@@ -3996,6 +4452,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N",
    "description": "Dell PowerStore contains a Server-Side Request Forgery (SSRF) vulnerability. A high-privileged attacker could exploit this vulnerability to reach internal network services from the appliance.",
    "added": "2026-11-20"
+  },
+  {
+   "id": "CVE-2026-84227",
+   "score": 7.0,
+   "sev": "HIGH",
+   "vendor": "IBM",
+   "cwe": "CWE-362",
+   "pub": "2026-12-17",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+   "description": "IBM Guardium Data Protection 12.2 contains a TOCTOU (time-of-check to time-of-use) race condition vulnerability in the patch installation script. A local attacker with write access to this directory can replace the script between creation and root execution, achieving arbitrary command execution as root on the next system reboot.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-84323",
@@ -4248,6 +4716,18 @@
    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
    "description": "When a BIG-IP APM access policy and an OAuth profile are configured on a virtual server, specific malicious traffic can lead to remote code execution (RCE). This vulnerability is only present when BIG-IP APM is configured as an OAuth Authorization Server. Deployments using APM strictly as an OAuth Client / Resource Server (without OAuth authorization server profiles configured) are not affected by this vulnerability. Impact: This vulnerability allows an unauthenticated attacker to perform remote code execution. The BIG-IP system in Appliance mode is also vulnerable. This is a data plane issue; there is no control plane exposure. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
    "added": "2026-11-30"
+  },
+  {
+   "id": "CVE-2026-94232",
+   "score": 9.8,
+   "sev": "CRITICAL",
+   "vendor": "Apache",
+   "cwe": "CWE-20",
+   "pub": "2026-12-15",
+   "kev": false,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+   "description": "Improper input validation vulnerability in Apache Tomcat due to incomplete fix for CVE-2026-65637. This issue affects Apache Tomcat: from 11.0.25 through 11.0.29, from 10.1.58 through 10.1.62, from 9.0.121 through 9.0.124. Users are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
+   "added": "2026-12-25"
   },
   {
    "id": "CVE-2026-94244",
